@@ -1,0 +1,17 @@
+@chaset "iso-8859-1";
+
+/* calligraphy font */
+@font-face{font-family:'Gabrielle'; src:url('../font/Gabrielle.eot')}
+@font-face{font-family:'Gabrielle'; src:url('../font/Gabrielle.ttf') format("truetype");}
+.brush{font-family:'Gabrielle',cursive;}
+p.brush{text-align:center;font-size:125%;}
+
+/* line spacing */
+body{line-height: 1.3;}
+
+/* Note environment */
+.note{text-align:center; font-size:0.9em; padding-top:1em;}
+.note::before{content: attr(NotePrefix);} 
+ 
+
+

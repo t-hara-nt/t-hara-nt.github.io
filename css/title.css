@@ -1,0 +1,41 @@
+@charset "iso-8859-1";
+
+/* background */
+body.cherry{background: url(../img/sakura.gif) repeat-y 10px 0px; 
+	    margin: 15px 0px 15px 140px;}
+body.spr{background: url(../img/kingyo.gif) repeat-y 10px 0px; 
+	 margin: 15px 0px 15px 140px;}
+body.rain{background: url(../img/ajisai.jpg) repeat-y 10px 0px; 
+margin: 15px 0px 15px 140px;}
+body.sum{background: url(../img/cloud_sky.jpeg) repeat-y 10px 0px; 
+	 margin: 15px 0px 15px 140px;}
+body.aut{background: url(../img/momiji.gif) repeat-y 10px 0px; 
+	 margin: 15px 0px 15px 140px;}
+body.halloween{background: url(../img/jack.gif) repeat-y 10px 0px; 
+	      margin: 15px 0px 15px 140px;}
+body.christmas{background: url(../img/holly.jpeg) repeat-y 10px 0px; 
+	       margin: 15px 0px 15px 140px;}
+body.newyear{background: url(../img/pine.gif) repeat-y 10px 0px; 
+	     margin: 15px 0px 15px 140px;}
+body.win{background: url(../img/snow.gif) repeat-y 10px 0px; 
+	     margin: 15px 0px 15px 140px;}
+hr{width:90%; margin-left:0px;}
+
+/* p environment */
+p {margin-right:10%;}
+.author{margin-right:10%;}
+
+/* h3 margin */
+h3 {margin-right:10%;}
+
+/* Caption for title imege */
+.cap{font-size:.9em; width:324px; float:right; padding:10px 0px; margin-right:0px;}
+
+/* footer */
+#footer{margin-right:10%; padding:0; font-size: 80%;}
+
+li.pickup::before{
+    display:inline-block;content:"Pick up!";background:#ff0000;color:#ffffff;font-weight:bold;font-size:10pt;letter-spacing:-1px;line-height:1;vertical-align:top;margin:0;padding:2px;transform:scale(0.85) translateX(-30%);}
+
+li.new::before{
+    display:inline-block;content:"New!";background:#ffffff;color:#ee7800;font-weight:bold;font-size:10pt;letter-spacing:-1px;line-height:1;vertical-align:top;margin:0;padding:2px;transform:scale(0.85) translateX(-30%);}

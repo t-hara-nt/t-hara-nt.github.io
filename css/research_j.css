@@ -1,0 +1,33 @@
+@charset "iso-8859-1";
+
+/* Title, line decoration */
+h3{position:relative; background-color:#BBC8E6; border-bottom:1px solid #06679F;margin:15px 0px; height:1.8em; width:90%}
+h3 span{position:absolute; border-bottom:3px solid #06679F; bottom:0; padding-left:.3em; padding-bottom:.05em; padding-right:.3em;}
+p {margin: 8px 12px; margin-right:10%; text-indent:1em;}
+.author{text-align:right; line-height:1.1;}
+blockquote{border:1px solid #D8A373;
+border-top-width:5px; border-bottom-width:5px; }
+
+/* Lists */
+ul{list-style-type:none; padding:0px 30px;}
+ul li{margin-bottom:1em;}
+ul li div.title{border-left: 5px solid #F60009; 
+border-bottom: 1px solid #F60009; 
+padding: .5em .9em; margin-bottom:.8em; margin-top:1.5em; margin-left:-1em;}
+ul li div.title span{display:block; padding-bottom:.3em; font-size:1.03em}
+ol{padding:0px 20px}
+ol li{margin:1em 0em;}
+ol li div.talk{border-left: 3px solid #243394;
+border-bottom: 1px solid #243394;padding:.2em .5em; margin-bottom:.5em;}
+
+
+/* footer */
+#footermargin{margin-right:10%;}
+#footer{margin:0; padding:0; font-size: 80%;}
+
+/* background */
+body{background: url(../img/hanamizuki.jpeg); background-attachment:fixed;
+background-position:0% 100%; background-repeat:no-repeat; 
+margin: 15px 0px 15px 140px;}
+hr{width:90%; margin-left:0px;}
+

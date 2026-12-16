@@ -1,0 +1,24 @@
+@charset "iso-8859-1";
+
+/* background */
+body.cherry{background: url(../img/butterfly.gif) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.spr{background: url(../img/koi.gif) repeat-y 10px 0px;background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.rain{background: url(../img/rain.gif) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.sum{background: url(../img/water_front.jpeg) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.aut{background: url(../img/kiku.gif) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.halloween{background: url(../img/bats.gif) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.christmas{background: url(../img/christmas.jpeg) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.newyear{background: url(../img/plum.gif) repeat-y 10px 0px; background-position:99%;
+     margin: 15px 140px 15px 7%;}
+body.win{background: url(../img/star.jpg) repeat-y 10px 0px; background-position:99%;
+	 margin: 15px 140px 15px 7%;}
+
+/* footer */
+#footer{margin:0; padding:0; font-size: 80%;}

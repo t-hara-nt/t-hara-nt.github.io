@@ -1,0 +1,22 @@
+@charset "iso-8859-1";
+
+/* fonts */
+@font-face{font-family:'Gabrielle'; src:url('Gabrielle.eot')}
+@font-face{font-family:'Gabrielle'; src:url('Gabrielle.ttf') format("truetype");}
+@font-face{font-family:'Kouzan'; src:url('KouzanMouhituFonteot.eot');}
+@font-face{font-family:'Kouzan'; src:url('KouzanMouhituFontOTF.otf') format('opentype'); src:url('KouzanMouhituFontTTF.ttf') format('truetype');}
+.brushja{font-family:'Kouzan','魚石行書','祥南行書体',cursive;}
+.brusheng{font-family:'Gabrielle',cursive;}
+
+/* background */
+body{background: url(koi_ncimc.gif) repeat-y 10px 0px; 
+margin: 15px 0px 15px 140px;}
+hr{width:90%; margin-left:0px;}
+
+h3{width:90%}
+ul{width:90%}
+p{width:90%}
+
+/* footer */
+#footer{margin:0; padding:0; font-size: 80%;}
+

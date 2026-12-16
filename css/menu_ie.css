@@ -1,0 +1,47 @@
+@charset "iso-8859-1";
+
+ul.menu{
+list-style-type:none; 
+margin:0 0 0 2em; padding:0px; width:23em;}
+ul.menu li.normal{
+width:23em; display:-moz-inline-box; display:inline-block; 
+margin:0px; padding:0px;
+/display:inline; /zoom:1;}
+ul.menu li.normal > div{width:23em; display:block;}
+ul.menu li.normal a{
+width:15em; display:block; 
+border:outset; border-color:ButtonHighlight; 
+margin:5px 0px; padding:8px 12px; 
+text-decoration:none;}
+ul.menu li.normal a:link{
+color:black; padding-bottom:8px; font-weight:normal;}
+ul.menu li.normal a:visited{
+color:black; padding-bottom:8px; font-weight:normal;}
+ul.menu li.normal a:hover{
+border:inset; background-color: #7FBBD2; color: white; 
+padding-bottom:8px; font-weight:bold;}
+ul.menu li.inline{
+width:15em; display:-moz-inline-box; display:inline-block; 
+margin:0px; padding:0px;
+/display:block; /zoom:1;}
+ul.menu li.inline > div{width:15em; display:block;}
+ul.menu li.inline a{
+width:15em; display:block; 
+border:outset; border-color:ButtonHighlight; 
+margin:5px 0px; padding:8px 12px; 
+text-decoration:none;}
+ul.menu li.inline a:link{color:black; bottom-padding:8px; 
+font-weight:normal;}
+ul.menu li.inline a:visited{color:black; bottom-padding:8px; 
+font-weight:normal;}
+ul.menu li.inline a:hover{
+border:inset; background-color: #7FBBD2; color: #fff; 
+padding-bottom:8px; font-weight:bold;}
+ul.menu li.w{width:6em; display:-moz-inline-box; display:inline-block;
+margin:0px 0px 0px 1em;; padding:0px; /display:block; /zoom:1;}
+ul.menu li.w > div{width:6em; display:block;}
+ul.menu li.w a{display:block; color:white; 
+margin:5px 0px; padding:8px 15px; text-decoration:none;}
+ul.menu li.w a:active{color:white;}
+ul.menu li.w a:hover{color:white;}
+ul.menu li.w a:visited{color:white;}
