@@ -1,0 +1,36 @@
+@charset "utf-8";
+
+.details{
+    margin-left: 5%;
+}
+
+.details-summary {
+    width:90%;
+    border-bottom: 2px solid #00a5a0;
+    position: relative;
+    padding: 5px;
+    font-size: large;
+    font-family: Sans-serif;
+    &:hover {
+	cursor: pointer;
+	opacity: 0.8;
+    }
+}
+
+\\ .details-summary::-webkit-details-marker {
+\\	display: none;
+}
+}
+
+.details-content {
+	padding: 20px;
+	p {
+		margin: 0 0 20px;
+		color: #000;
+		font-size: 18px;
+		text-align: left;
+		&:last-of-type {
+			margin: 0 0 0;
+		}
+	}
+}
