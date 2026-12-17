@@ -1,0 +1,511 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2020年度 線形代数学&#8546; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2020年度 > 線形代数学&#8546;
+
+<hr>
+
+
+<h2>
+<span class="brushja">線形代数学&#8546; </span> &nbsp; <span class="brusheng">Linear Algebra &#8546;</span>
+</h2>
+
+<img src="../Kato_la.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Kato_la.jpeg" />
+
+<p>
+  東京電機大学未来科学部2年 FI科 他 (金曜5限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+    場所: <strike>2号館7階 2705教室</strike> &thinsp; <span style="color:red;">
+    オンライン講義</span>
+</p>
+
+<p>
+  講義内容 (シラバスより): <br />
+　「行列の標準形」の理論とは、ベクトル空間の基底を巧く取り替えて行列 (線形変換) をなるべく簡潔な形で表す理論であり、理論上も実用上も非常に重要な理論である。<br />
+本講義では内積空間及び行列の標準形の理論について解説する。最初に数ベクトル空間の基礎事項について、1年次開講の『線形代数学II』の講義では時間的制約のため扱わなかった内容（線形変換の行列表示、基底の変換行列など） を中心に学ぶ。続いて数ベクトルの内積と正規直交基底の概念を導入した上で、行列の標準形の理論 （特に対称行列の直交行列による対角化） について解説する。応用として２次形式の理論や２次曲線・2次曲面の分類、ジョルダン標準形などを取り上げる予定である。
+</p>
+
+<p>
+  教科書: 特に指定しない (配布する資料に基づいて講義を進める) <br />
+  なお、参考書として以下のテキストを挙げておく (本講義の内容についてというよりも、線形代数学全般に対する参考書である)。
+  <ul>
+    <li>加藤文元著 『大学教養 線形代数』 (数研出版)</li>
+    <li>平岡和幸, 堀玄共著 『プログラミングのための線形代数』 (オーム社)</li>
+    <li>三宅敏恒著 『線形代数学 &mdash;初歩からジョルダン標準形へ』(培風館) </li>
+    </ul>
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+  このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<!--<h4><span>授業アンケート実施結果</span></h4>
+<ul style="list-style-type:none;">
+  <li style="margin: 0.3em 0em;">集計結果 (学内関係者のみ; ちょっと待っててね) &nbsp; <a href="https://drive.google.com/file/d/1mJidqska9mwL4Azo5vTHKt5Fb0oq9f_W/view?usp=sharing">採点講評・授業評価アンケートへのコメント</a></li></ul>-->
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!--<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+     <p style="text-indent:1em;">今年度の『線形代数学&#8546; (メディア処理の (ための) 基礎数学)』の講義はすべて終了致しました。半年間お疲れさまでした。</p>
+
+     <p><span style="color:red;">採点が一段落したため、成績速報を掲載しました!</span> </p>
+     
+     <p style="text-indent:1em;">採点講評等につきましては、準備が出来次第こちらのページでお知らせいたします。</p>
+     <!--
+     <br />
+     学期末試験の問題、略解、講評、授業評価アンケートの自由解答欄へのコメントを <a href="#test">こちら</a> に置いておきます。<br />
+     期末試験の答案の返却を希望する方は、UNIPA の「授業資料」のページの記載事項を良く読んだ上で、答案を取りに来て下さい。<br />
+     なお、授業評価アンケートの集計結果は <a href="http://evaluation.soe.dendai.ac.jp">こちら</a> から閲覧出来ます (東京電機大学の共通パスワードが必要)。
+     </fieldset>-->
+
+
+<ul style="list-style-type:none;">
+    <!--<li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月26日</span> &nbsp; WebClass にて学期末考査の答案の返却を開始いたしました。学期末考査採点講評・授業評価アンケートに関するコメントをアップロードしました。</li>
+         <li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月23日</span> &nbsp; 学期末試験の集計結果 (速報版) を更新しました。答案返却 (WebClass) は <span style="color:green;">7月26日 (金)</span> を予定しています</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月20日</span> &nbsp; 7月19日 (金) に学期末考査を実施いたしました。半年間お疲れ様でした<em>!!</em> 採点結果は7月26日までに WebClass にアップロードする予定です (あくまで予定)</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月14日</span> &nbsp; 7月12日 (金) 分の講義内容を更新しました。今学期の講義はこれにて終了です。それでは試験頑張ってください<em>!!</em></li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月9日</span> &nbsp; 6月21日 (金), 7月12日 (金) の講義内容を更新しました。<br />
+         出張ボケで6月21日分の講義内容の更新をすっかり忘れてました。ごめんちゃい。。</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月17日</span> &nbsp; 6月14日 (金) 分の講義内容を更新しました。</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月10日</span> &nbsp; 6月7日 (金) 分の講義内容を更新しました。</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月3日</span> &nbsp; 5月31日 (金) 分の講義内容を更新しました。</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月27日</span> &nbsp; 5月24日 (金) 分の講義内容を更新しました。</li>
+         <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月23日</span> &nbsp; 5月17日 (
+         金) 分の講義内容を更新しました。おそくなってごめんなさい m(_ _)m</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月27日</span> &nbsp; 4月26日 (金) の講義内容を公開しました。また、WebClass の小テストデータの見方も掲載しました。来週は GW で5月10日 (金) は <span style="color:red;">休講</span> としますので、次回の講義は2週空いて <span syle="color:green;">5月17日 (金)</span> です。それでは良いGWを<em>!!</em></li>-->
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月26日</span>
+        &nbsp; 7月17日 (金), 7月24日 (金) の講義内容を更新しました。遅くなってすみません m(_ _)m</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月10日</span>
+        &nbsp; 7月10日 (金) の講義内容を更新しました。学期末レポートのお知らせを掲載しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月2日</span>
+        &nbsp; 7月3日 (金) の講義内容を更新しました (遅くなってすみません)。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月26日</span>
+        &nbsp; 6月26日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月18日</span>
+        &nbsp; 6月19日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月12日</span>
+        &nbsp; 6月12日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月5日</span>
+        &nbsp; 6月5日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月29日</span>
+        &nbsp; 5月29日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月22日</span>
+        &nbsp; 5月22日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月15日</span>
+        &nbsp; 5月15日 (金) の講義内容を更新しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月9日</span>
+        &nbsp; ガイダンス資料のリンクを貼り直しました。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">5月8日</span>
+        &nbsp; 5月8日 (金) の講義内容を更新しました。動画資料は <a href="https://els.sa.dendai.ac.jp">WebClass</a> からどうぞ☆</li>
+    <li style="margin:0.3em 0em;"> <span style="color:limegreen;">4月21日</span>
+    &nbsp; 本講義の参考資料および演習問題の解答をすべてアップロードしました。前期の講義はすべてオンラインとなる可能性が高いため、予習や復習の便宜を図って <span style="color:magenta;">今年度は参考資料をすべて事前に公開することにします</span>。</li>
+<li style="margin:0.3em 0em;"><strike>初回の講義は <span style="color:green;">4月10日 (金)</span> の予定です。</strike> <br />
+東京電機大学の授業開始日等延期方針に伴い、初回の講義は <span
+                                                           style="color:magenta;">5月8日 (金)</span> となる予定です。なお、新型コロナウィルス流行のため、本年度の講義は <span style="color:teal; text-decoration:underline;">オンラインで</span> 行われます。</li>
+</ul>
+
+<h4><span>参考資料一覧</span></h4>
+<ul style="margin-left:1em;">
+    <li><a
+            href="https://drive.google.com/file/d/1Gs-LoCOZFnUx0yPrRIHeVeEx0nLssXXl/view?usp=sharing">
+        ガイダンス資料</a>, <a href="https://drive.google.com/file/d/1DwiS9ErxDrDc1UJrVqW71twpMu_AToa-/view?usp=sharing">オンライン講義化に伴う変更点</a> &nbsp;
+        (<span style="color:red;">予め読んでおくこと<em>!!</em></span>&thinsp;)</li></ul>
+<ol style="margin-left:2em;">
+    <li><a href="https://drive.google.com/file/d/11xi6-ZfSovU3pInHbVAumMdmQfGxRpaI/view?usp=sharing">参考資料1</a> <a href="https://drive.google.com/file/d/1kbnp_3fPl8yDgTMbTtHzNTj9DJLL1hGk/view?usp=sharing">演習問題解答</a> (数ベクトル空間の基底と基底の変換行列) </li>
+    <li><a href="https://drive.google.com/file/d/1QzJJkb4gH2vlCAdi_wUPy1HyUMJrNKK_/view?usp=sharing">参考資料2</a> <a href="https://drive.google.com/file/d/19hFtVLOWduVRQSd_U9j104qZTAkXZAA9/view?usp=sharing">演習問題解答</a> (線形変換の行列表示と基底の取り替え)</li>
+    <li><a href="https://drive.google.com/file/d/1LUGMSRlj9ggDxIAhTotb2dlcMymcHA7_/view?usp=sharing">参考資料3</a> <a href="https://drive.google.com/file/d/1qpXX3EP_c-dse8_9bqcy7aS9f6sc1tBv/view?usp=sharing">演習問題解答</a> (数ベクトルの内積と正規直交基底)</li>
+    <li><a href="https://drive.google.com/file/d/1m_N4exAVyVv3F8X91V7YO2Yi1EvoGnm0/view?usp=sharing">参考資料4</a> <a href="https://drive.google.com/file/d/1kRh2b--h81arPUO-P0YKw7UB-LUDMaCL/view?usp=sharing">演習問題解答</a> (グラム&ndash;シュミットの正規直交化法)</li>
+    <li><a href="https://drive.google.com/file/d/1jod7g47qGlnfHBj4_3QLQ8mdCiOFxIkE/view?usp=sharing">参考資料5</a> <a href="https://drive.google.com/file/d/1v4BWX6O9e0mOKGTsrE_PZf1iKYwgVEpc/view?usp=sharing">演習問題解答</a> (直交変換と直交行列)</li>
+    <li><a href="https://drive.google.com/file/d/1sDV7mDas_GrE5QEGWAAkslnwQimrc8PP/view?usp=sharing">参考資料6</a> <a href="https://drive.google.com/file/d/1D0yrd665gN0pnWfHO7nTHmzrQJYYqISp/view?usp=sharing">演習問題解答</a> (行列の対角化と対角化可能性)</li>
+    <li><a href="https://drive.google.com/file/d/1lhVNDv4eRF0V-6-q7KJEHAVwRtnM1Vxe/view?usp=sharing">参考資料7</a> <a href="https://drive.google.com/file/d/1CHVvCHVG4NColIIGs4_J7vA22ssrAT46/view?usp=sharing">演習問題解答</a> (対称行列の直交対角化)</li>
+    <li><a href="https://drive.google.com/file/d/1TGNSHDqEVWR-hFCbYaywi2VSCp4xeRKW/view?usp=sharing">参考資料8</a> <a href="https://drive.google.com/file/d/1vPpRaQcthQgolbD48nPpu-z2OkQ2hMh9/view?usp=sharing">演習問題解答</a> (2次形式と符号)</li>
+    <li><a href="https://drive.google.com/file/d/1HXEclzzX7OGbmh9nzYfyuVDl64aAMCkt/view?usp=sharing">参考資料9</a> <a href="https://drive.google.com/file/d/1jUZEcNwT-BapeGfecEdOH-aC-KqKoLrb/view?usp=sharing">演習問題解答</a> (2次曲線・2次曲面の分類)</li>
+    <li><a href="https://drive.google.com/file/d/1FSbMyIhpgipYmuYngk4_BxV17Jo11lWa/view?usp=sharing">参考資料10</a> <!-- <a href="">演習問題解答</a> (ジョルダン標準形入門)</li>--> 
+</ol>
+
+<h4><span>講義内容</span></h4>
+
+<!--Webページの更新は、基本的に <span style="color:teal;">授業実施日の翌週の月曜日</span> となります。-->
+
+<fieldset style="margin:30px 50px 30px 50px;border-color:red; background-color:lavender;">
+  <h5 style="color:blue; margin-top:0.5em;">WebClass の小レポート採点データの見方</h5>
+  <ol>
+    <li style="margin-left:1em;">WebClass にログインする。</li>
+    <li style="margin-left:1em;">金曜5限の『線形代数学&#8546;』のリンクをクリックする。</li>
+    <li style="margin-left:1em;">上部にあるメニューの左から2番目にある「成績」をクリックする。</li>
+    <li style="margin-left:1em;">クリックして出て来たプルダウンメニューから「テスト結果」を選ぶ,</li>
+    <li style="margin-left:1em;">あとはテスト名メニューから見たいものを選べば見れる……はず。。</li>
+  </ol>
+</fieldset>
+
+
+
+
+<dl class="diary" style="clear:both;">
+
+    <!-- <dt id="test">2019年7月19日 (金)</dt>
+         <dd>
+         <ul>
+         <li>学力考査
+	       <ul>
+	       <li>学期末考査 &nbsp; <a href="https://drive.google.com/file/d/1ZNsiXGUng7NFLt1qQd3D9vQS2V_2H0NR/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/10NlRCZVc1SVaq5nBMGV1M7CysWs76igU/view?usp=sharing">略解</a><!--問題および解答は、念のため追試験受付が終了してから掲載します <br />
+	       例年問題を多めに作ってあるので、解き切れなかった人もいるかと思いますが、必答問題だけでも90点となるよう配点が大目に設定されていますので、小テストできちんと成績を積み立ててきた人であれば、落単はまずあり得ない……はずです。。 <br />
+	       <span style="padding:2pt;  border-style:solid; border-color:red; border-width:2pt;">集計結果 (最終版)</span>  
+
+	       <p>学期末試験結果 &nbsp; &nbsp; 59名受験 &nbsp; 平均点: <span style="color:green;">63.92点</span> &nbsp; 期末試験最高点: <span style="color:magenta;">110点</span> (1名) <br />
+	       &nbsp; &nbsp; &nbsp; ちなみに103点1名、99点1名でした。昨年度よりも出題範囲を大幅に削減したのに、何故平均点が10点も下がるのか…… orz</p>
+	       <p>評点&nbsp;  S:13名 A:8名 B:18名 C:12名 D:8名 7名未受験 (単位放棄)</p>
+	       ※ 追試験の受験申請はありませんでした。。
+	       <!-- ※ WebClass 上で解答の返却を開始いたしました。解答用紙原本の返却を希望される方は、個別に連絡して下さい。</li>
+	       </ul>
+         </ul>    <li>ジョルダン標準形入門
+         <ul>
+	       <li>ジョルダン標準形とは &mdash; 対角化不可能な行列を &ldquo;対角化もどき&rdquo; に変形したい!</li>
+	       <li>例題: 2次正方行列のジョルダン標準形の作り方</li>
+	    <li>対称行列の対角化の応用: 2次曲線の概形
+	       <ul>
+		     <li>2次曲線とその分類: 楕円、双曲線、放物線</li>
+		     <li>斉次2次式 (2次形式) を対称行列を用いて表す</li>
+		     <li>対角化に用いた直交行列による変数変換</li>
+		     <li>2次曲線の概形</li>
+	       </ul>
+	       </li>
+
+         </ul>
+         </li>
+         </dd>-->
+
+    <dt>2020年8月4日 (日) &mdash; 6日 (木) </dt>
+    <dd>
+      <ul>
+	<li>学期末レポート
+	  <ul>
+	    <li><a href="https://drive.google.com/file/d/1FigSQ373ZL0hWMx463OLpH2qLtuhUUFU/view?usp=sharing">学期末レポート・成績評価について</a> &nbsp; <span style="color:red;">予め読んでおくこと<em>!!</em></span></li>
+	    <li>学期末レポート &nbsp; <span style="color:magenta;">WebClass にて配信・提出</span></li>
+	</ul></li>
+      </ul>
+    </dd>
+	 
+    <dt>2020年7月24日 (<span style="color:red;">金</span>) &nbsp; <span style="color:red;">スポーツの日</span></dt>
+    <dd>
+      <ul>
+        <li>ジョルダン標準形入門
+          <ul>
+	    <li>例題: 2次正方行列のジョルダン標準形 <br />
+	    &ldquo;足りない固有ベクトル&rdquo; の代わりのベクトル (広義固有ベクトル) をどうやって見つけるか<em>?</em></li>
+	  </ul>
+	  ※ ジョルダン標準形の一般論については、津田塾大学第1ターム『<a href="specialB.html">数学特別講義B</a>』の講義資料 (参考資料1&mdash;8) を参照して下さい
+	</li>
+	<li><a href="https://drive.google.com/file/d/1FSbMyIhpgipYmuYngk4_BxV17Jo11lWa/view?usp=sharing">参考資料10</a> (2次・3次正方行列のジョルダン標準形)</li>
+	<li><a href="https://drive.google.com/file/d/17Mamg-JLgZE-ssDlOpHMmmK3Mbsr0UaP/view?usp=sharing">
+	    小レポート12および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            7/29(水) 23:59 &nbsp; 提出先: WebClass</span> <!--<br />
+							      28名提出 &nbsp; 平均点: 4.7点/7点満点--></li>
+      </ul>
+    </dd>
+	 
+    <dt>2020年7月17日 (金)</dt>
+    <dd>
+      <ul>
+        <li>対称行列の対角化 (続) 
+          <ul>
+	    <li>2次形式とその応用 (続)
+	      <ul>
+		<li>2次形式の標準形 (或いは固有値の符号) を求めるのが困難なケース <br />
+		  &mdash; 固有値はいつでも &ldquo;きれいに&rdquo; 求まるとは限らない<em>!!</em></li>
+		<li>シルヴェスターの慣性法則と2次形式の符号</li>
+		<li>例題: 2次形式の符号と2次曲線・2次曲面の分類 &mdash; ラグランジュの方法を用いて</li>
+	      </ul>
+	    </li>
+          </ul>
+        </li>
+	<li><a href="https://drive.google.com/file/d/1RDv6Wr4SFQQuvL2sS1JiUG9oGkTDRO4S/view?usp=sharing">
+	    小レポート11および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            7/22(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	   18名提出 &nbsp; 平均点: 3点/7点満点</li>
+         </ul>
+         </dd>
+
+	 
+         
+    <dt>2020年7月10日 (金)</dt>
+    <dd>
+      <ul>
+        <li>対称行列の対角化 (続) 
+          <ul>
+	    <li>2次形式とその応用
+	      <ul>
+		<li>2次形式の定義: 斉次な2次多項式</li>
+		<li>2次形式と対称行列の対応</li>
+		<li>2次形式の標準形: 直交変数変換で &ldquo;クロスターム&rdquo; を消去する</li>
+		<li>例題: 2次曲線の概形 &mdash; &ldquo;クロスターム&rdquo; を含むとき</li>
+	      </ul>
+	    </li>
+          </ul>
+        </li>
+	<li><a href="https://drive.google.com/file/d/1TGNSHDqEVWR-hFCbYaywi2VSCp4xeRKW/view?usp=sharing">参考資料8</a> <a href="https://drive.google.com/file/d/1vPpRaQcthQgolbD48nPpu-z2OkQ2hMh9/view?usp=sharing">演習問題解答</a> (2次形式と符号)</li>
+	<li><a href="https://drive.google.com/file/d/1HXEclzzX7OGbmh9nzYfyuVDl64aAMCkt/view?usp=sharing">参考資料9</a> <a href="https://drive.google.com/file/d/1jUZEcNwT-BapeGfecEdOH-aC-KqKoLrb/view?usp=sharing">演習問題解答</a> (2次曲線・2次曲面の分類)</li>
+	<li><a href="https://drive.google.com/file/d/1gHoFWmgA2dU_S7mZ7WYRfKMii-FjT1i9/view?usp=sharing">
+	    小レポート10および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            7/15(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	  28名提出 &nbsp; 平均点: 4.7点/7点満点</li>
+         </ul>
+         </dd>
+
+         
+         <dt>2020年7月3日 (金)</dt>
+         <dd>
+         <ul>
+	   <li>対称行列の直交対角化 (続) 
+	     <ul>
+	       <li>例題: 3次対称行列直交対角化2 (固有値が相異なる場合) <br />
+		 <ul>
+		   <li>特性多項式の計算: どこかの成分を0にしてから余因子展開してみる</li>
+		   <li>重根の固有値に対する (線形独立な) 固有ベクトルをグラム&ndash;シュミットの正規直交化法を用いて直交化する</li></ul></li>
+	       <li>対象行列の直交対角化可能性の証明: 「固有ベクトルからなる正規直交基底の構成」の部分に焦点を当てて
+		 <br />
+		 1つ固有ベクトルを見つけたら、正規化してその直交補空間を考えると、ベクトル空間の次元に関する数学的帰納法が進行する<em>!!</em>
+	     </ul>
+	   </li>
+	   <li><a href="https://drive.google.com/file/d/1ZB765r7uFGywBSWFkBsw-NQwCtv9dQFE/view?usp=sharing">
+	     小レポート9および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+             7/8(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	   27名提出 &nbsp; 平均点: 3.4点/7点満点</li>
+         </ul>
+         </dd>
+
+         <dt>2020年6月26日 (金)</dt>
+         <dd>
+         <ul>
+         <li>対称行列の直交対角化 (続)
+         <ul>
+	   <li>対称行列の定義: 転置しても元の行列と一致する行列</li>
+	   <li>対称行列の諸性質: 自己随伴性と固有ベクトルの直交性</li>
+	   <li>例題: 3次対称行列直交対角化1 (固有値が相異なる場合) <br />
+	     ※ サイズの大きい行列の特性多項式の計算は、それなりに工夫が必要 (基本変形、余因子展開など)</li>	    
+         </ul></li>
+         <li><a href="https://drive.google.com/file/d/1lhVNDv4eRF0V-6-q7KJEHAVwRtnM1Vxe/view?usp=sharing">参考資料7</a> <a href="https://drive.google.com/file/d/1CHVvCHVG4NColIIGs4_J7vA22ssrAT46/view?usp=sharing">演習問題解答</a> (対称行列の直交対角化)</li>
+         <li><a href="https://drive.google.com/file/d/11s9qvgRLNU3xVHDctj7GW7sH7Iq-P8_v/view?usp=sharing">
+	     小レポート8および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+             7/1(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	   51名提出 &nbsp; 平均点: 5.1点/7点満点</li>
+         </ul>
+         </dd>
+
+         
+    <dt>2020年6月19日 (金)</dt>
+    <dd>
+      <ul>
+         <li>対称行列の直交対角化
+	   <ul>
+	     <li>正方行列の対角化可能性: 例題を通して <br />
+	       各固有値に対して「固有値の重複度=固有空間の次元」が成り立つときに限り対角化可能</li>
+         </ul></li>
+	 <li><a href="https://drive.google.com/file/d/1sDV7mDas_GrE5QEGWAAkslnwQimrc8PP/view?usp=sharing">参考資料6</a> <a href="https://drive.google.com/file/d/1D0yrd665gN0pnWfHO7nTHmzrQJYYqISp/view?usp=sharing">演習問題解答</a> (行列の対角化と対角化可能性)</li>
+	 <li><a href="https://drive.google.com/file/d/1x0vfHYpXsYRRWgvzULKUAlI57k8k4RaU/view?usp=sharing">
+	     小レポート7および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+             6/24(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	40名提出 &nbsp; 平均点: 3点/7点満点</li>
+         </ul>
+         </dd>
+    
+
+         <dt>2020年6月12日 (金)</dt>
+         <dd>
+         <ul>
+         <li>数ベクトルの内積と正規直交基底 (続)
+         <ul>
+	   <li>直交変換と直交行列
+	       <ul>
+		 <li>直交変換の定義</li>
+		 <li>正規直交基底の直交変換での像は正規直交基底</li>
+		 <li>直交変換のイメージ: 「形を変えない線形変換」</li>
+		 <li>直交変換の行列表示と直交行列の定義</li>
+		 <li>直交行列=「列ベクトルも行ベクトルも正規直交基底」</li>
+	       </ul></li>
+         </ul></li>
+         <li><a href="https://drive.google.com/file/d/1jod7g47qGlnfHBj4_3QLQ8mdCiOFxIkE/view?usp=sharing">参考資料5</a> <a href="https://drive.google.com/file/d/1v4BWX6O9e0mOKGTsrE_PZf1iKYwgVEpc/view?usp=sharing">演習問題解答</a> (直交変換と直交行列)</li>
+           <li><a href="https://drive.google.com/file/d/12Gwv54Dvn8BpA-aKrNmj6Uc3Ni4vBXAM/view?usp=sharing">
+            小レポート6および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            6/17(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	64名提出 &nbsp; 平均点: 5.6点/7点満点</li>
+         </ul>
+         </dd>
+         
+         <dt>2020年6月5日 (金)</dt>
+         <dd>
+         <ul>
+           <li>数ベクトルの内積と正規直交基底 (続)
+	     <ul>
+	       <li>グラム&ndash;シュミットの正規直交化法
+		 <ul>
+		   <li>単位ベクトルへの正射影の定義</li>
+		   <li>直交化の原理: 「正射影成分を取り除く」</li>
+		   <li>グラム&ndash;シュミットの正規直交化法: <br />
+		     与えられた基底を「加工して」正規直交基底を作り出す方法</li>
+		   <li>例題: グラム&ndash;シュミットの正規直交化法</li>
+	       </ul></li>
+         </ul></li>
+           <li><a href="https://drive.google.com/file/d/1m_N4exAVyVv3F8X91V7YO2Yi1EvoGnm0/view?usp=sharing">参考資料4</a> <a href="https://drive.google.com/file/d/1kRh2b--h81arPUO-P0YKw7UB-LUDMaCL/view?usp=sharing">演習問題解答</a> (グラム&ndash;シュミットの正規直交化法)</li>
+         <li><a href="https://drive.google.com/file/d/1zKH52FaIP5tXT6eyhx4IW8iHurSmNtcE/view?usp=sharing">
+            小レポート5および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            6/10(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	77名提出 &nbsp; 平均点: 6.3点/7点満点</li>
+         </dd>
+         
+    <dt>2020年5月29日 (金)</dt>
+    <dd>
+      <ul>
+        <li>数ベクトルの内積と正規直交基底
+	  <ul>
+	    <li>数ベクトルのユークリッド内積
+	      <ul>
+		<li>(ユークリッド) 内積の定義とノルム (数ベクトルの &ldquo;大きさ&rdquo;) の定義</li>
+		<li>内積の性質1: 正値性, 対称律, 双線形性</li>
+		<li>内積の性質2: コーシー&ndash;シュヴァルツの不等式と三角不等式 (紹介のみ; 詳細は参考資料および動画資料参照)</li>
+	    </ul></li>
+	    <li>正規直交基底
+	      <ul>
+		<li>正規直交基底の定義</li>
+		<li>正規直交基底の例: 標準基底、平面の標準基底の「回転」</li>
+		<li>正規直交基底に関する成分表示の求め方</li>
+	      </ul>
+	    </li>
+        </ul></li>
+        <li><a href="https://drive.google.com/file/d/1LUGMSRlj9ggDxIAhTotb2dlcMymcHA7_/view?usp=sharing">参考資料3</a> <a href="https://drive.google.com/file/d/1qpXX3EP_c-dse8_9bqcy7aS9f6sc1tBv/view?usp=sharing">演習問題解答</a> (数ベクトルの内積と正規直交基底)</li>
+        <li><a href="https://drive.google.com/file/d/1K4lEP0hbfCV9XG5LwoyXzyMHco53opc3/view">
+            小レポート4および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            6/3(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	83名提出 &nbsp; 平均点: 5.6点/7点満点</li>
+
+         </ul>
+         </dd>
+
+    <dt>2020年5月22日 (金)</dt>
+    <dd>
+      <ul>
+        <li>数ベクトル空間と線形変換
+          <ul>
+	    <li>線形変換と基底の取り換え
+	      <ul>
+		<li>線形変換の行列表示と基底の取り替え <br />
+		&mdash; 基底を取り換えると線形変換の行列表示はどう変化するか<em>?</em></li>
+		<li>応用1: 対角化の図形的な意味 <br />
+		  &mdash; 行列を掛ける線形変換は、固有ベクトルで《番地割り》すると偏倍変換と見做せる<em>!!</em></li>
+		<li>応用2: 平面ベクトルの直線に関する鏡映変換の行列表示</li>
+	       </ul></li>
+        </ul></li>
+        <li><a href="https://drive.google.com/file/d/1-4L5IdOK8gu9pj5HM-nMt8omGnfIC92J/view">
+            小レポート3および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+            5/27(水) 23:59 &nbsp; 提出先: WebClass</span>   <br />
+          76名提出 &nbsp; 平均点: 4.6点/7点満点
+        </li>
+      </ul>
+    </dd>
+    
+    <dt>2020年5月15日 (金)</dt>
+    <dd>
+      <ul>
+        <li>数ベクトル空間と線形変換 (続)
+          <ul>
+	    <li>基底の変換行列
+	      <ul>
+	        <li>基底の変換行列の定義</li>
+	        <li>基底の変換行列と成分表示の関係</li>
+	    </ul></li>
+	    <li>線形変換と行列表示
+	      <ul>
+	        <li>数ベクトル空間の線形変換の定義</li>
+	        <li>線形変換の行列表示と成分表示</li>
+	    </ul></li>
+        </ul></li>
+        <li><a
+              href="https://drive.google.com/file/d/1QzJJkb4gH2vlCAdi_wUPy1HyUMJrNKK_/view?usp=sharing">
+            参考資料2</a> <a
+                            href="https://drive.google.com/file/d/19hFtVLOWduVRQSd_U9j104qZTAkXZAA9/view?usp=sharing">
+            演習問題解答</a> (線形変換と基底の取り換え) </li>
+        <li><a href="https://drive.google.com/file/d/1d_MsKnhcsLlnguPj3HdupFSnTL4-i2GR/view?usp=sharing">
+            小レポート2および解答 </a> &nbsp; <span style="color:magenta;">提出期限:
+            5/20(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+	87名提出 &nbsp; 平均点: 5.4点/7点満点</li>
+      </ul>
+    </dd>         
+
+         <dt>2020年5月8日 (金)</dt>
+         <dd>
+             <ul>
+                 <li>講義についてのガイダンス <a
+                                                  href="https://drive.google.com/file/d/1Gs-LoCOZFnUx0yPrRIHeVeEx0nLssXXl/view?usp=sharing">
+                     ガイダンス資料</a> &thinsp; <a href="https://drive.google.com/file/d/1DwiS9ErxDrDc1UJrVqW71twpMu_AToa-/view?usp=sharing">オンライン講義に伴う変更点</a></li>
+                 <li>数ベクトル空間と線形変換
+                     <ul>
+	                       <li>数ベクトル空間の基底と成分表示
+	                           <ul>
+                                 <li>数ベクトル空間の基底とその意味: 《番地割り》の基準</li>
+              	                 <li>基底に関する数ベクトルの成分表示と例題</li>
+                                 <li>何故「標準基底」以外の基底での《番地割り》が必要か
+                                     <em>?</em> <br />
+                                     &mdash; 状況に応じて自由に &ldquo;基底を設定&rdquo;
+                                     出来るようになろう<em>!!</em></li>
+	                           </ul></li>
+                 </ul></li>
+                 <li><a
+                         href="https://drive.google.com/file/d/11xi6-ZfSovU3pInHbVAumMdmQfGxRpaI/view?usp=sharing">
+                     参考資料1</a> <a href="https://drive.google.com/file/d/1kbnp_3fPl8yDgTMbTtHzNTj9DJLL1hGk/view?usp=sharing">演習問題解答</a> (数ベクトル空間の基底と成分表示, 基底の変換行列)  &nbsp; <span
+                                                                                                                                                                                                              style="color:red;">※
+                     次回の範囲も入っています<em>!!</em></span> </li>
+                 <li><a
+                         href="https://drive.google.com/file/d/12PP7f_lsvj57hYIhDo-wiLASr1lnwJj_/view?usp=sharing">
+                     小レポート1および解答</a> &nbsp; <span style="color:magenta;">提出期限:
+                     5/13(水) 23:59 &nbsp; 提出先: WebClass</span> <br />
+		 88名提出 &nbsp; 平均点: 5.9点/7点満点</li>
+
+        </ul>
+    </dd>
+
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<!-- (しばしお待ちください)-->
+<p style="padding-left:25px;">
+    4月 &nbsp; <strike>3日</strike>,<strike>日</strike>, <strike>19日</strike>, <strike>26日
+    </strike> (新型コロナウィルス感染予防のための休講) <br />
+    5月 &nbsp; <strike>1日</strike> (新型コロナウィルス感染予防のための休講), 8日, 15日, 22日, 29日<br />
+    6月 &nbsp; 5日, 12日, 19日, 26日 <br />
+    7月 &nbsp; 3日, 10日, 17日, <span style="color:red;">23日 (スポーツの日 / 授
+        業実施日)  &nbsp; (31日 補講日)</p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script type="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

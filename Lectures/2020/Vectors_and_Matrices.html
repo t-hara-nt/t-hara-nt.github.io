@@ -1,0 +1,257 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title> ベクトルと行列 (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2020年度 > ベクトルと行列
+
+<hr>
+
+
+<h2>
+<span class="brushja">ベクトルと行列</span> &nbsp; <span class="brusheng">Vectors and Matrices</span>
+</h2>
+
+<img src="../Arai_et_al.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Arai_et_al.jpeg" />
+
+<p>
+津田塾大学数学科 1年 (木曜3限 / 木曜4限)  
+</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: <strike>南校舎 S109 教室</strike> <span style="color:magenta;">オンライン講義</span>
+</p>
+
+
+
+<p>
+  講義内容 (シラバスより): <br />
+
+  高校『数学B』で学習したベクトルの単元の発展として、平面・空間ベクトルおよび2次・3次の行列について学習する。扱う内容はベクトルの内積・外積、2次・3次の行列式とその図形的解釈、空間図形の方程式、平面 (および空間) の線形変換と行列との対応などである。</p>
+  <p>
+平面ベクトルや空間ベクトルのような “図の描ける世界” において、「線形性」という抽象的な性質がどのように活用されるかを予め体験しておくことで、1年次第3ターム以降に開講される『線形代数学&#8544;, &#8545;』の理解がより深まるだろう。
+</p>
+
+<p>
+  教科書: 特に指定しない。参考資料のプリントを配布する。
+</p>
+
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+<ul style="list-style-type:none;">
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月26日</span>
+        &nbsp; 7月16日 (木), 7月23日 (木)  の講義内容を更新しました。遅くなってすみません m(_ _)m</li>
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月10日</span>
+        &nbsp; 7月9日 (木) の講義内容を更新しました。</li>
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月6日</span>
+        &nbsp; 7月2日 (木) の講義内容を更新しました。</li>
+
+    <li style="margin:0.3em 0em;"><strike>初回講義は <span style="color:green;">6月18日 (木)</span> です。</strike> <br />
+        緊急事態宣言に伴う授業開始延期措置のため、初回
+        の講義は <span style="color:magenta;">7月2日 (木)</span> となる予定です (新型コロナ流行の状況に応じてさらに変更となる可能性があります)。</li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+<ul>
+  <li><a href="https://drive.google.com/file/d/1kfYrrd03nK-uLsqtLF0gqWfFrM3WGaY9/view?usp=sharing">講義のガイダンス資料</a></li>
+</ul>
+
+<dl class="diary" style="clear:both;">
+
+    <dt>2020年7月30日 (木) &mdash; 8月1日 (土) </dt>
+    <dd>
+      <ul>
+	<li>学期末レポート
+	  <ul>
+	    <li><a href="https://drive.google.com/file/d/1dwJQd0V_s3tvVFTiuNmdSGKN0A9i8Is5/view?usp=sharing">学期末レポート・成績評価について</a> &nbsp; <span style="color:red;">予め読んでおくこと<em>!!</em></span></li>
+	    <li>学期末レポート  &thinsp;  <!--<a href="https://drive.google.com/file/d/1-qypuKivt-Dceb2_g62EtVJgus4zpwiZ/view?usp=sharing">問題</a>--> &nbsp; <span style="color:magenta;">Google Classroom にて配信・提出</span></li>
+	</ul></li>
+      </ul>
+    </dd>
+	  
+
+<dt>2020年7月23日 (<span style="color:red;">木</span>)  &nbsp; <span style="color:red;">海の日</span></dt>
+  <dd>
+    <ul>
+      <li>ベクトルの線形変換と行列
+	<ul>
+	  <li>平面ベクトルの線形変換
+	    <ul>
+	      <li>線形変換の定義 &mdash; 特に「線形性」に注目して</li>
+	      <li>線形変換の例: 回転変換、鏡映変換 (折り返し)、正射影</li></ul></li>
+	  <li>線形変換とその行列表示
+	    <ul>
+	      <li>線形変換でベクトルが移る先は <em>e<sub>x</sub>, e<sub>y</sub></em> の移る先が分かればすべて決まる (<em>!!</em>&thinsp;)</li>
+	      <li>線形変換の行列表示の定義と例</li>
+	      <li>例題: 行列とベクトルの積の計算, 回転行列と点の回転</li>
+	      <li>線形変換と (正方) 行列との対応: 「線形変換」と「行列」は表裏一体 <br />
+		<span style="color:red;">線形変換を調べること=行列を調べること!</span> </li>
+	      <li>線形変換の図形的意味</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+         <li><a href="https://drive.google.com/file/d/1CS9oDDfdeQcEzddCV5vO_WPlYYoKsJlw/view?usp=sharing">参考資料4</a> <a href="https://drive.google.com/file/d/1UYCZwyT8S9aed1Enrlz9rwpDtj3FP6v6/view?usp=sharing">演習問題解答</a> (ベクトルの線形変換と行列)</li>
+      <li><a href="https://drive.google.com/file/d/1lLMi9EmYqjPIU2axmPod-NzjNzx5qAGt/view?usp=sharing">確認問題4および解答</a> (ベクトルの線形変換と行列) &nbsp; <span style="color:magenta;">提出期限:
+          7/28 (火) 正午 &nbsp; 提出先: Google Classroom</span></li>
+</ul>
+</dd>
+
+  
+
+  <dt>2020年7月16日 (木)</dt>
+  <dd>
+    <ul>
+      <li>空間図形の方程式
+	<ul>
+	  <li>空間直線の方程式
+	    <ul>
+	      <li>直線を1本に定めるデータ: 方向ベクトルと通る点 (の位置ベクトル)</li>
+	      <li>直線のベクトル方程式</li>
+	      <li>直線のパラメータ表示 (媒介変数表示)、直線の方程式</li>
+	      <li>例題: 空間直線の方程式 <br />
+		&mdash; 特に方向ベクトルの情報が隠されているときにどう対処するか<em>?</em></li>
+	    </ul>
+	  </li>
+	  <li>平面の方程式
+	    <ul>
+	      <li>平面を1つに定めるデータ: 法線ベクトルと通る点 (の位置ベクトル)</li>
+	      <li>平面の方程式 その1: 「法線ベクトルは平面上のベクトルと直交」</li>
+	      <li>例題: 平面の方程式 <br />
+		&mdash; 特に方向ベクトルの情報が隠されているときにどう対処するか?</li>
+	      <li>定理: x,y,zの1次方程式は平面を表す <br />
+		※ 空間内の直線は2元連立1次方程式 (2つの平面の交線) で表されること </li>
+	      <li>補足: 平面のパラメータ表示について</li>
+	  </ul></li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1Lmyn0E5NloDih6Md_WMXO2_8xlN5EN0u/view?usp=sharing">参考資料3</a> <a href="https://drive.google.com/file/d/1nRipf3z6XAc7sSl9wHDsKJU_NLFHBif6/view?usp=sharing">演習問題解答</a> (空間図形の方程式)</li>
+      <li><a href="https://drive.google.com/file/d/1--YNJgQgULaFRORFErzi1Buw7fNUHsFG/view?usp=sharing">確認問題3および解答</a> (空間図形の方程式) &nbsp; <span style="color:magenta;">提出期限:
+          7/21 (火) 正午 &nbsp; 提出先: Google Classroom</span></li>
+    </ul>
+  </dd>
+
+  
+  
+<dt>2020年7月9日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの外積 
+    <ul>
+      <li>外積の定義と性質
+	<ul>
+	  <li>空間ベクトルの外積の定義</li>
+	  <li>ベクトルの外積の性質: 外積の歪対称性、双線形性</li>
+	  <li>歪対称性の系: 「同じベクトルの外積は零ベクトル」</li>
+	</ul>
+      <li>ベクトルの成分表示と外積: 双線形性を用いて
+      	<ul>
+	  <li>成分表示されたベクトルの外積公式の導出 &mdash; 双線形性を用いた &ldquo;展開&rdquo; によって基本ベクトル同士の内積に帰着する <br />
+	    &mdash; 内積の成分表示とほぼ同様の計算で導出出来ることに注目しよう<em>!!</em></li>
+	  <li>例題: ベクトルの外積</li>
+      </ul></li>
+      <li>平行六面体の体積と3次行列式
+	<ul>
+	  <li>3つの空間ベクトルが張る平行六面体</li>
+	  <li>平行六面体の体積 &mdash; スカラー3重積 (の絶対値) として</li>
+	  <li>3次行列式の定義: 「3次行列式=スカラー三重積」</li>
+	  <li>3次行列式の計算法: サラスの公式 (<span style="font-variant:small-caps;">Sarrus</span>&#39;s rule)</li>
+	  <li>問題演習: 平行六面体の体積</li>
+	  <li>3次行列式 (スカラー3重積) の符号の意味: 右手系か左手系か？</li>
+	</ul>
+      </li>
+  <li><a href="https://drive.google.com/file/d/1F_eV2mUWw_ffd1gpRZY4ApZbE3cNSZzn/view?usp=sharing">参考資料2</a> <a href="https://drive.google.com/file/d/1pDGU0_qJBFQcKfXkmM0UqBSXQ0hNMrAS/view?usp=sharing">演習問題解答</a> (ベクトルの外積)</li>
+   <li><a href="https://drive.google.com/file/d/1RxMqEeKCBvyZzGuBeQP8e2YPhIgc3n5J/view?usp=sharing">確認問題2および解答</a> (ベクトルの外積) &nbsp; <span style="color:magenta;">提出期限:
+             7/14(火) 正午 &nbsp; 提出先: Google Classroom</span></li>
+</ul>
+</dd>
+
+  
+<dt>2020年7月2日 (木)</dt>
+<dd>
+<ul>
+  <li>講義のガイダンス: 特にオンライン授業の進め方と成績評価について </li>
+  <li>ベクトルの内積
+    <ul>
+      <li>内積の定義と性質
+	<ul>
+	  <li>内積の定義 (復習)</li>
+	  <li>内積の図形的意味: 「正射影を取ったあとで &ldquo;大きさ&rdquo; の積を取る」</li>
+	  <li>内積の性質 &mdash; 特に 対称性 と 双線形性 を中心に</li>
+      </ul></li>
+      <li>ベクトルの成分表示と内積 &mdash; 内積の双線形性の応用として
+	<ul>
+	  <li>空間ベクトルの成分表示と基本ベクトル <em>e<sub>x</sub>, e<sub>y</sub>, e<sub>z</sub></em> との関係</li>
+	  <li>成分表示されたベクトルの内積公式の導出 &mdash; 双線形性を用いた &ldquo;展開&rdquo; によって基本ベクトル同士の内積に帰着する</li>
+	  <li>線形性を用いることで <span style="color:green;">幾何的な問題を代数的に扱ってしまえる</span> のが &ldquo;線形性のマジック&rdquo;</li>
+      </ul></li>
+      <li>平行四辺形の面積と2次行列式
+	<ul>
+	  <li>ベクトルの張る平行四辺形の面積
+	    <ul>
+	      <li>ベクトルの張る平行四辺形とは</li>
+	      <li>平行四辺形の面積公式 &mdash; 内積の応用として</li>
+	      <li>平行四辺形の面積公式: 問題演習</li>
+	  </ul></li>
+	  <li>平面ベクトルと2次行列式
+	    <ul>
+	      <li>平面ベクトルの成分表示と平行四辺形の面積</li>
+	      <li>2次行列式の定義</li>
+	      <li>問題演習: 平行四辺形の面積と2次行列式</li>
+	      <li>2次行列式の符号の意味 &mdash; ベクトルの位置関係 (最初のベクトルから見て反時計回りか時計回りか?)</li>
+	      <li>2次行列式の符号と反時計回り/時計回りの関係: 「時計回りにπ/2回転したベクトルとの内積を考える</li>
+	  </ul></li>
+      </ul></li>
+  </ul></li>
+  <li><a href="https://drive.google.com/file/d/1A8p3dIBUxyKUOVRPPZotlclkNgQb0S_o/view?usp=sharing">参考資料1</a> <a href="https://drive.google.com/file/d/1VS_SIaGZgQ3vz1rm6mwXVPrhzRQsI74L/view?usp=sharing">演習問題解答</a> (ベクトルの内積)</li>
+  <li><a href="https://drive.google.com/file/d/15UtubkZExogjWeml7fCGlx4iFkxTF9d2/view?usp=sharing">確認問題1および解答</a> (ベクトルの内積) &nbsp; <span style="color:magenta;">提出期限:
+             7/7(火) 正午 &nbsp; 提出先: Google Classroom</span></li>
+</ul>
+</dd>
+
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">第2ターム</span> (最終日以外各2コマ)</p>
+<p style="padding-left:25px;">
+    7月 &nbsp; 2日, 9日, 16日, 23日, 30日 (第2ターム最終週 / 学期末考査) 
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script style="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

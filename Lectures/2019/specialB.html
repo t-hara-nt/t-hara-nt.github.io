@@ -1,0 +1,827 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" href="../algebra_intro.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2019年度 数学特別講義B (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2019年度 > 数学特別講義B
+
+<hr>
+
+
+<h2>
+<span class="brushja">数学特別講義B</span> &nbsp; <span class="brusheng">Special Lecture on Mathematics B</span>
+</h2>
+
+<img src="../Adachi_Fermat.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Adachi_Fermat.jpeg" />
+
+<p>津田塾大学数学科 3年〜 (木曜1限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 南校舎 S105教室 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+ピエール・ド・フェルマーによる数学書『算術』への欄外の書き込みに端を発するフェルマーの最終定理 (フェルマー予想) は、1995年にイギリスの数学者アンドリュー・ワイルズによって証明が与えられるまでの実に360年もの間、整数論最大の未解決問題の1つとして君臨し続けてきた難問である。ワイルズによる最終解決までの間に数多の数学者たちがフェルマーの最終定理に挑み続けてきたが、その不断の努力と多角的な試みが現代整数論の劇的な発展に大きく貢献してきたことに疑いの余地はない。本講義は、フェルマーの最終定理をめぐる整数論の発展を概観することで、現代整数論の (ともすれば抽象的かつ難解な諸概念を) 具体例を通じて幅広く学ぶことを目的とした講義である。</p>
+
+<p>
+  教科書: 特定のテキストは指定しない。必要に応じて資料プリントを配布する予定である。
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>授業アンケート実施結果</span></h4>
+<ul style="list-style-type:none;">
+  <li style="margin: 0.3em 0em;"><span style="color:teal;">第1ターム</span> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1bdCcVwC3yW9oOT2ms7qtPiwEqcIlGw3H/view?usp=sharing">授業アンケート集計結果</a> &nbsp; <a href="https://drive.google.com/file/d/12I6xwrp9eFv0InypzX6f5jwaiW0xC-KS/view?usp=sharing">学期末レポート講評等</a></li>
+    <li style="margin: 0.3em 0em;"><span style="color:teal;">第3ターム</span> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1Hee8G1ix-amm59iTU4llYcQ00--3ZEin/view?usp=sharing">授業アンケート集計結果</a> <a href="https://drive.google.com/file/d/18Y_jPygBvIIBQgfC_3K58gmzLI80aiG-/view?usp=sharing">学期末レポート講評等</a></li>
+</ul>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:300px; box-shadow:5px 5px 5px #AAA;"><span style="color:green; text-decoration:underline;">2016年11月30日 (月)</span> は <span style="color:red;">休講</span> です</div>-->
+
+<ul style="list-style-type:none;">
+  <!--  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">期末試験は <span style="color:green;">2017年1月16日 (月)</span> (新年最初の講義時) 実施予定です。詳細は 12月5日配布の資料を参照のこと。</div>-->
+<!--  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">今年度の講義はすべて終了しました。半年間お疲れ様でした。<br />
+    採点講評・アンケート自由回答欄へのコメントは、用意出来次第アップロードします。
+    </div>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">2019年1月23日</span> &nbsp; <span style="color:magenta;">1月21日 (単位に関係ないスペシャル補講) の講義内容および、学力試験の結果速報を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2019年1月7日</span> &nbsp; 新年明けましておめでとうございます。1月7日実施の講義内容を公開しました。1月17日 (木) 17:30&mdash;19:00 が学期末考査、1月21日は答案の返却とフェルマーの最終定理についての解説です (出席は自由)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月25日</span> &nbsp; Merry Christmas<em>!!!</em> &mdash;12月25日の講義内容を公開しました。それでは良いお年をお迎えください m(_ _)m</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月17日</span> 12月17日の講義内容を更新しました。次回 (クリスマス; 年内最終講義) とその次の回 (年始の最初の講義) に授業アンケートを実施します。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月10日</span> &nbsp; 12月10日の講義内容を公開しました。年内の講義はあと2回です。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月3日</span> &nbsp; 12月3日の講義内容を公開しました。もう年の瀬ですね……ということで、期末試験の案内も配布しています。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月19日</span> &nbsp; 11月19日の講義内容を公開しました。次週11月26日は<span style="color:red;">出張のため休講</span> です!</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月13日</span> &nbsp; 11月12日の講義内容を公開しました。<span style="color:magenta;">参考資料5の演習問題の解答を公開しました。</span><span style="color:green;">今回は参考資料は配布しておりません!</span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月7日</span> &nbsp; 11月7日の講義内容を公開しました。<span style="color:magenta;">参考資料4の演習問題4-2.の解答を公開しました。</span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月30日</span> &nbsp; 10月29日の講義内容を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月22日</span> &nbsp; 10月22日の講義内容を公開しました。</li>-->
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月30日</span> &nbsp; 1月30日 (最終回) の講義内容を公開しました。1年間お疲れ様でした<em>!!</em></li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月16日</span> &nbsp; 1月16日の講義内容を公開しました。参考資料24については、後日演習問題付きのものに差し替えます。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月9日</span> &nbsp; 1月9日の講義内容を公開しました。参考資料は、作成次第差し替えます (金曜日にはアップ予定)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月6日</span> &nbsp; 第4ターム 学期末レポートのアナウンスへのリンクが間違っていたようなので修正しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月23日</span> &nbsp; 第3ターム レポート講評を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月19日</span> &nbsp; 12月19日の講義内容を公開しました。<span style="color:magenta;">学期末レポートについて告知しました。</span> <span style="color:orange;">次回 (12/26) は休講</span> ですので、年内の講義はこれで終了です。良いお年をお迎え下さい ノシ</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月12日</span> &nbsp; 12月12日の講義内容を公開しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月5日</span> &nbsp; 12月5日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月30日</span> &nbsp; 第3ターム授業アンケート集計結果を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月28日</span> &nbsp; 11月28日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月21日</span> &nbsp; 11月21日の講義内容を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月14日</span> &nbsp; 11月14日の講義内容を公開しました。これにて第3ターム終了です<em>!!</em> <span style="color:magenta;">レポートは11月29日 (金)16:00 まで<em>!!</em></span></li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月7日</span> &nbsp; 11月7日の講義内容を公開しました。<span style="color:magenta;">今回配布予定だった資料は次回お配りします<em>!!</em></span> (ごめんなさい m(_ _)m)</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月31日</span> &nbsp; 10月31日の講義内容を公開しました。<span style="color:magenta;">今回は配布資料はありません<em>!!</em></span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月24日</span> &nbsp; 10月24日の講義内容を公開しました。<span style="color:magenta;">学期末レポートについて告知しました。</span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月10日</span> &nbsp; 10月10日の講義内容を公開しました。10月17日は津田塾祭準備で休講のため、次回の講義は <span style="color:magenta;">10月24日 (木)</span> です<em>!!</em></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月3日</span> &nbsp; 10月3日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月26日</span> &nbsp; 9月26日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月19日</span> &nbsp; 9月19日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月12日</span> &nbsp; 9月12日の講義内容を公開しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月18日</span> &nbsp; 学期末レポート講評、授業アンケート実施結果等 (第1ターム) をアップロードしました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月13日</span> &nbsp; 6月13日の講義内容を公開しました。第1タームの講義は以上です。お疲れさまでした<em>!!</em></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月6日</span> &nbsp; 6月6日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月30日</span> &nbsp; 5月30日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月23日</span> &nbsp; 5月23日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月16日</span> &nbsp; 5月16日の講義内容を公開しました。<span style="color:magenta;">参考資料2の演習課題2-2, 2-3 に誤植がありましたので、赤字で修正しました。</span> (指摘してくださった方、ありがとうございます)</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月9日</span> &nbsp; 5月9日の講義内容を公開しました。第1タームの学期末レポートについては、次回 (5月16日の講義) のときに周知します。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月25日</span> &nbsp; 4月25日の講義内容を公開しました。次回は5月9日 (木) です。良いGWを<em>!!</em></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月18日</span> &nbsp; 4月18日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月11日</span> &nbsp; 4月11日の講義内容を公開しました。資料が足りなくてすみません。貰っていない方は下記リンクからダウンロードしてください。</li>
+<li>初回の講義は <span style="color:magenta;">4月11日 (木)</span> です。
+</ul>
+
+
+
+<h4><span>講義内容</span></h4>
+
+
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">11月21日の講義で、小テスト1&ndash;7 の得点集計票を配布しました。<span style="color:red;">必ず自分で確認して</span> おかしな箇所があれば証拠書類とともに申し出て下さい。たとえ得点集計票の記載事項に誤りがあったとしても <span style="color:red;">本人からの訂正の申し出がない場合には、得点票の集計結果のまま最終成績に反映させます</span>。</div>-->
+
+<dl class="diary" style="clear:both;">
+  <dt>2020年1月30日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>レベル付きモジュラー形式と谷山&ndash;志村予想
+	    <ul>
+	      <li>谷山&ndash;志村予想とモジュラー性 (復習)</li>
+	      <li>モジュラー性の例: ハッセ&ndash;ヴェイユ <em>L</em> 関数とエータ積の展開を比較してみる</li>
+	  </ul></li>
+	  <li>谷山&ndash;志村予想とフェルマーの最終定理
+	    <ul>
+	      <li>フライ曲線の定義: フェルマー方程式の非自明な解から作られる &ldquo;特異な&rdquo; 楕円曲線</li>
+	      <li>フライ&ndash;セール&ndash;リベの定理: &ldquo;フライ曲線はモジュラーでない&rdquo; <em>!!</em></li>
+	      <li>ワイルズの仕事: 半安定な楕円曲線に対する谷山&ndash;志村予想の解決 <br />
+		→ フェルマーの最終定理解決<em>!!</em></li>
+	  </ul></li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1aKGsWuWHjx63Z0fMqKNB1F9uQ2TtUHn9/view?usp=sharing">参考資料25</a> (谷山&ndash;志村予想とフェルマーの最終定理) 
+      </li>
+    </ul>
+講義は以上です。半年間お疲れ様でした<em>!!</em>
+  </dd>
+
+  <dt>2020年1月13日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>モジュラー形式のフーリエ級数展開 (続)
+	    <ul>
+	      <li>アイゼンシュタイン級数のフーリエ級数展開 (続) </li>
+	      <li>ラマヌジャンのデルタ関数の無限積表示とラマヌジャンのタウ関数</li>
+	      <li>ラマヌジャンの <em>L</em> 関数とそのオイラー積表示について</li>
+	    </ul>
+	  </li>
+	  <li>レベル付きモジュラー形式と谷山&ndash;志村予想
+	    <ul>
+	      <li>合同部分群および (Γ<sub>0</sub>型) レベル付きモジュラー形式の定義</li>
+	      <li>モジュラー形式のヘッケ <em>L</em> 関数の定義: フーリエ係数に関するディリクレ級数として</li>
+	      <li>谷山&ndash;志村予想の主張の紹介: <em>L</em> 関数の対応の観点から</li>
+	    </ul></li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1VzAar9gIb8rNnZUpN2MfH-GcM8irkVus/view?usp=sharing">参考資料24</a> (レベル付きモジュラー形式と谷山志村予想) <br />
+	<strike>演習問題は後日更新します。</strike> 演習問題更新しました (2020/01/29)
+      </li>
+    </ul>
+    次回 (1/30; 最終回<em>!!</em>&thinsp;) はモジュラー性の例 (参考資料23の例) を概観した後、谷山&ndash;志村予想とフェルマーの最終定理の関係 (フライ曲線の非存在性) について解説します。
+  </dd>
+
+  <dt>2020年1月9日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>モジュラー形式 (続)
+	    <ul>
+	      <li>復習: 重さ <em>2k</em> のモジュラー形式と尖点形式の (天下り式の) 定義</li>
+	      <li>モジュラー形式の例2: ラマヌジャンのデルタ関数 (重さ12の尖点形式) <br />
+
+	      ※ <em>G<sub>4</sub></em> の3乗と <em>G<sub>6</sub></em> の6乗 (どちらも重さ12) の線形結合の係数を巧く選んで、<em>z</em> (の虚部) を無限大にしたときの極限値が打ち消しあうようにしている<em>!!</em></li>
+	    </ul>
+	    ※ ラマヌジャンのデルタ関数については、年明けに補足する予定。
+	  </li>
+	  <li>モジュラー形式のフーリエ級数展開
+	    <ul>
+	      <li>モジュラー関数が周期1の周期関数であること: モジュラー性を用いて</li>
+	      <li>フーリエ級数展開: 周期関数の一般論を仮定して</li>
+	      <li>アイゼンシュタイン級数のフーリエ級数展開: cot <em>z</em> の2つの表示を利用して <br />
+		※ 途中まで。残りは次回</li>
+	  </li>
+	</ul>
+	  <li><a href="https://drive.google.com/file/d/1q7Q-0Y0d-MGpo1SCuTq4BnKtbSJ8FisC/view?usp=sharing">参考資料23</a> (モジュラー形式のフーリエ級数展開) <br />
+	※ コンパイルと間違えてデータ消しちゃいました (T_T) &thinsp; 作るのは大変なのに、消えるのは一瞬ですね…… <br />
+	復元 (再作成) が完成次第差し替えます
+      </li>
+    </ul>
+    次回はフーリエ級数展開の導出の続きとレベル付き保型形式、谷山志村予想について
+  </dd>
+
+  <dt>2019年12月26日 (木)</dt>
+  <dd>出張のため <span style="color:red;">休講</span></dd>
+
+  <dt>2019年12月19日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>ポワンカレ上半平面とメービウス変換
+	    <ul>
+	      <li>ポワンカレ上半平面の定義</li>
+	      <li>参考: 双曲平面としてのポワンカレ上半平面と非ユークリッド幾何学</li>
+	      <li>メービウス変換の定義</li>
+	      <li>参考: &ldqio;円円対応&rdquo; としてのメービウス変換</li>
+	      <li>モジュラー群 (整数係数特殊線形群) の定義 <br />
+		モジュラー群はメービウス変換によってポワンカレ上半平面に作用する</li>
+	    </ul>
+	  </li>
+	  <li>モジュラー形式
+	    <ul>
+	      <li>重さ <em>2k</em> のモジュラー形式と尖点形式の (天下り式の) 定義</li>
+	      <li>モジュラー形式の例1: アイゼンシュタイン級数 <br />
+		正則性, モジュラー性, 尖点での正則性の確認の方針</li>
+	    </ul>
+	    ※ ラマヌジャンのデルタ関数については、年明けに補足する予定。
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/19Fx9CtHGR4ltRNAprZh-VXfnmpiYU1a8/view?usp=sharing">参考資料22</a> (モジュラー形式の定義と例) <br />
+	※ 脚注の番号が不適合 (注2が2つある) であったので修正しました。<br />
+	※ 脚注2 (ユークリッドの平行線の公準の解説の方) の「内閣」はもちろん「内角」の誤植です。 <br />
+	※ モジュラー形式の定義 (定義22.4) で、<em>k</em> は0以上の整数としてください (自然数でも間違いとまでは言い切れませんが) <br />
+	以上の誤植は、リンク先ファイルでは修正済みです。
+      </li>
+      <li><a href="https://drive.google.com/file/d/1RcwyLJbhskY4B6MsEYx905n28MraBbKX/view?usp=sharing">学期末レポートについて</a> (第4ターム) <br />
+	※ プリントにも記載したように、今タームは <span style="color:magenta;">文献の引用の仕方</span> についてはシビアにチェックしますので、ご了承ください。 <br />
+      ※ <span style="color:magenta;">4年生は提出締切・場所に注意すること<em>!!</em></li>
+    </ul>
+    次回はモジュラー形式のフーリエ級数展開の話とモジュラー曲線について (そんなに話できなそうだけど) <br />
+    それでは良いお年を<em>!!</em>
+  </dd>
+
+  <dt>2019年12月12日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>楕円曲線の <bf>F</bf><sub><em>p</em></sub>有理点
+	    <ul>
+	      <li>楕円曲線の法 <em>p</em> 還元と <bf>F</bf><sub><em>p</em></sub>有理点の集合</li>
+	      <li><bf>F</bf><sub><em>p</em></sub>有理点の計算例</li>
+	      <li><em>p</em> 欠損の定義とその分布, 虚数乗法を持つ / 持たない楕円曲線 <br />
+	      … <em>p</em> 欠損の分布とモジュラー形式の強い関係を示唆するのが谷山&ndash;志村予想</li>
+	      <li>楕円曲線の良い還元と悪い還元</li>
+	      <li>楕円曲線のハッセ&ndash;ヴェイユ <em>L</em> 関数の定義</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1ZTM7BbeYHKutj52ixLYb0uYPv7VDone4/view?usp=sharing">参考資料21</a> (楕円曲線の還元とハッセ&ndash;ヴェイユの <em>L</em> 関数) <br />
+	※ 脚注2の「情報 ×」は「乗法 ×」の誤植です。 <br />
+	※ ハッセの不等式 (定理-定義21.5, 演習問題21-5.) の不等号に等号が入っていました。正しくは |<em>a<sub>p</sub></em>(<em>E</em>)| <span style="color:red;"><</span> 2√<em>p</em> です。 <br />
+	以上の誤植は、リンク先ファイルでは修正済みです。
+      </li>
+    </ul>
+  次回はモジュラー形式超入門 &nbsp; ※12/26は <span style="color:red;">休講</span> の予定です<em>!!</em>
+  </dd>
+
+  
+  <dt>2019年12月5日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>楕円曲線の有理点
+	    <ul>
+	      <li>楕円曲線の群構造の復習</li>
+	      <li>楕円曲線の有理点の集合が部分群をなすこと (モーデル&ndash;ヴェイユ群)</li>
+	      <li>モーデル&ndash;ヴェイユの定理: モーデル&ndash;ヴェイユ群は有限生成アーベル群</li>
+	      <li>捩れ点の構造: メイザーの捩れ点定理、ナーゲル&ndash;ルッツの定理</li>
+	      <li>例題: 捩れ点の決定</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1IKcFojtDrgiGo05APylKfNSTyCH6QwWZ/view?usp=sharing">参考資料20</a> (楕円曲線の有理点) <br />
+	※ n<0 のときの [n](P) の定義で−が1つ余分についてました。 <br />
+	       ※ メイザーの定理の m≧10 は m≦10 の誤植です。 <br />
+	       ※ ナーゲル&ndash;ルッツの定理の (2) で <em>y<sub>0</sub></em> の指数2が抜けていました (いずれもリンク先では訂正済み)</li>
+	       </ul>
+  次回は楕円曲線の還元とハッセ&ndash;ヴェイユの <em>L</em> 関数について  
+  </dd>
+  
+  <dt>2019年11月28日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線 (続)
+	<ul>
+	  <li>楕円曲線
+	    <ul>
+	      <li>楕円曲線の定義とワイエルシュトラスの標準形</li>
+	      <li>楕円曲線の例 (ユークリッド平面内の曲線として)</li>
+	  </ul></li>
+	  <li>&ldquo;無限遠点&rdquo; と射影平面
+	    <ul>
+	      <li>&ldquo;無限遠点&rdquo; の考え方 &mdash; 平行な2直線は &ldquo;無限遠&rdquo; で交わっていると考える</li>
+	      <li>&ldquo;無限遠点&rdquo; の定義、射影平面=ユークリッド平面+&ldquo;無限遠点&rdquo;</li>
+	      <li>射影平面の &ldquo;作り方&rdquo;</li>
+	    </ul>
+	  </li>
+	  <li>楕円曲線の群構造
+	    <ul>
+	      <li>単位元 (&ldquo;無限遠点&rdquo;) の定義</li>
+	      <li>楕円曲線の加法の定義、加法に関して可換群となること (主張のみ)</li>
+	      <li>楕円曲線の2点の和の計算例</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1Wry6VIUj3_ycsFCuIZGjhsWu4Lgtvpzy/view?usp=sharing">参考資料19</a> (楕円曲線とその群構造、射影平面の幾何の基礎) </li>
+      ※ 未配布です。次回配布します (すみません) <br />
+      ※ 次回は楕円曲線の有理点の構造についてお話しする予定です。
+    </ul>
+  </dd>
+
+  <dt>2019年11月21日 (木)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの最終定理と楕円曲線
+	<ul>
+	  <li>ピタゴラス数と単位円の有理点
+	    <ul>
+	      <li>ピタゴラス数と単位円上の有理点との対応</li>
+	      <li>単位円上の有理点の無限構成: 適切な直線との交点として</li>
+	  </ul></li>
+	  <li>フェルマーの最終定理とフェルマー曲線
+	    <ul>
+	      <li>フェルマー曲線の定義と、最終定理との関係 <br />
+		… フェルマー曲線上には自明でない有理点は存在しない (だろう)</li>
+	      <li>代数曲線の非特異性、種数の定義とその &ldquo;図形的&rdquo; な意味</li>
+	      <li>種数と有理点の関係</li>
+	      <li>モーデル&ndash;ファルティングスの定理: 種数が2以上の代数曲線の有理点は有限個</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1_GaGMa0bHXMM94QzlCsu82kOq_RWP4dP/view?usp=sharing">参考資料18</a> (ピタゴラス数と単位円、フェルマー曲線の有理点) </li>
+      ※ 次回から少しずつ楕円曲線の幾何学に入っていきます。
+
+    </ul>
+  </dd>
+
+  <dt>2019年11月14日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li>類数とフェルマーの最終定理
+	    <ul>
+	      <li>クンマーの定理の証明の概略
+		<ul>
+		  <li>円分整数を用いた因数分解と、各因子の &ldquo;理想数&rdquo; としての最大公約数の計算</li>
+		  <li>最大公約 &ldquo;理想数&rdquo; に応じる場合分け</li>
+		  <li>〈ケース2〉の無限降下法による証明方針</li>
+		  <li>&ldquo;理想素因子&rdquo; と正則性の条件がどこで活かされているかの解説</li>
+		</ul>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1SsublqnDVtzxdIrnwwagj9vEABQMTzvs/view?usp=sharing">参考資料17</a> (クンマーの定理の証明の概略) </li>
+      ※ 次回 (第4ターム) からは、楕円曲線とフェルマーの最終定理の関係について解説します (がらっと雰囲気が変わります)。
+
+    </ul>
+  </dd>
+
+  <dt>2019年11月7日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li>類数とフェルマーの最終定理
+	    <ul>
+	      <li>ラメによるフェルマーの最終定理の証明のアイデア (復習)</li>
+	      <li>クンマーのアイデア: 理想素因子分解を用いる → 理想数と実際の數との差を知りたい<em>!!</em></li>
+	      <li>理想数の同値関係の定義、理想数の類群 (イデアル類群) の定義</li>
+	      <li>イデアル類群の有限性と類数の定義</li>
+	      <li>正則素数に対するフェルマーの最終定理 (クンマーの定理) の紹介</li>
+	      <li>クンマーの判定法: <em>p</em> が正則 ⇔ <em>p</em> が第 (<em>p</em>-3) までの関&ndash;ベルヌーイ数の分子を割り切らない</li>
+	      <li>関&ndash;ベルヌーイ数の定義とファウルハーバーの公式</li>
+	      <li>非正則素数のイデアル類群の <em>p</em> 部分と岩澤理論</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li><a href="https://drive.google.com/file/d/1N_yPkzvsxJT5Ybx930FNHYLw8AKIC_cp/view?usp=sharing">参考資料16</a> (イデアル類群と類数について) </li>
+		※ 次回、正則素数に対するフェルマーの最終定理の証明の概略を解説して第3タームは終了です<em>!!</em>
+
+    </ul>
+  </dd>
+
+  
+  <dt>2019年10月31日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li>クンマーの &ldquo;理想数&rdquo; の理論 (続)
+	    <ul>
+	      <li>&ldquo;理想素因子&rdquo; を取り出すアイデア: <em>q</em> の素因子のうち1つだけが欠けている円分整数を「試薬」として用いる</li>
+	      <li>&ldquo;理想素因子&rdquo; の定義</li>
+	      <li>円分整数の &ldquo;理想素因子&rdquo; 分解とその一意性</li>
+	  </ul></li>
+	  <li>デデキントのイデアル論
+	    <ul>
+	      <li>&ldquo;理想数&rdquo; からイデアル (集合) へ &mdash; &ldquo;理想数&rdquo; で割り切れる数の集合を考える</li>
+	      <li>&ldquo;理想数&rdquo; で割り切れる数の集合の性質</li>
+	      <li>イデアルの定義と例</li>
+	      <li>有理整数環では、2元生成のイデアルは最大公約数で生成される単項イデアルと一致 (1次不定式論の帰結)</li>
+	      <li>クンマーの例のイデアル論的解釈</li>
+	    </ul>
+	  </li>
+	</ul>
+		※ 次回、次々回は &ldquo;理想素因子&rdquo; 分解を用いた正則素数に対するフェルマーの最終定理の証明の概略 (クンマー) を扱う予定。
+
+    </ul>
+  </dd>
+
+  <dt>2019年10月24日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li>復習と補足: 有理素数の円分整数による &ldquo;素元分解&rdquo; <br />
+	    <em>q<sup>f</sup></em>≡1 (mod <em>p</em>) を満たす有理素数は、或る素元の (<em>p</em>&thinsp;−1) 個の共役のうちの (<em>p</em>&thinsp;−1)/<em>f</em> 個の積として表される (はず) </li>
+	  <li>クンマーの &ldquo;理想数&rdquo; の理論
+	    <ul>
+	      <li>有理素数の &ldquo;素元分解&rdquo; が存在しない例 <br />
+		23次円分体に於いて、ノルムが 47, 139 となる素元 (円分整数) は存在しない<em>!!</em></li>
+	      <li>クンマーのアイデア: 47, 139 は &ldquo;理想素因子&rdquo; の22個の共役の積に &ldquo;仮想的に&rdquo; 分解しており、組み合わさることで実在する円分整数となる<em>!!</em> <br />
+	      &ldquo;理想素因子で割り切れている&rdquo; ことをどのようにして (絵空事を持ち出さずに) 定式化するか<em>?</em></li>
+	  </ul></li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1ToS7xkOqECV_wETMODrEv8dp0b7F19Xn/view?usp=sharing">学期末レポートについて</a> (第3ターム)</li>
+      <li><a href="https://drive.google.com/file/d/1E2Pv2sDEI6kV_PbTN1skQtSpa8shM4KV/view?usp=sharing">参考資料15</a> (理想素因子とイデアルとの関係) </li>
+      ※ 次回は &ldquo;理想素因子&rdquo; の定式化と、イデアルとの関係について扱う予定です。
+  </dd>
+  
+  <dt>2019年10月17日 (木)</dt>
+  <dd>津田塾祭準備のため <span style="color:red;">休講</span></dd>
+  
+ <dt>2019年10月10日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li><em>k−ζ<sub>p</sub></em> の素因子の性質 (続)
+	    <ul>
+	      <li>定理: 仮定の元で、素元 <em>π</em> のノルムは <em>q<sub>π</sub></em> と一致
+		<ul>
+		  <li>証明の方針: ケース1とケース2で大きく異なる</li>
+		  <li>完全分岐する素数 <em>p</em> と完全分解する素数</li>
+	      </ul></li>
+	    </ul>
+	  <li>円分整数の素元を求めて
+	    <ul>
+	      <li><em>p=5,7</em> のときの素元の計算例</li>
+	      <li><em>p=23</em> のとき、ノルムが 47 となる素元は存在しない (予告)</li>
+	    </ul>
+	  </li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1PTTXZX_FF0rjcgii4UxO6MY3vMi5GNr3/view?usp=sharing">参考資料14</a> (クンマーの理想素因子について) <br />
+      ※ 式1 の左辺を 47 から 47・139 に修正しました (酷い誤植ですね、すみません)。</li>
+      ※ 次回はクンマーによる &ldquo;理想素因子&rdquo; の概念の紹介と、現代のイデアルの概念との関係について扱う予定
+  </ul></dd>
+
+  <dt>2019年10月3日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論 (続)
+	<ul>
+	  <li>素元と既約元
+	    <ul>
+	      <li>有理素数の2つの側面: 復習</li>
+	      <li>既約元と素元の定義</li>
+	      <li>補題: 円分整数環の素元 <em>π</em> に対し、<em>π</em> で割り切れる有理素数が唯一つ存在する</li>
+	  </ul></li>
+	  <li>円分整数の合同式
+	    <ul>
+	      <li>円分整数の合同式の定義</li>
+	      <li>補題: 円分整数を法とする有理整数間の合同式を、有理整数を法とする合同式に帰着させる方法</li>
+	    </ul>
+	  </li>
+	  <li><em>k−ζ<sub>p</sub></em> の素因子の性質
+	    <ul>
+	      <li>仮定 <em>π</em> | (<em>k−ζ<sub>p</sub></em>) から従うこと: 円分整数の世界での議論を有理整数の世界での議論に帰着出来る</li>
+	      <li><em>k, q<sub>π</sub></em> の満たすべき条件</li>
+	      <li>定理: 仮定の元で、素元 <em>π</em> のノルムは <em>q<sub>π</sub></em> と一致 (証明は次回)</li>
+	      <li>コメント: 定理の逆も従うので、ノルムが素数となる円分整数を見つければそれが素元となる</li> 
+	    </ul>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/13gj24LORT-1uHjBVRD4y0jpulfVPZx7K/view?usp=sharing">参考資料13</a> (クンマーの円分整数論: <em>k−ζ<sub>p</sub></em> の素因子を求めて)</li>
+      ※ 演習問題13-5, 演習問題13-6 に落丁がありました (次回修正版を配布します)。リンク先では演習問題の落丁は <span style="color:red;">赤字で</span> 修正してあります。<br />
+      ※ 次回は、定理の証明とクンマーによる &ldquo;素元捜し&rdquo; のテクニックの紹介です (時間があれば理想数の話の前振り)
+  </ul></dd>
+
+  
+  <dt>2019年9月26日 (木)</dt>
+  <dd>
+    <ul>
+      <li>クンマーの円分整数論
+	<ul>
+	  <li>円分整数 <em>cyclotomic integers</em>
+	    <ul>
+	      <li>1の <em>n</em> 乗根について (復習)</li>
+	      <li>円分整数の定義</li>
+	      <li>クンマーの記法と注意: 違う多項式が同じ円分整数を表すことがある</li>
+	      <li>円分整数に対する約数・倍数の定義、単数の定義
+	  </ul></li>
+	  <li>円分単数のノルム (<em>n=p</em> が奇素数の場合)
+	    <ul>
+	      <li>共役元の定義とノルムの定義</li>
+	      <li>円分整数のノルムの計算例 &mdash; 計算に少しだけ工夫して</li>
+	      <li>円分整数のノルムは0以上の有理整数
+		<ul>
+		  <li>ノルムが0となるのはもとの数が0のときのみ</li>
+		  <li>ノルムが1となるのはもとの数が単数のときのみ</li>
+		</ul> (証明は割愛: 参考資料12の命題12.9の証明を参照)</li>
+	      <li>参考: ノルムの計算の工夫とガロワ理論の関係</li>
+	    </ul>
+	  </li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1slJfhMpr3KgBWJcLLDGJero9pn0GJ7wD/view?usp=sharing">参考資料12</a> (クンマーの演習円分論: 序論)</li>
+      ※ 演習問題12-1. の等式の最後の <em>ζ<span style="color:red;">n</span><sup><span style="color:red;">n</span>-1</sup></em> は <em>ζ<sub><span style="color:red;">n</span></sub><sup><span style="color:red;">n</span>-1</sup></em> の誤植です (リンク先では修正済み)<br />
+      ※ 参考資料12の最後の命題は12.7ではなく12.10でした (したがって演習問題12-6. も命題12.10の証明となります)。リンク先では番号修正済みです。<br />
+      ※ 次回は、クンマーの考察に沿って円分整数の素元について探っていきます。
+  </ul></dd>
+
+  
+  <dt>2019年9月19日 (木)</dt>
+  <dd>
+    <ul>
+      <li><em>n=4,3</em> 以降の展開 (続)
+	<ul>
+	  <li>ソフィー・ジェルマンの定理 (続)
+	    <ul>
+	      <li>ソフィー・ジェルマンの定理の一般形の証明
+		<ul>
+		  <li>ソフィー・ジェルマンの定理の着眼点<br />
+		    議論するのに &ldquo;都合の良い素数&rdquo; (での剰余類) を考える</li>
+	      </ul></li>
+	  </ul></li>
+	  <li><em>n=4,3</em> 以降の証明の経緯</li>
+	  <li>1847年の事件
+	    <ul>
+	      <li>ラメによる &ldquo;複素数の範囲での因数分解&rdquo; を用いるアイデア</li>
+	      <li>クンマーの指摘: &ldquo;拡張した整数の世界&rdquo; では素因数分解の一意性は成り立たない<em>!!</em></li>
+	      <li>&ldquo;素因数分解の一意性&rdquo; が成り立たない例 &mdash; 2次体の整数環の場合</li>
+	      <li>クンマーのアイデア: 理想数 <em>ideale Zahlen</em> とは</li>
+	    </ul>
+	  </li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1ij-772WPDN-QLZW-ksHZaz6Fwo7fQ4N3/view?usp=sharing">参考資料11</a> (ラメ&ndash;コーシーの争いからクンマーの円分整数論へ)</li>
+      ※ 演習問題番号が 13-** となっていたので 11-** に直しておいてください (リンク先の資料は修正してあります) <br />
+      ※ 次回からは、クンマーの円分整数論を通じて理想数のアイデアに迫っていく予定です
+  </ul></dd>
+
+  <dt>2019年9月12日 (木)</dt>
+  <dd>
+    <ul>
+      <li>第1タームの復習、合同式について</li>
+      <li><em>n=4,3</em> 以降の展開
+	<ul>
+	  <li>ソフィー・ジェルマンの定理
+	    <ul>
+	      <li>フェルマーの最終定理の第1の場合 / 第2の場合</li>
+	      <li>ソフィー・ジェルマンの定理の主張: <em>q=2p+1</em> が素数ならば、<em>n=p</em> でのフェルマーの最終定理の第1の場合は正しい</li>
+	      <li>ソフィー・ジェルマン素数について</li>
+	      <li>補題: <em>(a<sup>p</sup>+b<sup>p</sup>)/(a+b)</em> の性質</li>
+	      <li>ソフィー・ジェルマンの定理の一般形: <em>p</em> が法 <em>q</em> で <em>p</em> 乗数でなく、かつ法 <em>q</em> での (指数 <em>p</em> の) フェルマー方程式が自明な解しか持たないような奇素数 <em>q</em> が存在するならば、<em>n=p</em> でのフェルマーの最終定理の第1の場合は正しい</li>
+	      <li>ソフィー・ジェルマンの定理 (<em>q=2p+1</em>が素数の場合) の一般形からの導出 <br />
+		&mdash; フェルマーの小定理と関係式 <em>q=2p+1</em> を組み合せて</li> 
+	  </ul></li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1u1daT3CatGEYscnBrEAtLEHlKJIW0sDi/view?usp=sharing">参考資料10</a> (ソフィー・ジェルマンの定理)</li>
+      ※ 次回はソフィー・ジェルマンの定理の一般形の証明からです。
+  </ul></dd>
+
+  <br />
+  <p style="text-align:center;">〜夏休み〜</p>
+  <br />
+
+  <dt>2019年6月6日 (木)</dt>
+  <dd>
+  <ul>
+    <li>ガウスの整数の応用 (続)
+      <ul>
+	<li><em>n=4</em> でのフェルマーの最終定理 &mdash; ガウスの整数を用いて
+	  <ul>
+	    <li>主張: <em>n=4</em>でのフェルマー方程式は、非自明なガウスの整数解を持たない</li>
+	    <li>方針: ガウスの整数の素因数分解の一意性と矛盾させる <br />
+	    &nbsp; &mdash; 素因子 <em>λ=1-i</em> に着目する</li>
+	    <li>証明の概略 (ヒルベルトの証明?) <br />
+	      ※ 高木貞治『初等整数論講義』も参照にしました。</li>
+	    <li>補足: アイゼンシュタインの整数を用いると、同様の議論で <em>n=4</em> でのフェルマーの最終定理も証明出来る (ガウスの証明) <br />
+	      → 整数を &ldquo;拡張して&rdquo; フェルマー方程式を因数分解すれば、最終定理が証明出来るのでは?  <br />
+	      &nbsp; … 代数的整数論の世界へ (第3タームへと続く)</li>
+	  </ul>
+    </ul></li>
+    <li><a href="https://drive.google.com/file/d/1HiG5wKNmDOT-VA9d2xpVcPRyGFVWdhiO/view?usp=sharing">参考資料9</a> (ガウスの整数の応用2)</li>
+    <span style="color:magenta;">第1タームの講義は以上で終了です</span> &nbsp; お疲れさまでした<em>!!</em>
+  </ul>
+  </dd>
+
+  
+  <dt>2019年6月6日 (木)</dt>
+  <dd>
+  <ul>
+    <li>ガウスの整数 (続)
+      <ul>
+	<li>ガウスの素数の分類
+	  <ul>
+	    <li>ガウスの素数の分類の復習</li>
+	    <li>複素平面上で見たガウスの素数 &mdash; ガウスの絨毯</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li>ガウスの整数の応用
+      <ul>
+	<li>ピタゴラス数とガウスの整数
+	  <ul>
+	    <li>原始的ピタゴラス数のディオファントスの公式の復習</li>
+	    <li>方針: x<sup>2</sup>+y<sup>2</sup>=(x+yi)(x-yi) と因数分解</li>
+	    <li>命題: 互いに素なガウスの整数の積が平方数なら、それぞれのガウスの整数は平方数と同伴になる</li>
+	    <li>ガウスの整数を用いたディオファントスの公式の証明: 特にガウスの単数, 同伴の扱いに注意して</li>
+	  </ul>
+    </ul></li>
+    <li><a href="https://tsuda.ks-enq.com/c8/Login">授業評価アンケート</a> を実施しました。<br />
+本日出席していない / 回答していない方は、6月19日 (水) までに上記リンクよりログインして回答してください。ご協力をお願いします (特に自由回答欄に要望・感想などを少しでも書いていただけると嬉しいです)</li>
+    <li><a href="https://drive.google.com/file/d/1v8RwAj29baNgzPMMVFsQZIJqosc4lvtA/view?usp=sharing">参考資料8</a> (ガウスの整数の応用1)</li>
+  </ul>
+  </dd>
+  
+  <dt>2019年5月30日 (木)</dt>
+  <dd>
+  <ul>
+    <li>ガウスの整数 (続)
+      <ul>
+	<li>割り算の定理 (続)
+	  <ul>
+	    <li>割り算の計算法: 複素数平面上で α/δ に &ldquo;一番近いガウスの整数&rdquo; を商とする</li>
+	</ul></li>
+	<li>割り算の定理から広がる世界: ユークリッドの互除法、ベズーの補題、ユークリッドの補題、素因数分解の存在と一意性定理</li>
+	<li>ガウスの素数の分類
+	  <ul>
+	    <li>有理素数は、ガウスの素数であるかガウスの素数のノルムとして表される</li>
+	    <li>ガウスの素数の分類</li>
+	    <li>4で割ると1余る奇素数が、或るガウスの素数のノルムとして表されることのガウスの整数を用いた説明</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1UzSzeLiD-vGjwU0mXol8Zz3ii5ZV8Fnb/view?usp=sharing">参考資料7</a> (ガウスの整数3)</li>
+  </ul>
+  </dd>
+
+  <dt>2019年5月23日 (木)</dt>
+  <dd>
+  <ul>
+    <li>ガウスの整数 (続)
+      <ul>
+	<li>ガウスの整数とノルム
+	  <ul>
+	    <li>ノルムの定義，ガウスの単数の定義</li>
+	    <li>ガウスの整数が単数であるための必要十分条件は、ノルムが1となること</li>
+	    <li>ガウスの単数の決定</li>
+	    <li>ノルムの応用</li>
+	</ul></li>
+	<li>割り算の定理
+	  <ul>
+	    <li>割り算の定理の主張</li>
+	    <li>例題: ガウスの整数の商と余りの計算</li>
+      </ul></li></ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1r5rq0984RGTTi867KoFo93AxYjAVEVXY/view?usp=sharing">参考資料6</a> (ガウスの整数2)</li>
+  </ul>
+  </dd>
+
+  
+  <dt>2019年5月16日 (木)</dt>
+  <dd>
+  <ul>
+    <li>フェルマーの無限降下法 (続)
+      <ul>
+	<li>肯定的な命題への応用: フェルマーの2平方和定理 (無限降下法による証明)
+	  <ul>
+	    <li>「<em>x^2+y^2=pn</em> を満たす整数 <em>x,y</em> が存在する」という形の命題に無限降下法を用いる</li>
+	    <li>Step 1. 平方剰余の相互法則の第1補充法則を用いて <em>x^2+1=pn<sub>0</sub></em> が成り立つことを示す</li>
+	    <li>割り算とブラーマグプタの公式を用いて、より小さい <em>n</em> でも命題が成り立つことを示す</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li>ガウスの整数
+      <ul>
+	<li>ガウスの整数の定義</li>
+	<li>2平方和定理の意味: 4で割ると1余る奇素数は、ガウスの整数の世界ではさらに分解する<em>!!</em></li>
+	<li>ガウスの単数の定義</li>
+      </ul>
+      次回はガウスの単数が4つしかないことを証明したのちに、ガウスの素数について考察します。
+    </li>
+    <li><a href="https://drive.google.com/file/d/1Mp1LyKsycr1cY4o_Ri6ikg9gT7Ue66Tz/view?usp=sharing">学期末レポートについて</a></li>
+    <li><a href="https://drive.google.com/file/d/1EoBDSuz8v4ZsZr7DxLjA3hyGjuUGGi69/view?usp=sharing">参考資料5</a> (フェルマーの無限降下法2, ガウスの整数1)</li>
+  </ul>
+  </dd>
+
+  
+  <dt>2019年5月9日 (木)</dt>
+  <dd>
+  <ul>
+    <li>フェルマーの無限降下法
+      <ul>
+	<li>無限降下法とは? &mdash; 自然数を &ldquo;無限に降りることは出来ない&rdquo; ことを利用した背理法の一種</li>
+	<li><em>n=4</em> でのフェルマーの最終定理 &mdash; 無限降下法を用いて (オイラーの証明)
+	      <ul>
+		<li>原始ピタゴラス数に対するディオファントスの公式の利用</li>
+		<li>&ldquo;互いに素な整数 <em>a,b</em> の積が平方数ならば、<em>a,b</em> はどちらも平方数&rdquo; を用いて 〇<sup>4</sup>+△<sup>4</sup>=□<sup>2</sup> の形を復元する</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1BjNnd9TK6BMDVgBLQerEsZ94fuU0l9Xz/view?usp=sharing">参考資料4</a> (フェルマーの無限降下法1)</li>
+  </ul>
+  </dd>
+  
+  <dt>2019年5月2日 (<span style="color:red;">木</span>)</dt>
+  <dd>国民の祝日による休講日 (ゴールデンウィーク)</dd>
+
+  <dt>2019年4月25日 (木)</dt>
+  <dd>
+  <ul>
+    <li>有理整数の性質 (続)
+      <ul>
+	<li>ユークリッドの補題: <em>p</em> が <em>ab</em> を割り切るならば、<em>p</em> は <em>a</em> と <em>b</em> の一方を割り切る</li>
+	<li>素因数分解の存在と一意性定理</li>
+	<li>系: 互いに素な整数 <em>a,b</em> の積が平方数ならば、<em>a,b</em> はどちらも平方数</li>
+	<li>原始的ピタゴラス数に対するディオファントスの公式と証明の概略</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/158UNgDmZC7EqElZqfQ7jzMUD-Cx6fVHJ/view?usp=sharing">参考資料3</a> (有理整数の性質2)</li>
+  </ul>
+  </dd>
+  
+  <dt>2019年4月18日 (木)</dt>
+  <dd>
+  <ul>
+    <li>有理整数の性質
+      <ul>
+	<li>有理数の集合と整数の集合 &mdash; 有理数の集合には &ldquo;底がある&rdquo;</li>
+	<li>割り算の定理とその証明 (商と余りの存在のみ; 一意性は演習問題)</li>
+	<li>約数, 倍数, (最大) 公約数, (最小) 公倍数</li>
+	<li>ベズーの補題と1次不定方程式の解の存在条件</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1L4heUvjfBYKaFJe-A6KGF6q1KcU0T2fS/view?usp=sharing">参考資料2</a> (有理整数の性質1; 誤植をいくつか修正しました)</li>
+  </ul>
+  </dd>
+  
+  <dt>2019年4月11日 (木)</dt>
+  <dd>
+  <ul>
+    <li>ピタゴラス数とフェルマーの最終定理
+      <ul>
+	<li>ピタゴラス数
+	  <ul>
+	    <li>ピタゴラスの定理 (三平方の定理) の復習</li>
+	    <li>ピタゴラス数の定義と例: ピタゴラス数は「整数の範囲で考えるから難しい」</li>
+	    <li>ピタゴラス数の性質: x<sup>2</sup>+y<sup>2</sup>=z<sup>2</sup> のとき、x, y の少なくとも一方は偶数
+	      <ul>
+		<li>証明: 「2や4で割った余りで分類する」</li>
+	    </ul></li>
+	  </ul>
+	</li>
+	<li>フェルマーの最終定理
+	  <ul>
+	    <li>フェルマーの最終定理の主張の紹介</li>
+	    <li>歴史的な経緯: ディオファントスによるピタゴラス数の公式からワイルズによる完全解決まで</li>
+	    <li>この講義の目的: フェルマーの最終定理解決への取り組みと整数論の発展を概観しよう<em>!!</em></li>
+	</ul></li>
+      </ul>
+    </li>
+    <li>講義のガイダンス (事務的な内容について) &nbsp; <a href="https://drive.google.com/file/d/1zDw78ipTMnjn_ZpmpuPQkBgZi5-Sr0Cv/view?usp=sharing">ガイダンス資料</a></li>
+    <li><a href="https://drive.google.com/file/d/1guhDe51Joet4OkBbznYZ_pJBI7BjMCut/view?usp=sharing">参考資料1</a> (ピタゴラス数とフェルマーの最終定理)</li>
+  </ul>
+  </dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>セミナー日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">第1ターム</span></p>
+<p style="padding-left:25px;">
+4月 &nbsp; 11日, 18日, 25日<br />
+5月 &nbsp; <span style="color:red;"><strike>2日</strike> (国民の祝日 / 休講日)</span>, 9日, 16日, 23日, 30日<br />
+6月 &nbsp; 6日, 13日 (第1ターム最終授業日), (11日, 12日) (補講日) 
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第3ターム</span></p>
+<p style="padding-left:25px;">
+9月 &nbsp; 12日, 19日, 26日<br />
+10月 &nbsp; 3日, 10日, <span style="color:gray;"><strike>17日</strike></span> (津田塾祭準備 / <span style="color:red;">休講</span>), 24日, 31日<br />
+11月 &nbsp; 7日, 14日 (第3ターム最終授業日), (2日, 6日 &nbsp; 補講日)
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第4ターム</span></p>
+<p style="padding-left:25px;">
+11月 &nbsp; 21日, 28日<br />
+12月 &nbsp; 5日, 12日, 19日, 26日 <br />
+1月 &nbsp; <span style="color:gray;"><strike>2日</strike></span> (冬期休暇), 9日, 16日, 30日 (第4ターム最終授業日), (21日, 23日 &nbsp; 補講日)
+</p>
+
+</p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script type="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

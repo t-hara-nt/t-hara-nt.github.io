@@ -1,0 +1,593 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2016年度 線形代数学&#8545; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2016年度 > 線形代数学&#8545;
+
+<hr>
+
+
+<h2>
+<span class="brushja">線形代数学&#8545;</span> &nbsp; <span class="brusheng">Linear Algebra &#8545;</span>
+</h2>
+
+<img src="../Arai_et_al.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Arai_et_al.jpeg" />
+
+<p>
+  工学部 1年 <br />
+  EJ・EH・ES 科 (木曜2限) <br />
+  EK・EF 科 (金曜1限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 1EJ・1EH・1ES科 … 2号館2703教室 <br />
+<div style="margin-top:0px; text-indent:3.25em;">1EK・1EF科 … 2号館2804教室</div>
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+
+線形代数学&#8545;は線形代数学&#8544;の続編であり、３つのテーマ
+<blockquote style="width:30em;">（1）行列式（2）数ベクトル空間（3）固有値と固有ベクトル</blockquote></p>
+<p>
+について学ぶ。前期にくらべ、対象がやや抽象的になるが、幾何学的なイメージをもちながら学習することが大切である。
+</p>
+
+<p>予備知識として、前期に学んだ「線形代数学&#8544;」の内容を前提とする。</p>
+
+<p>
+教科書: 新井啓介 他共著，『ベクトルと行列 &mdash;基礎から始める線形代数&mdash;』 （培風館）
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<ul style="list-style-type:none;">
+   <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2月2日</span> 学期末考査の速報 (確定版) および答案返却についてのお知らせ、採点講評を更新しました。個別の問題講評および授業アンケートへのコメントはまだ作成中ですので、完成次第差し替えます。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月30日</span> 1月30日の講義内容 (学力考査)を更新しました。今年度の講義はすべて終了です。半年間または1年間ご清聴ありがとうございました。<br />
+  学力考査の採点結果、答案返却についてのお知らせ、採点講評および授業アンケートの自由回答欄へのコメントは順次このページで更新してゆきます。
+</li>
+  <!--  <li>今年度の講義はすべて終了しました。半年間お疲れ様でした。</li>
+	<li><span style="color:red;">答案の返却は2月4日(木) 夜以降 40903A室にて受け付けます</span></li>-->
+      <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月27日</span> 1月26日、27日の講義内容を更新しました。確認問題12の解答もアップロード済みです。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月25日</span>1月19日、20日の講義の補足資料末尾の問の解答を公開しました (問題に不備があったので、漸化式の初項を若干変更しました。すみません)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月24日</span> 確認問題8の解答の行基本変形において、拡大係数行列の第2列の右端の成分が <em>4k</em> となっていますが、<em>-4k</em> の誤植です。修正しておきました (解答自体には影響はない筈です)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月20日</span> 1月19日、20日の講義内容を更新しました。また、演習問題6, 確認問題10, 確認問題11 の解答を公開しました。さらに連立漸化式への応用の説明が駆け足になってしまったため、補足資料を掲載しています (補講の冒頭でも少し触れます)。また、試験も近いため、配布した確認問題11 については既に解答を公開しています。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月16日</span> 
+    演習問題5の解答を公開しました (遅くなってすみません)。</li>
+
+
+<!--  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月21日</span> 10月20日、21日の講義内容を更新しました。演習問題1, 確認問題3の解答を公開しました。なお、講義中に実施した余因子行列の演習問題の解説がかなり駆け足であったため、解答を作成しました。<br />
+    旭祭の休講期間により1,2週間空いてしまいますが、これまでの内容を復習するなど有効に時間を活用して下さい。</li>-->
+  <li>初回講義は <span style="color:green;">9月15日 (木), 9月16日 (金)</span> です。また、<span style="color:red;">9月22日 (木 / 秋分の日), 9月23日 (金) は <span style="padding:2pt; border-color:red; border-style:solid; border-width:2pt;">休講</span> です。
+    <li>この講義の試験は <span style="color:red; border-color:red; border-style:solid; border-width:2pt; padding:2pt;">特定科目考査日</span> (2017年1月28日 または 30日) に実施されます。</li>
+</ul>
+
+
+<h4><span>講義内容</span></h4>
+
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">確認問題が講義時間内に解き終わらなかった人は、<span style="color:red;">その次の講義</span> の際に提出して下さい (それ以降は解答を公開してしまうので受け取りません)。確認問題の提出は受講生の皆さんの自由意志にお任せしますが、自分がどの程度講義内容を理解しているのか、どの部分が分かっていないのかを知る非常に良い目安になると思いますので、積極的に提出することをお薦めします。</div>
+
+
+
+<p style="margin-top:2em; text-indent:1em;">
+ウェブページの更新は概ね木曜クラス、金曜クラスの両方の講義が終了した後となります。
+</p>
+
+<dl class="diary" style="clear:both;">
+  
+<dt id="test">2017年1月30日 (月)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 <br />
+	※ 東京電機大学 数学系列内の取り決めにより、『線形代数学&#8545;』の学期末考査の<br />
+	問題および略解は公表しないこととなっております。予めご了承下さい。<br />
+	<br />
+	<span style="border-color:red; border-width:2pt; border-style:solid; padding:2pt;">速報 (確定)</span>
+	<p>EKEF (金1) クラス &nbsp; 67名受験  &nbsp; 期末試験平均点: <span style="color:green;">64.48点</span> 最高得点: <span style="color:brown">100点</span> (1名) &nbsp; S:4名 A:14名 B:20名 C:13名 D:16名 単位放棄: 10名  <br />
+	&nbsp; EJEHES (木2) クラス &nbsp; 72名受験 &nbsp; 期末試験平均点: <span style="color:green;">60.43点</span> 最高得点: <span style="color:brown">96点</span> (1名) &nbsp; S:3名 A:7名 B:16名 C:21名 D:25名 単位放棄: 6名
+	</p>
+	同じテストなのにどうしてこうなった…… orz
+
+	<br />
+	<br />
+		<span style="padding:2pt;  border-style:solid; border-color:red; border-width:2pt;">学期末考査答案返却について</span>  
+	<ul style="margin-top:3pt;">
+	  <li>答案返却希望者には <span style="color:green;">2月7日 (火), 9日 (木) の 13時 &mdash; 16時</span> に4号館40903A研究室にて答案を返却致します。</li>
+	  <li>上記日程以外での答案の受け取りを希望される方は、事前にメールなどでアポイントを取って下さい (常に研究室に在室しているとは限りません)。</li>
+	  <li>友達の分を一緒に返却することも可能ですが、個人情報ですので確かに代理返却を依頼された旨が分かるもの (メールや Line の画面など) をご提示下さい。</li>
+	  <li>成績は <span style="color:green;">3月4日 (土) 10時以降</span> にUNIPA上で確認することも可能です (但し UNIPA 上では評点の確認は出来ません)。</li>
+	  <li>答案返却のためのメールでのアポイントには応じますが、<span style="color:red;">メールによる成績照会 (単位が取れていたか) には一切応じません</span>。</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1iq-AvSKWF0iNMddTRLDmbALd24LNPV9M/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li> 
+    </ul>
+  </dd>
+
+  
+  <dt>2017年1月26日 (木), 27日 (金)</dt>
+  <dd>
+    <ul>
+      <li>固有値と固有ベクトル (続)
+	<ul>
+	  <li>ケーリー-ハミルトンの定理と行列の <em>n</em> 乗
+	    <ul>
+	      <li>例題と解法の解説</li>
+	      <li>問題演習: ケーリー-ハミルトンの定理と行列の <em>n</em> 乗</li>
+	      <li>ケーリー-ハミルトンの定理を用いると、特性多項式が重根を持つ場合でも行列の <em>n</em> 乗が計算出来る</li>
+	    </ul>
+	  </li>
+	  <li>行列の対角化可能性
+	    <ul>
+	      <li>行列の対角化可能性: 固有値の重複度と固有空間の次元の関係について</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li>参考資料10 (行列の対角化可能性)</li>
+      <li>確認問題12 &nbsp; 1月27日 解答公開済み </li>
+    </ul>
+
+    <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:purple; border-radius:10px; width:955px; box-shadow:5px 5px 5px #AAA;">今年度は時間の関係で扱いませんでしたが、講義の終盤で紹介したような <span style="color:magenta;">対角化出来ない行列</span> も頑張れば「対角化もどき」の形で表すことが出来ます。このことをまとめたものが、有名な <span style="color:red;">ジョルダン標準形の理論</span> です。以下に資料を置いておきますので、興味のある方は是非ご参照下さい (勿論 <span style="color:red;">試験範囲外です</span>)。来年度の前期月曜5限開講の『メディア処理の (ための) 基礎数学』では、終盤に (簡単な場合の) ジョルダン標準形について触れる予定です。<br />
+  &nbsp; &nbsp;   <a style="text-decoration:none;" href="https://drive.google.com/file/d/18xLs2MQYrqEEO6tB4IzPt0f6TPvFodS2/view?usp=sharing">参考資料α</a> &nbsp; <a style="text-decoration:none;" href="https://drive.google.com/file/d/1ocEAklrglVqrdI3pVPYpQt7yG8uK4URj/view?usp=sharing">参考資料α<sup>+</sup></a></div>
+  </dd>
+  
+  
+  <dt>2017年1月19日日 (木), 20日 (金)</dt>
+  <dd>
+    <ul>
+      <li>固有値と固有ベクトル (続)
+	<ul>
+	  <li>行列の対角化   (続)
+	    <ul>
+	      <li>行列の対角化の計算: 具体例を通して (復習)</li>
+	      <li>問題演習: 行列の対角化</li>
+	    </ul>	    
+	  <li>行列の <em>m</em> 乗: 行列の対角化の応用として
+	    <ul>
+	      <li>対角化を用いた行列の <em>m</em> 乗の計算</li>
+	      <li>問題演習: 行列の <em>m</em> 乗</li>
+	      <li>連立漸化式への応用: 等比数列の一般項の求め方の「ベクトル版」 <br />
+		※ 駆け足になってしまったので補足資料を作成しました (次回の冒頭でも触れます)  <br />
+	      連立漸化式への応用についての補足資料 &nbsp; 1月25日 問の解答公開 (および問題文修正) </li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>確認問題11  1月20日 解答公開済</li>
+    </ul>
+  </dd>
+
+  <dt>2016年12月23日 (金), 2017年1月12日 (木)</dt>
+  <dd>
+    <ul>
+      <li>固有値と固有ベクトル (続)
+	<ul>
+	  <li>固有値と特性多項式 (続)
+	    <ul>
+	      <li>特性多項式と固有値の求め方 (復習)</li>
+	      <li>ケーリー-ハミルトンの定理</li>
+	      <li>問題演習: 固有値と特性多項式</li></ul></li>
+	  <li>固有値ベクトルの求め方
+	    <ul>
+	      <li>固有ベクトルの求め方: 固有値を引いた行列を係数に持つ斉次1連立1次方程式の解として</li>
+	      <li>問題演習: 固有値と固有ベクトル</li>
+	    </ul>
+	  </li>
+	  <li>行列の対角化
+	    <ul>
+	      <li>行列の対角化の計算: 具体例を通して</li>
+	      次回は対角化の復習および問題演習から初めます。
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料9 (行列の対角化とm乗計算)</li>
+      <li>演習問題6 1月20日解答公開</li>
+      <li>確認問題9 1月13日 解答公開</li>
+      <li>確認問題10 1月20日解答公開</li>
+    </ul>
+  </dd>
+
+  <dt>2016年12月16日 (金), 22日 (木)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間 (続)
+	<ul>
+	  <li>斉次連立1次方程式の解空間 (続)
+	    <ul>
+	      <li>斉次連立1次方程式の解空間の構造 &nbsp; 例題の補足 <br />
+		&mdash;パラメーターを括り出すことで Span と見做す、解空間の次元=パラメータの個数</li>
+	    </ul>
+	  </li>
+	  <li>線形部分空間が Span で表されることの証明 <br />
+	    ※ 線形独立性、線形従属性、線形部分空間の定義を余すところなく用いた上、背理法などの証明のテクニックもふんだんに盛り込まれた証明ですので、数学の論証問題に興味のある方は良く復習されることをお薦めします。線形独立性/従属性を用いた論証問題の雛形です。
+	  </li>
+	</ul>
+      </li>
+      <li>固有値と固有ベクトル
+	<ul>
+	  <li>固有値、固有ベクトルの定義と例</li>
+	  <li>固有値と特性多項式
+	    <ul>
+	      <li>実数λが行列Aの固有値となるための条件: det(A-λI<sub>n</sub>)=0</li>
+	      <li>特性多項式の定義、特性多項式の根が固有値となること</li>
+	      <li>特性多項式を用いた固有値の求め方の例</li>
+	  </ul></li>
+	  次回は固有値の計算演習から初める予定。
+	</ul>
+      </li>
+      <li>参考資料8 (固有値と特性多項式、ケーリー-ハミルトンの定理)</li>
+    </ul>
+  </dd>
+  
+  <dt>2016年12月9日 (金), 15日 (木)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間 (続)
+	<ul>
+	  <li>線形部分空間 (続)
+	    <ul>
+	      <li>線形部分空間の例: Span が線形部分空間であること</li>
+	      <li>線形部分空間でない部分集合の例: 放物線、原点を通らない平面、第1象限、x軸+軸</li>
+	      <li>&ldquo;線形部分空間=どこまでも続く原点を通るまっすぐな空間&rdquo;</li>
+	      <li>線形部分空間は必ず Span で表される (証明は次回)</li>
+	      <li>線形部分空間の次元と基底の定義</li>
+	    </ul>
+	  </li>
+	  <li>斉次連立1次方程式の解空間
+	    <ul>
+	      <li>斉次連立1次方程式の解全体が線形部分空間となること (解空間)</li>
+	      <li>例題: 斉次連立1次方程式の解空間 (解空間の構造については次回補足します)</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1Mw2hzLSeYQ5NidWJw3CagybLFZt4cdgA/view?usp=sharing">学期末考査・成績評価について</a></li>
+      <li>確認問題8  &nbsp; 12月26日 解答公開, 2017年1月24日 誤植訂正</li>
+    </ul>
+  </dd>
+  
+  <dt>2016年12月2日 (金), 8日 (木)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間 (続)
+	<ul>
+	  <li>Span とその次元・基底 (続)
+	    <ul>
+	      <li>Span の次元・基底の定義とその意味 (復習)</li>
+	      <li>行基本変形後も線形関係が変わらないこと</li>
+	      <li>Span の次元・基底の求め方、問題演習</li>
+	    </ul>
+	  </li>
+	  <li>線形部分空間
+	    <ul>
+	      <li>線形部分空間の定義とイメージ</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料7 (線形部分空間, 斉次連立1次方程式の解空間) &nbsp; <span style="color:red;">次回講義時も持参すること!!!</span></li>
+      <li>演習問題5  &nbsp; 1月16日 解答公開</li>
+      <li>確認問題7 &nbsp; 12月15日 解答公開</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2016年11月25日 (金), 12月1日</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間 (続)
+	<ul>
+	  <li>数ベクトルの線形独立性と線形従属性 (続)
+	    <ul>
+	      <li>連立1次方程式の解のパラメータの個数 = 非ピボット未知数の個数 (前期の復習)</li>
+	      <li>係数行列の階数と線形独立性/線形従属性の関係</li>
+	      <li>応用: 数ベクトル空間の次元よりも個数の多い数ベクトルは線形従属</li>
+	    </ul>
+	  </li>
+	  <li>Span とその次元・基底
+	    <ul>
+	      <li>数ベクトルの線形結合と Span の定義</li>
+	      <li>線形結合の意味: 与えられたベクトルから和とスカラー倍を使って新しいベクトルを作る</li>
+	      <li>空間ベクトルの場合の Span の例 &mdash;同じ個数の数ベクトルでも Span の &ldquo;大きさ&rdquo; は異なり得る!!</li>
+	      <li>Span の &ldquo;大きさ&rdquo; と線形独立性/線形従属性の関係</li>
+	      <li>Span の次元および基底の定義: 線形独立なものの最大個数として</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>演習問題4 &nbsp; 12月8日 解答公開</li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2016年11月18日 (金), 11月24日 (木)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間
+	<ul>
+	  <li>数ベクトルと数ベクトル空間: 定義と例 <br />
+	    1,2,3次元数ベクトル空間と数直線, 座標平面, 座標空間 &nbsp; 4次元数ベクトル空間とミンコフスキーの時空間</li>
+	  <li>数ベクトルの線形独立性と線形従属性
+	    <ul>
+	      <li>数ベクトルの線形独立性と線形従属性の定義</li>
+	      <li>基本ベクトルの線形独立性 &mdash; 定義に即して</li>
+	      <li>数ベクトルの線形独立性/従属性の判定: 例題</li>
+	      <li>問題演習: 数ベクトルの線形独立性/従属性の判定 &nbsp; 演習問題解答例</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料6 (数ベクトルとその線形独立性/線形従属性) &nbsp; <span style="color:red;">次回講義時も持参すること!!!</span></li>
+      <li>確認問題6 &nbsp; 12月1日 解答公開</li>
+    </ul>
+  </dd>  
+
+  <dt>2016年11月11日 (金), 17日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列式 (続) 
+	<ul>
+	  <li>行列式の明示式
+	    <ul>
+	      <li>行列式の明示式 </li>
+	      <li>行列式の基本3性質を用いた明示式の導出: 3次行列式の場合を例に &nbsp; 講義で用いたスライド</li>
+	      <li>多重線形歪対称関数の展開公式</li>
+	  </ul></li>
+	  <li>行列式の乗法性
+	    <ul>
+	      <li>行列式の乗法性: (行列の) 積の行列式は、行列式の積</li>
+	      <li>具体例の計算 &mdash; 行列の積は交換しないが行列式を取ると交換する</li>
+	      <li>応用: 正則行列の行列式は0でない、逆行列の行列式は行列式の逆数</li>
+	      <li>定理の証明の概略: 多重線形歪対称関数を巧く作る</li>
+	  </ul></li>
+	  <li>転置行列の行列式
+	    <ul>
+	      <li>転置行列とは &mdash; 「横書き」を「縦書き」にする操作</li>
+	      <li>定理: 転置行列の行列式は、もとの行列の行列式と等しい</li>
+	      <li>図形的意味: 列ベクトルの張る平行四辺形の面積と列ベクトルの張る平行四辺形の面積が等しい</li>
+	      <li>応用: 行列式の列ベクトルに関する性質は、行ベクトルに関しても成立する (詳細は演習問題A-3. 参照)</li>
+	      <li>証明の概略: 「基本行列の積」の形にして基本行列に対して定理を示す (行列式の乗法性の利用)</li>
+	    </ul>
+	  </li>  
+	</ul>
+      </li>
+      <li>参考資料5 (行列式のやや難しい性質について) &nbsp; &nbsp; ※ ウェブページ掲載版のみの加筆あり</li>
+      <li>演習問題A &nbsp; 11月17日 解答公開<br />
+	講義で解説出来なかった箇所を演習問題形式に纏めたもの。<span style="color:green;">自習課題</span></li>
+      <li>行列式の &ldquo;マインド・マップ&rdquo; <br />
+	「行列式」の単元は内容も抱負で、色々な話題が複雑に絡み合っているため、このような「視覚的」に理論の全体を展望出来る &ldquo;地図&rdquo; を作成するのは非常に良い勉強になると思います。</li>
+      <li>今回は <span style="color:green;">確認問題はありません!</span></li>
+    </ul>
+
+    
+    <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:purple; border-radius:10px; width:955px; box-shadow:5px 5px 5px #AAA;">今回の内容は、「行列式」の分野で &ldquo;やり残した箇所&rdquo; をすべて詰めこんだため、若干発展的であり、「難しい」と感じられただろう。実際、今回の内容をしっかり身につけるためには <span style="color:magenta;">行列式の計算に或る程度慣れ親しんでいる</span> 必要があり、一朝一夕で身につく内容ではない。したがって、テスト勉強等する際はいきなり本日の内容を復習するのではなく、先ずは <span style="color:orange; text-decoration: underline; font-weight: bold;">行列式の計算、余因子行列、クラーメルの公式</span> 辺りの計算問題からしっかりと復習すること! 或る程度修行を積んでから、またチャレンジしてみて下さいね!!</div>
+  </dd>
+    
+  <dt>2016年11月4日 (金), 11月10日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列式 (続)
+	<ul>
+	  <li>ラプラスの余因子展開の応用&#8544;: &mdash; 余因子行列と逆行列 (続)
+	    <ul>
+	      <li>余因子行列の性質の証明: &Atilde; と A の積の各成分が余因子展開の形となることを確認する</li>
+	    </ul>
+	  </li>
+	  <li>ラプラスの余因子展開の応用&#8545;: &mdash; クラーメルの公式
+	    <ul>
+	      <li><em>n</em> 元1次連立方程式とクラーメルの公式</li>
+	      <li>問題演習: クラーメルの公式</li>
+	      <li>定理の証明: 逆行列 (余因子行列) を左から掛ける</li>
+	      <li>連立1次方程式と行列式: その歴史的背景について &nbsp; 講義終盤で用いたスライド</li>
+ 	    </ul>
+	  </li>
+	</ul>
+      <li> 参考資料4+ (連立1次方程式の解の公式と行列式の歴史的背景について; <span style="color:red;">試験範囲外</span>) </li>
+      <li> 演習問題3 &nbsp; (レポート問題; 11月24日 解答公開予定)</li>
+      <li> 確認問題5 &nbsp; 11月17日解答公開 </li>
+    </ul>
+  </dd>
+
+  <dt>2016年11月3日 (木) <span style="color:red;">文化の日</span></dt>
+  <dd>
+    <span style="color:red;">休校日</span> (木曜2限 1EJEHESクラスのみ)
+  </dd>
+
+
+  <dt>2016年10月27日 (木), 28日 (金)</dt>
+  <dd>
+    <span style="color:red;">旭祭による休校日</span>
+  </dd>
+
+
+  <dt>2016年10月20日 (木), 21日 (金)</dt>
+  <dd>
+    <ul>
+      <li>行列式 (続)
+	<ul>
+	  <li>行列式の計算法&#8545;: ラプラスの余因子展開 (続)
+	    <ul>
+	      <li>余因子展開公式の証明の概略</li>
+	  </ul></li>
+	  <li>ラプラスの余因子展開の応用&#8544;: &mdash; 余因子行列と逆行列
+	    <ul>
+	      <li>余因子行列の定義</li>
+	      <li>定理: 余因子行列ともとの行列の積は、単位行列の行列式倍</li>
+	      <li>帰結: 行列式が 0 でないならば正則行列, 行列式が0ならば零因子を持つ</li>
+	      <li>計算例: 2次正方行列の場合</li>
+	      <li>問題演習: 余因子行列の計算 </li>
+ 	    </ul>
+	  </li>
+	  次回は定理の証明から始める予定です。
+	</ul>
+      <li> 講義中に実施した演習問題の <a href="https://drive.google.com/file/d/1X2zbiSZSqkdGkYdB_ma7vlskB3-op1y8/view?usp=sharing">解答例</a></li>
+      <li> 参考資料4 (ラプラスの余因子展開の応用) </li>
+      <li> 演習問題2 &nbsp; (レポート問題; 11月11日 解答公開)</li>
+      <li> 確認問題4 &nbsp; 11月10日 解答公開</li>
+    </ul>
+  </dd>
+
+
+  <dt>2016年10月9日 (金)</dt>
+  <dd>
+    <ul>
+      <li>行列式 (続)
+	<ul>
+	  <li>行列式の計算法&#8544;: 行列の三角化 (続)
+	    <ul>
+	      <li>行列の三角化を用いた行列式の計算についての補足 (注釈)
+		<ol>
+		  <li>整数行列の行列式は整数 (分数になってしまったら計算ミス)</li>
+		  <li>基本変形の際には分数の計算が出て来ないように工夫するべし</li>
+		  <li>行基本変形、行に関する基本3性質も成立する <br />
+		    (転置行列の行列式がもとの行列の行列式と一致することの帰結; このことは行列式の単元の終盤に扱います)</li>
+		  <li>4次以上の行列式に対してはサラスの公式は成り立たない</li>
+		</ol>
+	      </li>
+	      <li>三角行列の行列式が対角成分の積になることの説明 <br />
+		&mdash; さらに掃き出して対角行列の場合に帰着する</li>
+	  </ul></li>
+	  <li>行列式の計算法&#8545;: ラプラスの余因子展開
+	    <ul>
+	      <li>余因子の定義 (特に余因子の符号について)</li>
+	      <li>ラプラスの余因子展開定理</li>
+	      <li>余因子展開を用いた行列式の計算例、問題演習</li>
+	  </ul></li>
+      </ul></li>
+      <li> 参考資料3 (ラプラスの余因子展開) </li>
+      <li> 確認問題3  &nbsp; 10月21日公開</li>
+    </ul>
+  </dd>
+  
+
+<dt>2016年10月6日 (木), 7日 (金)</dt>
+<dd>
+<ul>
+<li>行列式 (続)
+  <ul>
+    <li><em>n</em> 次行列式
+      <ul>
+	<li><em>n</em> 次行列式の定義</li>
+	<li>例題: 基本3性質を用いた行列式の計算</li>
+    </ul></li>
+    <li>行列式の計算法&#8544;: 行列の三角化
+      <ul>
+	<li>全ての成分が0である列を含む行列の行列式は0</li>
+	<li>同じ列ベクトルを含む行列の行列式は0 (ファンデルモントの定理)</li>
+	<li>列基本変形と行列式</li>
+	<li>三角行列の行列式は対角成分の積 (次回補足します)</li>
+	<li>行列の三角化による行列式の計算例</li>
+    </ul></li>
+</ul></li>
+<li> 参考資料2 (<em>n</em> 次行列式, 行列の三角化による行列式の計算) </li>
+<li> 演習問題1 &nbsp; (レポート問題; 10月21日 解答公開)</li>
+<li> 確認問題2 &nbsp; 10月14日 解答公開</li>
+</ul>
+</dd>
+
+  
+<dt>2016年9月29日 (木), 30日 (金)</dt>
+<dd>
+<ul>
+<li>行列式 (続)
+  <ul>
+    <li>行列式の基本3性質 (続)
+    <ul>
+      <li>2次行列式の基本3性質: 多重線形性, 歪対称性, 単位行列の行列式は1 (復習)</li>
+      <li>基本3性質のみを用いて行列式が計算出来ること</li>
+      <li>問題演習: 基本3性質を用いた行列式の計算</li>
+      <li>3次行列式の基本3性質について</li>
+      <li>行列式の基本3性質の図形的意味</li>
+    </ul>
+    </li>
+  </ul>
+<li> 講義中に実施した演習問題の <a href="https://drive.google.com/file/d/1PAbLJQKeA5ud1IZXIv-egMd8re8_8kBZ/view?usp=sharing">解答例</a></li>
+<li> 参考資料1 (行列式の基本3性質とその証明; Webページ公開版のみの加筆あり) </li>
+<li>参考: 2次行列式の多重線形性の解説アニメーション &nbsp; (背景をクリックすると進行します; Adobe Flash Player を推奨) <br />
+  &nbsp; &nbsp; ※ 繰り返し閲覧する際はリロードして下さい。</li>
+<li>確認問題1 &nbsp; 10月7日 解答公開</li>
+</ul>
+</dd>
+
+
+<dt>2016年9月22日 (木) <span style="color:red;">秋分の日</span>, 23日 (金)</dt>
+<dd><span style="color:red;">休講</span></dd>
+
+
+
+<dt>2016年9月15日 (木), 16日 (金)</dt>
+<dd>
+<ul>
+<li>ガイダンス &mdash; 平面・空間ベクトルの幾何学から、高次元数ベクトルの幾何学へ &nbsp; <a href="https://drive.google.com/file/d/1jlzp1vbChTV8wSB5LGDFnv_k6Q8cgkWv/view?usp=sharing">配布資料</a></li>
+<li>行列式
+  <ul>
+    <li>2次行列式, 3次行列式の復習 &mdash; 「符号付き面積」「符号付き体積」としての理解</li>
+    <li>2次行列式の基本3性質: 多重線形性, 歪対称性, 単位行列の行列式は1</li>
+    <li>計算練習: 行列式の基本3性質が実際に成立していること</li>
+  </ul></li>
+</ul>
+<p>※ 私が『線形代数学&#8544;』を担当した学生には期末試験を返却しました。クラスが変わった人で、期末試験の返却を要望する方は個別にお知らせ下さい。</p>
+
+<p>※ 次週 (9/22, 23) は <span style="color:red;">休講です!!</span>  &nbsp; 履修登録は確実にしておくこと!! また <span style="color:green;">行列式の基本3性質は丸暗記する位しっかり復習すること!!</span></p>
+
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+  <p style="padding-left:15px;">
+
+    <span class="month">1EJ・1EH・1ES科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; 15日, <span style="color: red;"><strike>22日</strike> (休講)</span>, 29日 <br />
+10月 &nbsp; 6日, 13日, 20日, <span style="color: gray;"><strike>27日</strike></span> (旭祭による休校日)<br />
+11月 &nbsp; <span style="color: gray;"><strike>3日</strike></span> (文化の日 / 休校日), 10日, 17日, 24日 <br />
+12月 &nbsp; 1日, 8日, 15日, 22日, <span style="color: gray;"><strike>29日</strike></span> (冬季休校)
+1月 &nbsp; <span style="color: gray;"><strike>5日</strike></span> (冬季休校), 12日, 19日,  (26日)
+</p>
+
+<span class="month">1EK・1EF科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; 16日, <span style="color: red;"><strike>23日</strike> (休講)</span>, 30日 <br />
+10月 &nbsp; 7日, 14日, 21日, <span style="color: gray;"><strike>28日</strike></span> (旭祭による休校日)<br />
+11月 &nbsp; 4日, 11日, 18日, 25日 <br />
+12月 &nbsp; 2日, 9日, 16日, 23日, <span style="color: gray;"><strike>30日</strike></span> (冬季休校)
+1月 &nbsp; <span style="color: gray;"><strike>6日</strike></span> (冬季休校), <span style="color: gray;"><strike>13日</strike></span> (センター試験 / 休校日), 20日, (27日)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2017年9月11日
+</div>
+
+</body>
+
+</html>
+
+

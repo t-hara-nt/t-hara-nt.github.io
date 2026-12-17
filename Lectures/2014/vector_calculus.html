@@ -1,0 +1,418 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../vector_calculus.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2014年度 ベクトル解析 (原)
+</title>
+</head>
+<body>
+
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2014年度 > ベクトル解析
+
+<hr>
+
+
+<h2>
+<span class="brushja">ベクトル解析</span> &nbsp; <span class="brusheng">Vector Calculus</span>
+</h2>
+
+<img src="../Kokubu.jpeg" style="width:220px; float:right;" alt="Kokubu.jpeg">
+
+<p>
+工学部・未来科学部 2年 <br />
+FR 科 (月曜4限) <br />
+EH 科 (水曜1限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: FR科 2号館2702教室, &nbsp; EH科 2号館2501教室
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+　ベクトル解析とは、ベクトル値関数 (ベクトル場) の微分積分を扱う数学の一分野であり、工学や物理学に於いて自然現象を記述するための数学的手段として最早必要不可欠なものとなっている。<br />
+　この講義では、1年次に学んだ数学 (微分積分学、線形代数学) の内容を踏まえ、応用する力を養うことも目指しつつ、ベクトル解析の基礎を学ぶ。
+</p>
+
+<p>
+教科書: 國分雅敏著『ベクトル解析入門』東京電機大学出版会
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+更新は概ね EH 科の講義 (水曜1限) 終了後となります。また、演習問題の略解はレポート提出締切後に順次アップします。
+</p>
+
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+<legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+演習問題~8 の解答に誤植がありました (指摘して下さった方はありがとうございました)。
+
+訂正箇所を赤字で訂正したものを改めてアップしてあります (7/11 記)。
+</fieldset>
+
+<dl class="diary" style="clear:both;">
+
+<dt>2014年7月21日 (月), 7月23日 (水)</dt>
+<dd>
+<ul>
+<li>学力考査
+<ul>
+<li><a href="https://drive.google.com/file/d/1RjnE2P6zrMZohNIDenZdxBzJIOljZzBr/view?usp=sharing">学力考査試験問題 (2FR用)</a></li>
+<li><a href="https://drive.google.com/file/d/163aRyrCAIeNut0wzzbe80UN9K0UeEb2S/view?usp=sharing">学力考査試験問題 (2EH用)</a></li>
+</ul>
+</li>
+</ul>
+半年間お疲れさまでした。採点後講評を載せる………かもしれません。期待しないで待ってて下さい。
+</dd>
+
+
+<dt>2014年7月14日 (月), 7月16日 (水)</dt>
+<dd>
+<ul>
+<li>微分形式の幾何学 (続)
+<ul>
+<li>一般化ストークスの定理についての補足</li>
+<li>ポテンシャルとポアンカレの補題 &ndash; ポテンシャルはいつ存在するか?</li>
+</ul>
+<li>物理学への応用
+<ul>
+<li>マクスウェルの方程式と積分定理</li>
+<li>マクスウェルの方程式と微分形式 &nbsp; マクスウェル方程式を4次元空間の2次微分形式を用いて表す (発展)</li>
+</ul></li>
+<li> <a href="https://drive.google.com/file/d/1UG5TQ572To5MAZpcIKNATOi6QsuREKgD/view?usp=sharing">補足プリント3</a> (ポアンカレの補題について)</li>
+<li> <a href="https://drive.google.com/file/d/1NT4eZthUPLn-SFreUNbyugFEfmOUqEwd/view?usp=sharing">補足プリント4</a> (マクスウェルの方程式と積分定理について)</li>
+</ul>
+</dd>
+
+
+<dt>2014年7月7日 (月), 7月9日 (水)</dt>
+<dd>
+<ul>
+<li>微分形式の幾何学
+<ul>
+<li>一次微分形式の定義と例</li>
+<li>微分形式のウェッジ積とその計算例</li>
+<li>微分形式の外微分</li>
+<li>微分形式の積分と一般化ストークスの定理</li>
+</ul>
+<li>
+<a href="https://drive.google.com/file/d/1HlvdWqqbEsxB9pTJYsaU_jyfZjsfrOHO/view?usp=sharing">演習問題13および略解</a> 
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年6月30日 (月), 7月2日 (水)</dt>
+<dd>
+<ul>
+<li>ストークスの定理
+<ul>
+<li>ストークスの定理の主張</li>
+<li>ストークスの定理の計算例</li>
+<li>ストークスの定理の証明の概略</li>
+<li>回転ベクトル場の意味: 「単位ベクトル方向の循環密度」</li>
+</ul>
+<li>
+<a href="https://drive.google.com/file/d/1h6s0pTRT6637jTWJh7mzoAc0FYaL1rQ2/view?usp=sharing">演習問題12および略解</a> <br />
+※ 問題12-2. (1) の問題文が間違っていました。「rot (f grad g)=(rot f) ×(rot g)」ではなく、正しくは「rot (f grad g)=(grad f)×(grad g)」です。お詫びして訂正させていただきます。
+</li>
+<li>
+<a href="https://drive.google.com/file/d/17YGWQM1UMO2Mm_h-voAj3kWB-lihjsIc/view?usp=sharing">補足資料2</a> (学力考査について)</li>
+</ul>
+</dd>
+
+<dt>2014年6月23日 (月), 6月25日 (水)</dt>
+<dd>
+<ul>
+<li>ガウスの発散定理
+<ul>
+<li>ガウスの発散定理の主張</li>
+<li>ガウスの発散定理を用いた閉曲面上の面積分の計算例</li>
+<li>ガウスの発散定理の意味: 領域内の湧き出しの総和=境界を垂直方向に通過するベクトルの総量</li>
+<li>ガウスの発散定理の証明の概略</li>
+<li>ガウスの発散定理の応用: ポアソン方程式の解の一意性
+<ul>
+<li>ポアソン方程式</li>
+<li>グリーンの第1公式</li>
+<li>「境界で恒等的に0となる調和関数は0」</li>
+<li>ポアソン方程式の解の一意性</li>
+</ul>
+</li>
+</ul>
+<li>
+<a href="https://drive.google.com/file/d/1HC64QUTBIncYWFAYkkZmymA2A4ffvuiM/view?usp=sharing">演習問題11および略解</a>
+</li>
+</ul>
+</dd>
+
+<dt>2014年6月16日 (月), 6月18日 (水)</dt>
+<dd>
+<ul>
+<li>面積分
+<ul>
+<li>スカラー場の面積分
+<ul>
+<li> スカラー場の面積分の定義 </li>
+<li> 曲面のパラメータ表示と面積分の計算方法</li>
+</ul></li>
+<li> ベクトル場の面積分
+<ul>
+<li> ベクトル場と法線ベクトル方向への正射影 </li>
+<li> ベクトル場の面積分の定義 </li>
+<li> 曲面のパラメータ表示と面積分の計算方法 </li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1P563_0tA4FKaL-zMST7Gx1yNtxMH_sUC/view?usp=sharing">演習問題10および略解</a><br />
+※ 略解を載せました (7/7)。遅くなってしまい申し訳ありません。
+</li>
+</ul>
+</dd>
+
+<dt>2014年6月9日 (月), 6月11日 (水)</dt>
+<dd>
+<ul>
+<li>グリーンの定理 (続)
+<ul>
+<li>グリーンの定理の計算例、応用</li>
+<li>グリーンの定理の意味: 領域内での微小な渦の和=境界での渦の総量</li>
+<li>グリーンの定理の証明の概略</li>
+</ul>
+<li>面積分
+<ul>
+<li>曲面の単位法ベクトル場</li>
+<li>曲面の向き付け可能性</li>
+<li>向き付け出来ない曲面の例: メービウスの帯</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/18fuJkNWtZZw3MOq_9LIo8aqWw7IINCiA/view?usp=sharing">演習問題9および略解</a><br />
+※ 問題9-3. (1) で &#981; の範囲が -1/2π&le; &#981; &le; 1/2&phi; となっていましたが、勿論 -1/2π&le; &#981; &le; 1/2π の誤植です (上のリンクでは直しておきました)。 
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年6月2日 (月), 6月4日 (水)</dt>
+<dd>
+<ul>
+<li>線積分
+<ul>
+<li>スカラー場の線積分の補足, <a href="https://drive.google.com/file/d/1d-gbDNemZ4YEginsOnh8MF55rJwZ3UnF/view?usp=sharing">補足資料1</a></li>
+<li>ベクトル場の線積分
+<ul>
+<li>ベクトル場と接線方向への正射影</li>
+<li>ベクトルの正射影と単位ベクトルとの内積</li>
+<li>ベクトル場の線積分の定義</li>
+<li>曲線のパラメータ表示と線積分の計算方法</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>グリーンの定理
+<ul>
+<li>グリーンの定理の主張</li></ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1m9oyRAJvnfIli9E45wxPs-3CJr1qxz0Z/view?usp=sharing">演習問題8及び略解</a>
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年5月26日 (月), 5月28日 (水)</dt>
+<dd>
+<ul>
+<li>空間場の微分演算 
+<ul>
+<li>空間ベクトル場、空間スカラー場の定義 (復習)</li>
+<li>空間スカラー場の勾配ベクトル場、空間ベクトル場の発散スカラー場</li>
+<li>空間ベクトル場の回転ベクトル場</li>
+<li>演算子 &nabla;
+</ul>
+</li>
+<li>線積分
+<ul>
+<li>スカラー場の線積分
+<ul>
+<li>線積分の定義</li>
+<li>曲線のパラメータ表示と線積分の計算方法</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1pZJn7YfApBQlKoqRZwaanF21n6bbv7Wt/view?usp=sharing">演習問題7及び略解</a> <br />
+※ 問題7-1. 問題文の「空間ベクトル場 A:R<span style="vertical-align:super;">3</span>→R」は「空間ベクトル場 A:R<span style="vertical-align:super;">3</span>→R<span style="vertical-align:super;">3</span>」の誤りでした (問題を解く上では影響は全くありません)。上記リンクでは訂正してあります。
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年5月19日 (月), 5月21日 (水)</dt>
+<dd>
+<ul>
+<li>平面場の微分演算 (続)
+<ul>
+<li>平面ベクトル場の発散スカラー場
+<ul>
+<li>例</li>
+<li>発散の意味: ベクトル場の&ldquo;湧き出し&rdquo;</li>
+<li>ラプラス作用素、調和関数の定義</li>
+</ul>
+</li>
+<li>平面ベクトル場の渦度
+<ul>
+<li>定義と例</li>
+<li>渦度の意味: ベクトル場が「回転させようとする力」</li>
+<li>勾配ベクトル場の渦度は0, 「勾配に渦なし」</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1Tq4DZZwYK05hayfhW8IzH3-7ouvJQQ_P/view?usp=sharing">演習問題6及び略解</a> <br />
+※ 問題6-1. 問題文の「平面ベクトル場 A:R<span style="vertical-align:super;">2</span>→R」は「平面ベクトル場 A:R<span style="vertical-align:super;">2</span>→R<span style="vertical-align:super;">2</span>」の誤りでした (問題を解く上では影響は全くありません)。上記リンクでは訂正してあります。
+</li>
+</ul>
+</dd>
+
+<dt>2014年5月12日 (月), 5月14日 (水)</dt>
+<dd>
+<ul>
+<li>平面場の微分演算
+<ul>
+<li>平面ベクトル場・平面スカラー場の定義 (再)</li>
+<li>平面スカラー場の図示: 等高線</li>
+<li>平面スカラー場の方向微分</li>
+<li>平面スカラー場の勾配ベクトル場</li>
+<li>平面ベクトル場の発散スカラー場 (定義のみ / 詳細は次週)</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1WrNK3bhXY6QdzsGUYKMNeuWG-IJ3tZlY/view?usp=sharing">演習問題5及び略解</a> <br />
+</li>
+</ul>
+</dd>
+
+<dt>2014年4月28日 (月), 4月30日 (水)</dt>
+<dd>
+<ul>
+<li>曲面のパラメータ表示
+<ul>
+<li>曲面のパラメータ表示の定義 (再)</li>
+<li>曲面のパラメータ表示の例: 2変数関数のグラフ、球面、回転トーラス、常螺旋面 (ヘリコイド)</li>
+<li>パラメータ表示された曲面の接平面の方程式</li>
+<li>パラメータ表示された曲面の表面積</li>
+</ul>
+</li>
+<li><a href="https://drive.google.com/file/d/1CGhqQSz8nkPLrQ8wJOgZfsdfBBVERoxL/view?usp=sharing">演習問題4及び略解</a><br />
+※ 問題4-2. の常螺線面のパラメータ表示で、<em>z</em>成分が <em>au</em> になっていたのは<em>aθ</em> の誤植でした。お詫びして訂正致します (リンク先では既に修正してあります)。<br />
+特別措置として、レポートの提出期限を1週間延期致します。 
+</li>
+</ul>
+</dd>
+
+<dt>2014年4月21日 (月), 4月23日 (水)</dt>
+<dd>
+<ul>
+<li>曲線のパラメータ表示
+<ul>
+<li>曲線のパラメータ表示の定義 (再)</li>
+<li>曲線のパラメータ表示の例: 楕円、サイクロイド、常螺旋 (ヘリックス)</li>
+<li>パラメータ表示された曲線の接線の方程式 (特に速度ベクトル=接ベクトル)</li>
+<li>パラメータ表示された曲線の長さ</li>
+<li>曲線の長さの積分は立式出来ても「計算出来る」とは限らない (楕円積分の例など)</li>
+</ul>
+</li>
+<li>
+<a href="https://drive.google.com/file/d/1wSFK9VjXqT4EmX9rK6wCcvuN8qnI9x2K/view?usp=sharing">演習問題3及び略解</a> <br />
+</li>
+</ul>
+</dd>
+
+<dt>2014年4月14日 (月), 4月16日 (水)</dt>
+<dd>
+<ul>
+<li>ベクトル値関数
+<ul>
+<li>1変数ベクトル値関数: 物体の運動，曲線のパラメータ表示</li>
+<li>2変数ベクトル値関数: 平面ベクトル場，曲面のパラメータ表示</li>
+<li>3変数ベクトル値関数: 空間ベクトル場</li>
+<li>ベクトル場の図示</li>
+<li>スカラー場の方向微分 (後日改めて補足説明します)</li>
+</ul></li>
+<li><a href="https://drive.google.com/file/d/1-NBEiYPTGolzpTaDU54C9KscP9eA9wsy/view?usp=sharing">演習問題2及び略解</a> <br />
+※問題2-2. (2) の問題文で、一箇所 f<sub>y</sub>(x<sub>0</sub>, y<sub>0</sub>, x<sub>0</sub>) となっている箇所がありましたが、<br />
+(多くの方が分かっているとは思いますが) f<sub>y</sub>(x<sub>0</sub>, y<sub>0</sub>, z<sub>0</sub>) の誤りです。上のリンク先では訂正してあります。 </li>
+</ul>
+</dd>
+
+<dt>2014年4月7日 (月), 4月9日 (水)</dt>
+<dd>
+<ul>
+<li>ガイダンス (ベクトル解析で学ぶこと，最終目標としての3大積分定理)，<a href="https://drive.google.com/file/d/1A8AP-pw6NffgAAuxUQkEFVQmvPUXpg_E/view?usp=sharing">配布資料</a></li>
+<li>空間ベクトル (復習)
+<ul>
+<li>ベクトルの線形独立性と成分表示の一意性</li>
+<li>右手系と左手系</li>
+<li>ベクトルの内積と外積，3つのベクトルの張る平行六面体の体積</li>
+</ul></li>
+<li>
+<a href="https://drive.google.com/file/d/17b87naklISGEJqeMDBSYECo0niFmJ4S9/view?usp=sharing">演習問題1及び略解</a> <br />
+※レポートを提出する方は、次回の授業前に教卓に提出して下さい。レポートボックスは設けません </li>
+</ul>
+</dd>
+
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">2FR科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 7日, 14日, 21日, 28日 <br />
+5月 &nbsp; <span style="color: gray;"><strike>5日</strike></span> (こどもの日), 12日, 19日, 26日 <br />
+6月 &nbsp; 2日, 9日, 16日, 23日, 30日 <br />
+7月 &nbsp; 7日, 14日, <span style="color:red;">21日</span> (海の日 / 授業実施日), (28日) </p>
+
+<p style="padding-left:15px;">
+<span class="month">2EH科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 9日, 16日, 23日, 30日 <br />
+5月 &nbsp; <span style="color: gray;"><strike>7日</strike></span> (休校日), 14日, 21日, 28日 <br />
+6月 &nbsp; 4日, 11日, 18日, 25日<br />
+7月 &nbsp; 2日, 9日, 16日, 23日, (30日)</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2014年7月25日
+</div>
+
+</body>
+
+</html>
+
+

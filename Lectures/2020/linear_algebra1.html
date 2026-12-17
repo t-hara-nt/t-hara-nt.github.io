@@ -1,0 +1,337 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2020年度 線形代数学&#8544; (演習付) (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2020年度 > 線形代数学&#8544; (演習付)
+
+<hr>
+
+
+<h2>
+<span class="brushja">線形代数学&#8544; (演習付) </span> &nbsp; <span class="brusheng">Linear Algebra &#8544;</span>
+</h2>
+
+<img src="../Miyake.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Miyake.jpeg" />
+
+<p>津田塾大学数学科 1年 (水曜1限 / 月曜2限)  </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 水曜日 南校舎 S107 教室, &nbsp; 月曜日 南校舎 S109 教室 <br />
+&nbsp; &nbsp; &nbsp; &nbsp;  (<span style="color:magenta;">曜日によって教室が異なるので注意<em>!!</em></span>&thinsp;)  <br />
+<br />
+
+※ 第3タームは <span style="color:magenta;">オンライン講義</span> です (第4タームは未定)
+</p>
+
+
+
+<p>
+  講義内容 (シラバスより): <br />
+
+　まず、数ベクトル・行列の定義と基本性質について学ぶ。その後、連立一次方程式を行列によって取り扱うことを学ぶ。連立一次方程式の解法を通じて、線形代数の基本的な概念に触れ、様々な具体例の計算を学ぶ。特に、行列の基本変形、行列の階数の概念、正則行列、行列式の定義と基本性質、ベクトルの一次独立性などについて学ぶ。
+</p>
+
+<p>
+  教科書: 三宅敏恒著，『線形代数学 &mdash; 基礎からジョルダン標準形へ』 （培風館） <br />
+  ※ 教科書とは別に，講義内容の参考資料および演習課題等を配布する予定である。
+</p>
+
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+<ul style="list-style-type:none;">
+<li style="margin:0.3em 0em;">初回講義は <span style="color:teal;">9月7日 (月), 9月9日 (水)</span> です。基本的に <span style="color:teal;">水曜:講義, 月曜: 演習</span> とします (部分的に例外あり)</li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+
+<dl class="diary" style="clear:both;">
+
+<!--<dt id="test">2018年7月31日 (火)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 <br />
+	※ 東京電機大学 数学系列内の取り決めにより、『微分積分学および演習&#8544;』の学期末考査の<br />
+	問題および略解は公表しないこととなっております。予めご了承下さい。
+
+	<br />
+	<br />
+	
+      	<span style="border-color:red; border-width:2pt; border-style:solid; padding:2pt;">集計結果 (確定)</span>
+	ECFIクラス (火2): <p>55名受験 &nbsp; 期末試験平均点 <span style="color:green;">73.27点</span> 最高得点 <span style="color:brown">99点</span> &nbsp; S 6名, A 15名, B 13名, C 15名, D 6名  &nbsp;  5名欠席 (単位放棄) <br />
+	  EJEHESクラス (木2): <p>44名受験 &nbsp; 期末試験平均点 <span style="color:green;">71.05点</span> 最高得点 <span style="color:brown">97点</span> &nbsp; S 4名, A 13名, B 11名, C 9名, D 7名  &nbsp;  4名欠席 (単位放棄) <br />
+	  今年は若干成績が奮わなかったような気が……何でやろ。。
+	</p>
+
+	※ WebClass 上で解答の返却を開始いたしました。解答用紙原本の返却を希望される方は、個別に連絡して下さい。
+      </li>
+    </ul>
+  </dd>
+	  
+  <dt>2018年7月10日 (火), 7月12日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行基本変形とその応用 (続)
+	<ul>
+	  <li>行列の行基本変形の応用&#8545;: 逆行列の求め方
+	    <ul>
+	      <li><em>n</em>次正方行列の逆行列の定義と例</li>
+	      <li>行基本変形を用いた逆行列の計算法と具体例</li>
+	      <li>問題演習: 逆行列の求め方</li>
+	      <li>行列の行基本変形と基本行列</li>
+	      <li>逆行列の求め方の原理 <br />
+		行列 A を行基本変形で単位行列に変形できたなら、A の左から対応する基本行列の積を掛けると単位行列となる
+	      </li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1XgOokj7kOnG6ZhyZK0vL-f7grav_pJkO/view?usp=sharing">参考資料9</a> (逆行列の求め方)</li>
+      <li><a href="https://drive.google.com/file/d/1bSpZ2yKhsseD1u11UDZ2pcZFvf21sfJJ/view?usp=sharing">演習問題4 および 解答</a> (行列の行基本変形) </li>
+      <li><a href="https://drive.google.com/file/d/1MRBLoH8vTMvI8WnziPbKm6dJY8A4ccSp/view?usp=sharing">確認問題8</a> &nbsp; <a href="https://drive.google.com/file/d/185ynFX5hH-TI-AxBERXWdGPAb9o5ixS_/view?usp=sharing">解答</a> (逆行列の求め方)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2018年7月3日 (火), 7月5日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行基本変形とその応用 (続)
+	<ul>
+	  <li>行列の行基本変形の応用&#8544;: 連立1次方程式の解法
+	    <ul>
+	      <li>拡大係数行列の行基本変形による連立1次方程式の解法</li>
+	      <li>例題および問題演習: 連立1次方程式の解法</li>
+	      <li>ルーシェ&ndash;カペリ (<span style="font-variant:small-caps;">Rouch&eacute;&ndash;Capelli</span>) の定理
+		<ul>
+		  <li>係数行列と拡大係数行列の階数が一致するときのみ解が存在</li>
+		  <li>解に現れるパラメータの個数は (未知数の総数) &ndash; rank A 個</li>
+		</ul>
+	    </ul></li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1sCGPuorLny3wpRRiXd_t_U-jtGPq8n3e/view?usp=sharing">参考資料8</a> (連立1次方程式の解法)</li>
+      <li><a href="https://drive.google.com/file/d/1XNLwzAJJO9yjUVnbsKZSeb8sBS4A-eBf/view?usp=sharing">確認問題7</a> &nbsp; <a href="https://drive.google.com/file/d/1oL5h42iZ61BbKAoZac2LMgn2vWQKgolR/view?usp=sharing">解答</a> (連立1次方程式の解法)</li>
+    </ul>
+  </dd>
+
+
+  <dt>2018年6月26日 (火)、6月28日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行基本変形とその応用 (続)
+	<ul>
+	  <li>行列の行基本変形と行標準形 (続)
+	    <ul>
+	      <li>例題: 行標準形の判定 (宿題: 4つの行列のうちどれが行標準形でしょうか?; 答え合せ)</li>
+	      <li>行標準形かどうかを見極める3つのチェックポイント</li>
+	      <li>定理: 全ての行列は、行基本変形によって一意的に行標準形に変形出来る</li>
+	      <li>行列の階数 rank の定義 (行標準形のピボットの数)</li>
+	      <li>ガウスの消去法: 行基本変形による行標準形への変形のアルゴリズム </li>
+	      <li>例題: ガウスの消去法による行標準形への変形</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1Son5jaqGWIqcg2xTBHPUqgAB_t4v8E_W/view?usp=sharing">学期末考査・成績評価について</a></li>
+      <li><a href="https://drive.google.com/file/d/1drRMcRM2EHglyGCR6XJcyLfgizjgLzgL/view?usp=sharing">確認問題6</a> &nbsp; <a href="https://drive.google.com/file/d/1i_U4FzHhZg90JXGr1Ew3qGqU6VCL_LwX/view?usp=sharing">解答</a> (行列の行標準形と階数)</li>
+    </ul>
+  </dd>
+
+  
+<dt>2018年6月19日 (火), 6月21日 (木) </dt>
+<dd>
+  <ul>
+    <li>行列の行基本変形とその応用
+      <ul>
+	<li>連立1次方程式と拡大係数行列
+	  <ul>
+	    <li>例題: 3元1次連立方程式</li>
+	    <li>連立1次方程式の「加減法」(文字消去) による解法と基本変形</li>
+	    <li>連立1次方程式と拡大係数行列</li>
+	    <li>加減法=拡大係数行列に行基本変形を施して「なるべく簡単な行列にする」操作のこと</li>
+	</ul></li>
+	<li>行列の行基本変形と行標準形
+	  <ul>
+	    <li>行列の行基本変形 (R1), (R2), (R3) の定義</li>
+	    <li>行標準形 (row normal form) の定義</li>
+	    <li>行標準形の例と見分け方 (3つのチェックポイント)</li>
+	    <li>例題: 行標準形の判定 (宿題: 4つの行列のうちどれが行標準形でしょうか?)</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1s0d-2l019hH56i35a0mp__10opsV74j9/view?usp=sharing">参考資料7</a> (行基本変形と行標準形)</li>
+  </ul>
+</dd>
+
+<dt>2018年6月12日 (火), 14日 (木)</dt>
+<dd>
+  <ul>
+    <li>ベクトルの線形変換と行列 (続)
+      <ul>
+	<li>逆変換と逆行列 (続)
+	  <ul>
+	    <li>問題演習: 回転変換、折り返しに対する逆行列の計算</li>
+	    <li>逆行列の応用: 2つのベクトルの移る先が分かっている線形変換の行列表示</li>
+	  </ul>
+	</li>
+	<li>一般の行列
+	  <ul>
+	    <li>一般の行列の定義と用語 (行、列、成分) の解説</li>
+	    <li>行列の演算: 足し算、スカラー倍、積</li>
+	  </ul>
+	</li>
+    </ul></li>
+    <li><a href="https://drive.google.com/file/d/1VE50ucV-aYxZusazrCNByPGkW-54TIsl/view?usp=sharing">参考資料6</a> (一般の行列とその演算</li>
+    <li><a href="https://drive.google.com/file/d/1x0rqaVXsA5IfYcgOTAiTopsFPxly-3WE/view?usp=sharing">演習問題3および解答</a> (線形変換と行列; <span style="color:red;">2FI・ECクラスは次回配布します</span>)</li>
+      <li><a href="https://drive.google.com/file/d/1JDCg2-78ylg09J9TqyyZn61SsgE3XRKG/view?usp=sharing">確認問題5</a> &nbsp; <a href="https://drive.google.com/file/d/1vArux4pH4zgmoLb_73Aop8AYCBIO7P9S/view?usp=sharing">解答</a> (逆行列と行列の積)</li>
+  </ul>
+</dd>
+
+
+<dt>2018年6月5日 (火), 6月7日 (木)</dt>
+<dd>
+  <ul>
+    <li>ベクトルの線形変換と行列 (続)
+      <ul>
+	<li>逆変換と逆行列
+	  <ul>
+	    <li>逆変換の定義</li>
+	    <li>逆変換の例と逆変換を持たない例 (正射影)</li>
+	    <li>逆変換の行列表示 (逆行列) の計算</li>
+	    <li>逆行列の定義と逆行列のが存在条件: 行列式が0にならない</li>
+	    <li>問題演習: 逆変換と逆行列</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+  </ul>
+</dd>
+
+  
+<dt>2017年5月28日 (火), 5月31日 (木)</dt>
+<dd>
+  <ul>
+    <li>ベクトルの線形変換と行列 (続)
+      <ul>
+	<li>2次正方行列の演算
+	  <ul>
+	    <li>行列の和の定義 &mdash;線形変換の和の行列表示として</li>
+	    <li>行列のスカラー倍の定義 &mdash;線形変換のスカラー倍の行列表示として</li>
+	    <li>線形変換の合成と行列の積
+	      <ul>
+		<li>線形変換の合成の定義</li>
+		<li>合成変換の行列表示としての行列の積</li>
+	      	<li>問題演習: 行列の積 &nbsp; <span style="color:magenta;">1EC・FIクラスは次回扱います!</span>
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+    </ul></li>
+    <li><a href="https://drive.google.com/file/d/1bexGMp-cCgA9eVFPZGhVlbAcScnkej9Q/view?usp=sharing">参考資料5</a> (2次正方行列の演算)
+    </li>
+    <li><a href="https://drive.google.com/file/d/1zQXwZSEg5DwA38xpeJnxPZyoFLblTy-y/view?usp=sharing">確認問題4</a> &nbsp; <a href="https://drive.google.com/file/d/1ip0TPmmz2zUz4kVRhPqGJI_Gc1rtdduA/view?usp=sharing">解答</a> (線形変換と2次正方行列)</li>
+  </ul>
+</dd>
+
+<dt>2018年5月22日 (火), 24日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの線形変換と行列
+    <ul>
+      <li>平面ベクトルの線形変換
+	<ul>
+	  <li>線形変換の定義 &mdash; 特に「線形性」に注目して</li>
+	  <li>線形変換の例: 回転変換、鏡映変換 (折り返し)、正射影 など</li></ul></li>
+      <li>線形変換と行列
+	<ul>
+	  <li>線形変換でベクトルが移る先は <em>e<sub>x</sub>, e<sub>y</sub></em> の移る先が分かればすべて決まる (!)</li>
+	  <li>線形変換の計算例: 鏡映変換, 正射影, 回転変換の場合</li>
+	  <li>線形変換と (正方) 行列との対応: 「線形変換」と「行列」は表裏一体 <br />
+	    <span style="color:red;">線形変換を調べること=行列を調べること!</span> </li>
+	</ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="https://drive.google.com/file/d/1fRZsx4YeOJ3xwJTdBMm9D9M0HNbcYVmD/view?usp=sharing">参考資料4</a> (線形変換と正方行列について)</li>
+</ul>
+</dd>-->
+
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+
+<p style="padding-left:15px;">
+<span class="month">第3ターム</span></p>
+<p style="padding-left:25px;">
+9月 &nbsp; 9日, 16日, 23日,30日<br />
+10月 &nbsp; 7日, 14日, 21日<br />
+11月 &nbsp; 4日, 11日 (第3ターム最終授業日), (10月22日午前, 26日午後, 28日 &nbsp; 補講日)
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第4ターム</span></p>
+<p style="padding-left:25px;">
+11月 &nbsp; 18日, 25日<br />
+12月 &nbsp; 2日, 9日, 16日, 23日,  <span style="color:gray;"><strike>30日</strike></span> (冬期休暇)<br />
+1月 &nbsp; 6日, 13日, 27日 (第4ターム最終授業日), (15日午前, 19日午前, 20日, 21日 &nbsp; 補講日)
+</p>
+
+<h4><span>演習日程</span></h4>
+
+
+<p style="padding-left:15px;">
+<span class="month">第3ターム</span></p>
+<p style="padding-left:25px;">
+9月 &nbsp; 7日, 15日, <span style="color:magenta;">21日</span> (敬老の日 / <span style="color:magenta;">授業実施日</span>), 28日<br />
+10月 &nbsp; 5日, <span style="color:magenta;">12日</span> (敬老の日 / <span style="color:magenta;">授業実施日</span>), 19日, <span style="color:gray;"><strike>26日</strike></span> (津田塾祭後始末 / <span style="color:red;">休講</span>)<br />
+11月 &nbsp; 2日, 9日 (第3ターム最終授業日), (10月22日午前, 26日午後, 28日 &nbsp; 補講日)
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第4ターム</span></p>
+<p style="padding-left:25px;">
+11月 &nbsp; 16日, <span style="color:magenta;">23日</span> (勤労感謝の日 / <span style="color:magenta;">授業実施日</span>),30日<br />
+12月 &nbsp; 7日, 14日, 21日, 28日 <br />
+1月 &nbsp; <span style="color:gray;"><strike>4日</strike></span> (冬期休暇), <span style="color:gray;"><strike>11日</strike></span> (成人の日 / 休校日), 18日,  25日 (第4ターム最終授業日), (15日午前, 19日午前, 20日, 21日 &nbsp; 補講日)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script style="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

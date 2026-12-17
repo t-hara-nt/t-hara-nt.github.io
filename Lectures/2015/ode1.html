@@ -1,0 +1,438 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../ode1.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2015年度 微分方程式&#8544; (原)
+</title>
+</head>
+<body>
+
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2015年度 > 微分方程式&#8544;
+
+<hr>
+
+
+<h2>
+<span class="brushja">微分方程式&#8544;</span> &nbsp; <span class="brusheng">Differential Equation &#8544;</span>
+</h2>
+
+<img src="../Tsurumi.jpeg" style="width:220px; float:right;" alt="Kokubu.jpeg">
+
+<p>
+工学部・未来科学部 2年 <br />
+FI 科 (月曜3限) <br />
+EJ 科 (木曜1限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: FI科 2号館2901教室, &nbsp; EJ科 2号館2604教室
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+　微分方程式は「関数の微小変化の様子」から「その関数が元々どの様な関数であったか」を導き出すための数学的手法である。その汎用性は非常に広く、微分方程式の理論は単なる数学の一分野の枠を越え、物理学、工学など様々な方面で現象を記述するための数学的手段として広く用いられている。<br />
+　この講義では、常微分方程式の初等的な解法について講義する。　　
+</p>
+
+<p>
+  教科書: 特定の教科書は指定しない。ただし、以下のテキストのうち一冊は入手しておくことを強く薦める。
+  <ul>
+    <li>鶴見和之他共著『常微分方程式』（東京電機大学出版局)</li>
+    <li>泉英明著『コア・テキスト　微分方程式』(サイエンス社)</li>
+    <li> Ｅ．クライツィグ著『常微分方程式』（培風館）</li>
+  </ul>
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+  <legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+今年度の『微分方程式&#8544;』の講義はすべて終了致しました。半年間お疲れさまでした。<br />
+学期末試験の問題、略解、講評、授業評価アンケートの自由解答欄へのコメントを <a href="#test">こちら</a> に置いておきます。<br />
+期末試験の答案の返却を希望する方は、UNIPA の「授業資料」のページの記載事項を良く読んだ上で、答案を取りに来て下さい。<br />
+なお、授業評価アンケートの集計結果は <a href="http://evaluation.soe.dendai.ac.jp">こちら</a> から閲覧出来ます (東京電機大学の共通パスワードが必要)。
+<!-- <ul>
+ <li>7月13日 (月), 7月16日 (木) は <span style="color:red; text-decoration:underline;">休講</span> です (海外出張のため大学にもおりませんのでご注意下さい)。
+  <li>学期末考査は <span style="color:red;">7月20日 (日) 3限 2901教室</span> (2FIクラス), <span style="color:red;">7月23日 (木) 1限 2604教室</span> (2EJクラス) にて実施予定です (どちらもいつもの教室です: 2EJクラスは配布プリントの教室表記は間違っています。すみません)。詳細は <a href="ode1/announce.pdf">こちら</a> をどうぞ。</li>
+</ul>-->
+</fieldset>
+
+<p style="margin-top:2em; text-indent:1em;">
+ウェブページの更新は FI科, EJ科の両方の講義が終了した後となります。
+</p>
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">毎週実施した小テストは原則として翌週返却しますが、どちらの講義も受講人数が100人を超える大人数講義ですので返却するだけでも相当な時間がかかってしまいます。したがって、<span style="text-decoration:underline;color:red;">講義開始5&ndash;10分前には小テストの返却を開始</span> したいと思います。講義開始時間前で大変恐縮ではございますが、何卒ご理解とご協力をお願い致します。<br />
+なお、小テストの点数に疑問がある方は <span style="text-decoration:underline;color:red;">講義の時間外に</span> ご相談下さい。確認して対処します。</div>
+
+<dl class="diary" style="clear:both;">
+
+  <dt id="test">2015年7月20日 (月), 7月23日 (木)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 &nbsp; 問題 <a href="https://drive.google.com/file/d/1iTDMBb2tW1EobdT3r5VhrmNym6CyrZs3/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/13Yt_VFBn_mqx2sqStlkDs7q4yyJRsEha/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1XobWmxPzMnZElCOauSW8U2UkGgKP0rwq/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1xo98b2vn4FvGEoAx9ZdyxQMivX-B6f-d/view?usp=sharing">2EJ</a><br />
+	※ 試験時間中に告知した問題文の訂正箇所は赤字で訂正してあります。<br />
+	また、配布した略解にも若干誤植がありました。こちらも赤字で訂正してあります。<br />
+	最後まで誤植が多くてすみませんでした m(_ _)m
+      </li>
+      <li>採点講評およびアンケートの自由解答欄へのコメント &nbsp; <a href="https://drive.google.com/file/d/1Q2c0atcS8WaEi_8hu2gHPjxb-Wf_pRAI/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1AQSiNv9-gggcdfA_Im1UIe2guGFJIV9w/view?usp=sharing">2EJ</a> <br />
+      ※ なるべく <span style="color:green; text-decoration:underline;">該当クラスのものだけを</span> 閲覧してね♪ (コピペがばれる〜)</li> 
+    </ul>
+  </dd>
+
+
+<dt>2015年7月6日 (月), 7月9日 (木)</dt>
+  <dd>
+    <ul>
+      <li>定数係数連立微分方程式 (続)
+	<ul>
+	  <li>連立微分方程式の解の安定性</li>
+	  <li>行列の指数関数と連立微分方程式</li>
+	</ul>
+      </li>
+      <li>演習問題14</li>
+      <li>参考資料6 (連立微分方程式の解の安定性)</li>
+      <li>連立微分方程式の解の安定性 (講義中に見せた図)</li>
+      <li>小テスト13 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Se45puI4-hvsqUVML7cFUUzyMgikMUMm/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/12SV4weU7j4anYA5dfhDooB4M6Vx2hmRS/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1Y64XfYPr9heeea5iYU_8XUh1dCRC3eDh/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1wkGKLgaCjh1Cr7tLQQeCNEHyiHwhN-B8/view?usp=sharing">2EJ</a><br />
+	2FI: 95名受験 平均 4.14点/7点 &nbsp; &nbsp; 2EJ: 86名受験 平均点 4.38/7点<br /></li>
+    </ul>
+  </dd>
+  
+
+<dt>2015年6月29日 (月), 7月22日 (木)</dt>
+  <dd>
+    <ul>
+      <li>定数係数連立微分方程式
+	<ul>
+	  <li>定数係数連立微分方程式と係数行列の固有値・固有ベクトル</li>
+	  <li>定数係数連立微分方程式の解法</li>
+	</ul>
+      </li>
+      <li>演習問題13<br />
+							 ※ 確認問題13. (1), (2) の答えに誤植がありました。すみません。<br />
+	ウェブ掲載版は該当箇所を赤字で修正してあります。</li>
+      <li>小テスト12 &nbsp; 問題 <a href="https://drive.google.com/file/d/1icS6Fs7OR6rUej81JP7-F1DYoMBnCR0s/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1ctMugBU-jQ7ALh_Sj99AZVZ6FbShirHv/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1druLXbhEOhmwNGPcfYLyti18rQq0W6F6/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/11EEWNu9QnD4xt_eDkYl1igHMtQ3T1euj/view?usp=sharing">2EJ</a><br />
+	2FI: 99名受験 平均3.30点/7点 &nbsp; &nbsp; 2EJ: 88名受験 平均点 3.30/7点<br /></li>
+    </ul>
+  </dd>
+
+  
+<dt>2015年6月22日 (月), 6月25日 (木)</dt>
+  <dd>
+    <ul>
+      <li>定数係数斉次2階微分方程式 (続)
+	<ul>
+	  <li>非斉次の場合&#8546;: ヘヴィサイドの演算子法
+	    <ul>
+	      <li>ヘヴィサイドの演算子法: 逆演算子を文字式のように計算する</li>
+	      <li>演算子法による特殊解の求め方, 問題演習</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>参考資料: 参考資料5 (ヘヴィサイドの演算子法)</li>
+      <li>演習問題12<!--<br />
+							 ※ 確認問題10. (5) の答えが全く違っていました。すみません。<br />
+							 ウェブ掲載版は赤字で修正してあります。--></li>
+      <li><a href="https://drive.google.com/file/d/1BcUzR_pW8yy9uFIMr7cRtbgWBmx744Vf/view?usp=sharing">本講義の成績評価について</a></li>
+      <li>小テスト11 &nbsp; 問題 <a href="https://drive.google.com/file/d/1tmA0rtbCMB5mHfORhxnsuISoWgK0g7Un/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1WLlMVBLxt1bs1xrKxhuVYaJkzWh7O1rG/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1yNleaB-MReYvxUIbaB7iCSLdzStPuIg-/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1gxG0k_qNdoH19lj82q15mokn6rIgOEdw/view?usp=sharing">2EJ</a><br />
+	2FI: 98名受験 平均2.83点/7点 &nbsp; &nbsp; 2EJ: 103名受験 平均4.07点/7点<br /></li>
+    </ul>
+  </dd>
+
+  
+
+<dt>2015年6月18日 (木), 6月20日 (土) (2FI 補講分)</dt>
+  <dd>
+    <ul>
+      <li>定数係数斉次2階微分方程式 (続)
+	<ul>
+	  <li>非斉次の場合&#8545;: 定数変化法
+	    <ul>
+	      <li>定数変化法とは: 同伴方程式の解のパラメータ <em>C_1, C_2</em> を <em>x</em> の関数におき替える</li>
+	      <li>定数変化法による特殊解の求め方</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>演習問題11<!-- <br />
+							 ※ 確認問題10. (5) の答えが全く違っていました。すみません。<br />
+	ウェブ掲載版は赤字で修正してあります。--></li>
+      <li>小テスト10 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Yz3z4I84MP-umF5cucr4lVDmMYwYKh2O/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1KcJzs9a2m9HBDQ-K5b9D16vUFZZrF7BY/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1Gl0UH76YFol3FX1kY-TEAghzhsTYdK64/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/12O-t_pnuvPYf-8m4rmY1BCSTNJiIvZMI/view?usp=sharing">2EJ</a><br />
+	2FI: 103名受験 平均5.17点/36点 &nbsp; &nbsp; 2EJ: 90名受験 平均4.39点/7点<br />
+      	※ FIクラスの小テストの解答が、20日に配布したものは問題が違っておりました。<br />
+	大変申し訳ございませんでした。22日に配布したものは修正してあります。上記のリンク先でも赤字で修正してあります。</li>
+    </ul>
+  </dd>
+
+  
+<dt>2015年6月11日 (木), 6月15日 (月)</dt>
+  <dd>
+    <ul>
+      <li>定数係数斉次2階微分方程式 (続)
+	<ul>
+	  <li>非斉次の場合&#8544;: 未定係数法
+	    <ul>
+	      <li>未定係数法の考え方: 「特殊解の形を予想する」</li>
+	      <li>未定係数法による特殊解の求め方, 問題演習</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>参考資料: 未定係数法に於ける解のおき方</li>
+      <li>演習問題10<br />
+							 ※ 確認問題10. (5) の答えが全く違っていました。すみません。<br />
+	ウェブ掲載版は赤字で修正してあります。</li>
+      <li>小テスト9 &nbsp; 問題 <a href="https://drive.google.com/file/d/1pRZQ8XXKLw3XN1pmNWESGffS3CX7rMOP/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1sU97CDHlqGE7bD4loLl49ERviyIOEFe6/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1hcgWGfFdCZlIoL4mWT_P51jwEj__DDke/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/13ormalSJcFLYt3cvE9HGWeDL8laS-SLv/view?usp=sharing">2EJ</a><br />
+	2FI: 103名受験 平均4.30点/7点 &nbsp; &nbsp; 2EJ: 103名受験 平均4.28点/7点<br />
+	※ 配布した略解の 問題9-2. (1) の答えが間違っておりました。それぞれ 3,10 の後ろのλは誤植です。大変申し訳ございませんでした。上記のリンク先では赤字で修正してあります。
+      </li>
+    </ul>
+  </dd>
+  
+  <dt>2015年6月4日 (木), 6月8日 (月)</dt>
+  <dd>
+    <ul>
+      <li>定数係数斉次2階微分方程式
+	<ul>
+	  <li>斉次の場合
+	    <ul>
+	      <li>「指数関数の形」で解を探す</li>
+	      <li> 特性方程式と解の基本形</li>
+	      <li> 特性方程式が虚数解を持つ場合: オイラーの公式を用いた変形</li>
+	      <li> 特性方程式が重解を持つ場合: もうひとつの解を「無理矢理作る」</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>演習問題9 <!--<br />
+	※ 確認問題8-1. (1) の答えの符号が間違っていました。すみません。<br />
+	ウェブ掲載版は赤字で修正してあります。--></li>
+      <li>小テスト8 &nbsp; 問題 <a href="https://drive.google.com/file/d/1ZcdQogeSaGL1wQYsrl_OgrjRQrqoW4Iu/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1xgF4KJ07wnLERs923uAa4AS6OJ5dXFzL/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/13cs38CBg4tj5AjYZynMNU7oucUgrfWGs/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1mr1qONfwaCaos-rvlrRnh7aAVZqWWiVX/view?usp=sharing">2EJ</a><br />
+	2FI: 101名受験 平均4.93点/7点 &nbsp; &nbsp; 2EJ: 102名受験 平均3.14点/7点</li>
+    </ul>
+  </dd>
+
+
+  <dt>2015年5月28日 (木), 6月1日 (月)</dt>
+  <dd>
+    <ul>
+      <li>線形微分方程式の解の構造
+	<ul>
+	  <li> 線形微分方程式の定義、解の構造その1 &nbsp; 「一般解=特殊解+同伴方程式の一般解」</li>
+	  <li> 斉次線形微分方程式の解の構造: 重ね合せの原理、解の基本形の存在定理</li>
+	  <li> 関数の線形独立性とロンスキー行列式</li>
+	</ul>
+      </li>
+      <li>参考資料4 (線形微分方程式の解の構造) </li>
+      <li>演習問題8 <br />
+	※ 確認問題8-1. (1) の答えの符号が間違っていました。すみません。<br />
+	ウェブ掲載版は赤字で修正してあります。</li>
+      <li>小テスト7 &nbsp; 問題 <a href="https://drive.google.com/file/d/1XxzW-IOqzoRHK88RtWKiPfuZuXfz1tNd/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1xHDhHvVmeM6Y943uLcB6t-kBgG-Twnek/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/15MTH74smM47wQen_8p_X66Om_k1pVSZ6/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1BQiDHRAuaquS5OGjAhLmHxLZ6Hq2QxZl/view?usp=sharing">2EJ</a><br />
+	2FI: 102名受験 平均2.75点/7点 &nbsp; &nbsp; 2EJ: 112名受験 平均2.30点/7点</li>
+    </ul>
+  </dd>
+
+  <dt>2015年5月21日 (木), 5月25日 (月)</dt>
+  <dd>
+    <ul>
+      <li>常微分方程式の解の存在と一意性定理
+	<ul>
+	  <li>導入: 初期値問題の一意性とは? <br />
+	  &ldquo;勾配場に葉っぱを浮かべるとその軌跡 (解曲線) が1つ決まる&rdquo; はどの程度正しいのか?</li>
+	  <li>初期値問題の一意性が成り立たない例: <em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em></li>
+	  <li>常微分方程式の解の存在と一意性定理: 特にリプシッツの条件について</li>
+	  <li><em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em> が <em>y=0</em> 上でリプシッツの条件を満たさないこと</li>
+	  <li>解の存在定理について: ピカールの逐次近似法</li>
+	</ul>
+      </li>
+      <li>参考資料3 (解の存在と一意性定理の証明の概要)  &nbsp; ※ 5/28 改訂<br />
+	※ 興味がある人は、こんなものを読むよりも笠原晧司著『微分方程式対話』の第3、4週を読まれた方が楽しく学べると思いますよ。</li>
+      <li>参考資料: 微分方程式 <em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em> の勾配場と解曲線<br />
+	放物線群が <em>y=0</em> という解曲線と交わっているのが観察出来る</li>
+      <li>参考資料: ロジスティック方程式 <em>dy/dx=y(1-y/11), y(0)=1</em> の解の逐次近似 <br />
+	逐次近似の計算結果 (体調が万全なときにご覧下さい) &nbsp; &nbsp; 逐次近似のグラフ</li>
+      <li>演習問題7 <br />
+	<!--※ 確認問題6-2. (3) の一般解を四角で囲むのを忘れておりました。 <br />
+	<!--	また確認問題5-1. (4) の答えも指数関数部分の符号が間違っていました。重ね重ねすみません。<br />-->
+	<!--ウェブ掲載版は赤字で修正してあります。--></li>
+      <li>小テスト6 &nbsp; 問題 <a href="https://drive.google.com/file/d/102yQqGfeSS51wby4DKjc-ZL9Cfbib60p/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1AJLmACg7npXeNVURMiaj2FD7wp61lxcR/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1uVUptHBsqqCKhhPYaaQdAShzGZNm09J6/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1GRup2BBYPE-uVU5OjYQ42VzeYzZW6oLV/view?usp=sharing">2EJ</a><br />
+	2FI: 108名受験 平均3.59点/7点 &nbsp; &nbsp; 2EJ: 114名受験 平均5.11点/7点</li>
+    </ul>
+  </dd>
+  
+  
+<dt>2015年5月14日 (木), 5月18日 (月)</dt>
+<dd>
+  <ul>
+    <li>完全微分方程式
+      <ul>
+	<li>完全微分方程式の定義</li>
+	<li>完全微分方程式の例</li>
+	<li>条件 &#8544; についての補足 &mdash; 定義域の単連結性</li>
+	<li>完全微分方程式の解法: 線積分による「原始関数」の構成</li>
+	<li>補足、積分因子について</li>
+      </ul>
+    </li>
+    <li>参考資料1 (定理の証明、積分因子について), &nbsp; 参考資料2 (条件&#8544; が成り立たない場合について)</li>
+    <li>演習問題6 <br />
+    ※ 確認問題6-2. (3) の一般解を四角で囲むのを忘れておりました。 <br />
+<!--	また確認問題5-1. (4) の答えも指数関数部分の符号が間違っていました。重ね重ねすみません。<br />-->
+ウェブ掲載版は赤字で修正してあります。</li>
+    <li>小テスト5 &nbsp; 問題 <a href="https://drive.google.com/file/d/1K677A7dqfx2pUPNrrCDmDCttGb2aP0jE/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1NdT0vGm9r0Xx1yit16bkm-qnq40iseU2/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1gHk_UWyrPOk1PI6nQJ8Xp8Br_nnF85vn/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/16Zu23qfp56ks3J5QHxCtARzrL6mZDNV9/view?usp=sharing">2EJ</a><br />
+      2FI: 109名受験 平均3.97点/7点 &nbsp; &nbsp; 2EJ: 115名受験 平均5.10点/7点</li>
+  </ul>
+</dd>
+
+  
+<dt>2015年5月7日 (木), 5月11日 (月)</dt>
+<dd>
+  <ul>
+    <li>1階線形微分方程式 (続)
+      <ul>
+	<li>定数変化法による一般解の求め方</li>
+	<li>問題演習</li>
+	<li>非斉次1階線形微分方程式の解の公式と2通りの証明法</li>
+      </ul>
+    </li>
+    <li>参考資料: 講義で扱った微分方程式の勾配場と解曲線 &mdash;  <em>dy/dx-2xy=xe<sup>x<sup>2</sup></sup></em> およびその 同伴方程式, &nbsp;  <em>dy/dx+y=x+1</em> およびその 同伴方程式 <br />
+	  同伴方程式の特殊解 <em>y=0</em> (紫の線) の位置がずれて、その周りを同伴方程式の一般解 (赤い線) が覆っている様子が観察出来る。</li>
+    <li>演習問題5 <br />
+      ※ 確認問題5-2. (1) の「掛き直せる」は当然「書き直せる」の誤植でございます。恥ずかしぃ!! (*>ω<*) <br />
+	また確認問題5-1. (4) の答えも指数関数部分の符号が間違っていました。重ね重ねすみません。<br />
+	ウェブ掲載版は赤字で修正してあります。</li>
+    </li>
+    <li>小テスト4 &nbsp; 問題 <a href="https://drive.google.com/file/d/1A_58Zgdcf_9HKi4QNTsenbtAUVOkBh1K/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1CQnN-0yXLii3GfAsTGfQobXx0sfKFMTz/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1UfaPssk8PApEwseJQKHoR1j2CA0SXf6m/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1yw9K7iTshjkowGltEUxBwUroXTjTq2k4/view?usp=sharing">2EJ</a><br />
+      2FI: 109名受験 平均5.23点/7点 &nbsp; &nbsp; 2EJ: 117名受験 平均5.48点/7点</li>
+  </ul>
+</dd>
+
+  
+<dt>2015年4月27日 (月), 4月30日 (木)</dt>
+<dd>
+  <ul>
+    <li>1階線形微分方程式 (続)
+      <ul>
+	<li>1階線形微分方程式の定義と例 (復習も兼ねて)</li>
+	<li>斉次1階線形微分方程式の解の公式と2通りの証明、問題演習</li>
+	<li>1階線形微分方程式の解の構造: 「特殊解+同伴方程式の一般解」</li>
+      </ul>
+    </li>
+    <li>演習問題4<br />
+      ※ チャレンジ問題4. 自由研究 (2) の運動方程式の左辺から質量 <em>m</em> が抜けていました。すみません。ウェブ掲載版は赤字で修正してあります。</li>
+    <li>小テスト3 &nbsp; 問題 <a href="https://drive.google.com/file/d/191jfHNnvrg1jQv5-CuqNteHv5IsT0bUI/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1Hf21wBYxcxD_0Z6rkCSg2shDauvFfqTq/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1cWVVn3VMDHI0FTeQwASxBN7fZJvOqs0A/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1_G5XLljp65RQL34Ya4rQHLLCrrNWdxEk/view?usp=sharing">2EJ</a><br />
+      2FI: 110名受験 平均3.79点/7点 &nbsp; &nbsp; 2EJ: 120名受験 平均5.00点/7点</li>
+  </ul>
+</dd>
+
+  
+<dt>2015年4月20日 (月), 4月23日 (木)</dt>
+<dd>
+  <ul>
+    <li>同次形1階微分方程式
+      <ul>
+	<li>同次形1階微分方程式の定義と例</li>
+	<li>同次形1階微分方程式の解法: <em>u=y/x</em> と変数変換せよ</li>
+	<li>問題演習</li>
+    </ul></li>
+    <li>1階線形微分方程式
+      <ul>
+	<li>1階線形微分方程式の定義 (詳細は次回以降)</li>
+	<li>斉次1階線形微分方程式の解の公式 &mdash; 変数分離形なので、各自導き出してみること。</li>
+      </ul>
+    </li>
+    <li>参考資料: 微分方程式 <em>dy/dx=(xy-y<sup>2</sup>)/x<sup>2</sup></em> の勾配場と解曲線 <br />
+    変数変換を挟んだこともあって、大分複雑な解曲線が登場するようになってきましたねぇ。</li>
+    <li>演習問題3 <br />
+      ※ 確認問題3-1. (2) の解答に誤植がありました。先頭の2倍は必要ありません。ウェブ掲載版は赤字で修正してあります (追記あり)。<br />
+      また、チャレンジ問題3. の「半径 <em>a</em>」「半径 <em>b</em>」はそれぞれ絶対値記号を付けた「半径 |<em>a</em>|」「半径 |<em>b</em>|」が正しいです <br />
+      (問題を解く際にはそれほど支障はないと思いますが……) <br />
+      細かい誤植が多くて面目ございません!!!</li>
+    <li>小テスト2 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Nm5h7xn2l2cnVJA6Ku7qQ6ZybpS1VxeL/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1H1nh9eI3aHZF5dhIWQ86EcefjdVSfJVZ/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1oCPJ9FzeOM-ImYxK4RiisBup5yBpHK9n/view?usp=sharing">2FI</a> &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1EqLrLz1sLZH2SOD5wPE2tmOiLyHNs6U5/view?usp=sharing">2EJ</a><br />
+      2FI: 111名受験 平均4.04点/7点 &nbsp; &nbsp; 2EJ: 121名受験 平均5.32点/7点</li>
+  </ul>
+</dd>
+  
+<dt>2015年4月13日 (月), 4月16日 (木)</dt>
+<dd>
+  <ul>
+    <li>変数分離形の微分方程式
+      <ul>
+	<li>変数分離形微分方程式の定義</li>
+	<li>変数分離形微分方程式の解法 &mdash; 変数分離法</li>
+	<li>問題演習</li>
+    </ul></li>
+    <li>参考資料: 微分方程式 <em>dy/dx=xy</em> の勾配場と解曲線</li>
+    <li>演習問題2 <br />
+      ※ 確認問題2-2. の略解に符号の誤植がありました。すみません。ウェブ掲載版は赤字で修正してあります。</li>
+    <li>小テスト1 &nbsp; 問題 <a href="https://drive.google.com/file/d/1mIj4hdO_SCnNQAkZIOCWFtMwxrWcMUOj/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1IB6DkDfzVeh1O8Vv5a34XMlaDprOQLLE/view?usp=sharing">2EJ</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1PuU9EIkhN4rfe_TSg1trfDTP2y4dI504/view?usp=sharing">2FI</a>  &nbsp;  <a href="https://drive.google.com/file/d/1Gt2e0brfA2rvTAxx9QhT5IVnpmuxhmPd/view?usp=sharing">2EJ</a><br />
+    2FI: 114名受験 平均5.11点/8点 &nbsp; &nbsp; 2EJ: 121名受験 平均5.69点/8点</li>
+  </ul>
+</dd>
+  
+<dt>2015年4月6日 (月), 4月9日 (木)</dt>
+<dd>
+  <ul>
+    <li>微分方程式とは何か? &nbsp; &mdash; アメーバの増殖問題を例に
+      <ul>
+	<li>アメーバの増殖問題 &mdash; 「10,000匹を超えるのは何秒後?」</li>
+	<li>微分方程式の立式、「微分方程式を解く」とは</li>
+	<li>微分方程式の図形的意味: 勾配場</li>
+	<li>厳密解の求め方: 変数分離法 (次回詳しく扱います)</li>
+	<li>自然科学と微分方程式 &mdash; なぜ「微分方程式を解ける」ようになる必要があるのか?</li>
+    </ul></li>
+    <li>講義に関するガイダンス <a href="https://drive.google.com/file/d/1-L_uqF6ztxZJFC7a8xvUWvl_mR2Kol51/view?usp=sharing">配布資料</a></li>
+    <li>参考資料: 微分方程式 <em>dx/dt=x</em> の勾配場と解曲線</li>
+    <li>演習問題1<br />
+      ※ チャレンジ問題1. の (1) の略解に誤植がありました。2行目の式の右辺の <em>Δt</em> は不要です。<br />
+    (ウェブ掲載版は修正してあります)</li>
+  </ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">2FI科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 6日, 13日, 20日, 27日 <br />
+5月 &nbsp; <span style="color: gray;"><strike>4日</strike></span> (みどりの日), 11日, 18日, 25日 <br />
+6月 &nbsp; 1日, 8日, 15日, 22日, 29日 <br />
+7月 &nbsp; 6日, 13日, <span style="color:red;">20日</span> (海の日 / 授業実施日), (27日) </p>
+
+<p style="padding-left:15px;">
+<span class="month">2EJ科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 9日, 16日, 23日, 30日 <br />
+5月 &nbsp; 7日, 14日, 21日, 28日 <br />
+6月 &nbsp; 4日, 11日, 18日, 25日<br />
+7月 &nbsp; 2日, 9日, 16日, (23日)</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2015年8月24日
+</div>
+
+</body>
+
+</html>
+
+

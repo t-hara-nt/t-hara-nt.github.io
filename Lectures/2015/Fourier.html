@@ -1,0 +1,507 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../Fourier.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2015年度 フーリエ解析 (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2015年度 > フーリエ解析
+
+<hr>
+
+
+<h2>
+<span class="brushja">フーリエ解析</span> &nbsp; <span class="brusheng">Fourier Analysis</span>
+</h2>
+
+<img src="../Fourier_text.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Fourier_text.jpeg" />
+
+<p>
+工学部2 年 <br />
+ES 科 (火曜3限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 2号館2602教室 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+「周期関数を三角関数の無限和で表現する」というジョゼフ・フーリエの画期的なアイデアに端を発するフーリエ解析は、その後様々な形で改良され、現在では信号処理や画像解析など工学系所分野に於ける数学的手法として必要不可欠なものとなっている。<p />
+<p>
+本講義では、フーリエ級数およびフーリエ変換・フーリエ積分の基礎事項および偏微分方程式への応用について解説する。　
+</p>
+
+<p>
+教科書: 数学教育研究会 編『フーリエ解析と偏微分方程式 第２版』（東京電機大学出版局）
+</p>
+
+  <p>
+    参考書: (以下の 1, 2 を教科書として用いても良い)
+
+    <ol style="margin-left:20pt;">
+      <li>畑上到著『工学基礎 フーリエ解析とその応用 [新訂版]』(数理工学社)</li>
+      <li>壁谷喜継著『フーリエ解析と偏微分方程式入門』 (共立出版)</li>
+      <li>E. クライツィグ著『フーリエ解析と偏微分方程式』(培風館)</li>
+      <li>トランスナショナル・カレッジ・オブ・レックス編『フーリエの冒険』(ヒッポファミリークラブ)</li>
+    </ol>
+    </p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:300px; box-shadow:5px 5px 5px #AAA;"><span style="color:green; text-decoration:underline;">2015年12月1日 (火)</span> は <span style="color:red;">休講</span> です</div>-->
+
+<ul style="list-style-type:none;">
+  <li>今年度の講義はすべて終了しました。半年間お疲れ様でした。</li>
+  <li><span style="color:red;">答案の返却は1月28日(木) 午後以降 40903A室にて受け付けます</span></li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+
+<dl class="diary" style="clear:both;">
+
+  <dt>2016年1月26日 (火)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 &nbsp; <a href="https://drive.google.com/file/d/1n8rhnt4wtNsb1gk9D-ooLbEtVvexxarO/view?usp=sharing">問題</a> <a href="https://drive.google.com/file/d/1qctWNI122Hd2KXx2rQJN77s9pdAKF6pa/view?usp=sharing">略解</a><br />
+	<span style="color:red;">速報</span> 12名受験 &nbsp; S:6名 A:2名 B:2名 C:2名 D:0名 3名放棄 <br />
+	&nbsp; &nbsp; (今回受験された方は全員単位を取得しております) <br />
+	※ 試験中に告知した問題訂正は赤字で直してあります。あと、第9問はもちろん「初等整数論を学んで」ではなく「フーリエ解析を学んで」でしたね。完全に使い回しがばれてしまいました。すみません。<br />
+	また、略解で第6問 (3) の答えも抜けていたので補充しました。</li>
+      <li><a href="https://drive.google.com/file/d/169hNyM8b4MKRhuYDf5dEXugwr_pqRSPy/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li> 
+    </ul>
+    <span style="color:red;">答案の返却は1月28日(木) 午後以降 40903A室にて受け付けます</span> <br />
+    基本的に平日のみ / 1月29日 (金) は 14:40&mdash;15:00 か 18:30&mdash; のみ <br />
+    いつも在室しているとは限らないので、事前にメールでアポイントを取ることをお奨めします。<br />
+  </dd>
+
+  
+  <dt>2016年1月19日 (火)</dt>
+  <dd>
+    <ul>
+      <li>偏微分方程式への応用
+	<ul>
+	  <li>熱伝導方程式 (続)
+	    <ul>
+	      <li>熱伝導方程式の初期値境界値問題</li>
+	      <li>変数分離法による <em>u(x,t)=X(x)T(t)</em> の形の解の導出</li>
+	      <li>境界値条件による基本解の導出</li>
+	      <li>初期値条件とフーリエ級数展開</li>
+	    </ul>
+	  </li>
+	  <li>波動方程式
+	    <ul>
+	      <li>波動方程式の初期値境界値問題</li>
+	      <li>変数分離法による <em>u(x,t)=X(x)T(t)</em> の形の解の導出</li>
+	      <li>境界値条件による基本解の導出</li>
+	      <li>初期値条件とフーリエ級数展開</li>
+	    </ul>
+	  </li>
+	  <li>グラフィクスによる観察 <br />
+	    熱伝導方程式の解と波動方程式の解の触る舞いの違いについて</li>
+	</ul>
+      </li>
+      <li>小テスト11 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1UwQBzVCoI-Ws4Otxm8hLVMICJum3VATZ/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1YXd5a8RyZ5wfMvpKy4dFhAesvfJT6Rqx/view?usp=sharing">解答</a>  <br />
+	7名受験 &nbsp; 平均点:4.43点/7+3点 &nbsp; 最高点: 10点 (2名)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2016年1月12日 (火)</dt>
+  <dd>
+    <ul>
+      <li>偏微分方程式への応用
+	<ul>
+	  <li>熱伝導方程式
+	    <ul>
+	      <li>熱伝導方程式の初期値境界値問題</li>
+	      <li>変数分離法による <em>u(x,t)=X(x)T(t)</em> の形の解の導出</li>
+	      <li>境界値条件による基本解の導出</li>
+	      <li>初期値条件とフーリエ級数展開</li>
+		<span style="color:red;">※ 問題の設定に若干不備がありましたので、次回やり直します。本当に申し訳ありません。</span>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1f0EfMxeK3qvLLU7JuP3Pnf49Xa3MvMyY/view?usp=sharing">演習問題6</a> (<span style="color:red;">問題6-1., 6-2. を差し替えました</a>)</li>
+      <li>小テスト10 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1W-FqaZsvzmECuhz0U6o8skTkBF4xnaLF/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1-saT5mwxKMRMcopbx3MuWjK9DCtcpBTH/view?usp=sharing">解答</a>  <br />
+	7名受験 &nbsp; 平均点:2.43点/8点 &nbsp; 最高点: 5点 (1名)</li>
+    </ul>
+  </dd>
+
+
+  <dt>2015年12月15日 (火)</dt>
+  <dd>
+    <ul>
+      <li>フーリエ変換とその性質 (続)
+	<ul>
+	  <li>フーリエ変換の性質 (続)
+	    <ul>
+	      <li>畳み込み積とフーリエ変換
+		<ul>
+		  <li>絶対可積分関数の畳み込み積の定義と例</li>
+		  <li>畳み込み積のフーリエ変換はフーリエ変換の積</li>
+		  <li>計算例と証明： 積分の順序交換</li>
+		</ul>
+	      </li>
+	      <li>プランシェレルの等式
+		<ul>
+		  <li>プランシェレルの等式 &mdash; パーセヴァルの等式のフーリエ変換版</li>
+		  <li>証明の概略: 畳み込み定理の応用として (後日プリント等で補足します)</li>
+		</ul>
+	      </li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1p0EeYZf4cyaZC2xd-SFPDqD6t_hK-6bM/view?usp=sharing">演習問題5</a> (関数のフーリエ変換)</li>
+      <li>小テスト9 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1U9L_yhba-SZuJI6JUN7lUad_hzZbEnVu/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1V5WsCox2DWGozH-QHrUfwco0VQWLMJE6/view?usp=sharing">解答</a>  <br />
+	11名受験 &nbsp; 平均点:1.45点/8点 &nbsp; 最高点: 5点 (2名)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年12月15日 (火)</dt>
+  <dd>
+    <ul>
+      <li>フーリエ変換とその性質 (続)
+	<ul>
+	  <li>フーリエ積分公式とフーリエ変換 (続)
+	    <ul>
+	      <li>フーリエ変換とフーリエ逆変換の復習</li>
+	    </ul>
+	  </li>
+	  <li>フーリエ変換の性質
+	    <ul>
+	      <li>フーリエ積分公式 (復習)</li>
+	      <li>フーリエ変換の線形性</li>
+	      <li>微分との関係
+		<ul>
+		  <li>関数の微分のフーリエ変換は iξ 倍</li>
+		  <li>応用例: 常微分方程式の特殊解の導出</li>
+		  <li>証明の概略: 部分積分の利用</li>
+		</ul>
+	      </li>
+	    </ul>
+	  </li>
+	  <li><a href="https://drive.google.com/file/d/1UmRS-yGDOKImzJjsfHPrLn0KZrfwmhAY/view?usp=sharing">本講義の成績評価について</a></li>
+	</ul>
+      </li>
+      <li>小テスト8 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1hppFXkzt0HyYcFUWWFiFFyis2rjH-Uco/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1adFtFqmkE2_ZnLPzwABTy6M53wIbxmYP/view?usp=sharing">解答</a>  <br />
+	10名受験 &nbsp; 平均点:3.40点/8点 &nbsp; 最高点: 8点 (3名)</li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2015年12月8日 (火)</dt>
+<dd>
+  <ul>
+    <li>フーリエ変換とその性質
+      <ul>
+	<li>フーリエ積分公式とフーリエ変換
+	  <ul>
+	    <li>フーリエ積分公式の導出: 区分求積法を使って書き換える</li>
+	    <li>絶対可積分関数の定義</li>
+	    <li>フーリエ変換、フーリエ逆変換の定義</li>
+	    <li>フーリエ変換の意味: 「指定された周波数の波の成分がどれだけ含まれているか」を表す関数</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>小テスト7 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1PXJO5-M9iftPtsLDOGa1dSTJwuUSbnNC/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1Cyt1S-q0RVZB9pieGq5UG9w_nC-ck0H4/view?usp=sharing">解答</a>  <br />
+       13名受験 &nbsp; 平均点:3.23点/8点 &nbsp; 最高点: 7点 (1名)</li>
+  </ul>
+</dd>
+
+  
+  <dt>2015年12月1日 (火)</dt>
+  <dd><span style="color:red">休講</span></dd>
+  
+  <dt>2015年11月24日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>フーリエ級数の収束 &nbsp; <a href="https://drive.google.com/file/d/1bqqGXHKR57Ss0_fYVVSgUjbgnupJP2HX/view?usp=sharing">参考資料1</a>
+	  <ul>
+	    <li>三角多項式の積分表示とディリクレ積分核</li>
+	    <li>ディリクレ積分核の性質</li>
+	    <li>リーマン-ルベーグの補題の適用</li>
+	  </ul>
+	</li>
+	<li>ギブス現象 <span style="font-variant:small-caps;">Gibbs'</span> effect
+	  <ul>
+	    <li>関数の不連続点とギブス現象</li>
+	    <li>ギブス現象によるノイズの大きさの評価 (鋸波の場合)</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>小テスト6 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1T9HFe6Zpx3tOihxMngKT7eJwA4Ap2Kz2/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1MwlvLougvNnEkqsHO1wuYxeKbeJLao-n/view?usp=sharing">解答</a>  <br />
+       13名受験 &nbsp; 平均点:4.23点/9点 &nbsp; 最高点: 8点 (2名)</li>
+  </ul>
+</dd>
+
+  <dt>2015年11月17日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>ベッセルの不等式とパーセヴァルの等式
+	  <ul>
+	    <li>関数の内積とノルムについての復習</li>
+	    <li>ベッセルの不等式 &mdash; f=f-S<sub>n</sub>+S<sub>n</sub> にピタゴラスの定理を用いる</li>
+	    <li>パーセヴァルの等式</li>
+	    <li>パーセヴァルの等式を用いた級数の計算 (オイラーの関係式)</li>
+	    <li>ベッセルの不等式の応用: リーマン-ルベーグの補題</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1afqgv219ptlqeHUAADJuzqxzFgZdw1uB/view?usp=sharing">演習問題4</a> (ベッセルの不等式とパーセヴァルの等式)</a></li>
+    <li>小テスト5 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1z53k7gQN7dzVo6zKYQal0M9CiuTQOnNg/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1moykkqJwfupO7nWcoG5Mg7O0juTji4mc/view?usp=sharing">解答</a>  <br />
+       11名受験 &nbsp; 平均点:2.55点/8点 &nbsp; 最高点: 8点 (1名)</li>
+  </ul>
+</dd>
+
+<dt>2015年11月10日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>関数空間の内積とノルム
+	  <ul>
+	    <li>[-π,π]上の関数の内積、ノルム、直交性の定義</li>
+	    <li>内積の性質 &mdash; 特に双線形性について</li>
+	    <li>三角関数の直交性、フーリエ係数の内積による言い換え</li>
+	    <li>内積空間に於けるピタゴラスの定理</li>
+	  </ul>
+	</li>
+	<li>関数の三角多項式近似とフーリエ係数
+	  <ul>
+	    <li>関数の三角多項式近似とは?</li>
+	    <li>平均二乗誤差の定義</li>
+	    <li>三角多項式の係数がフーリエ係数のときに平均二乗誤差が最小になる</li>
+	    <li>証明: ピタゴラスの定理を用いて</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>小テスト4 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1dnOaJxU1cAU0_AP20q73XGH1iSADGnVE/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1f2mDrkJryb8C0BT3NRkYImOSTYAm0wOV/view?usp=sharing">解答</a>  <br />
+       11名受験 &nbsp; 平均点:5.09点/8点 &nbsp; 最高点: 8点 (2名)</li>
+  </ul>
+</dd>
+
+<dt>2015年11月3日 (火)</dt>
+<dd>
+  <span style="color:red;">休校日</span> (文化の火) 
+</dd>
+
+<dt>2015年10月27日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>複素フーリエ級数展開
+	  <ul>
+	    <li>オイラーの公式と複素指数関数</li>
+	    <li>複素指数関数によるフーリエ級数展開の書き替え</li>
+	    <li>複素指数関数の直交性と複素フーリエ係数の計算法</li>
+	    <li>例: 指数関数の場合</li>
+	  </ul>
+	</li>
+	<li>フーリエ級数の収束性
+	  <ul>
+	    <li>区分的連続関数の定義</li>
+	    <li>フーリエ級数の収束性定理</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1nCxCEZv91G0qRNZWEjdGB5HroGK2ezYu/view?usp=sharing">演習問題3</a><br />
+      ※ <span style="color:red;">問題3-1. の問題文を修正しました。</span> <br />
+      詳細はリンク先を参照。ご迷惑をおかけしてすみません。</li>
+    <li>小テスト3 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1Llbby0jhjOQlUKEoDZCpdgn8HjObdgFn/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1cBKnYkPUUUuTngLmzESrbeCFkdZ3ORNU/view?usp=sharing">解答</a> (Oct. 28 追加) <br />
+      12名受験 &nbsp; 平均点:5.00点/8点 &nbsp; 最高点: 8点 (2名)
+  </ul>
+</dd>
+  
+<dt>2015年10月20日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>周期 2π の場合 (続)
+	  <ul>
+	    <li>フーリエ余弦級数展開、フーリエ正弦級数展開
+	      <ul>
+		<li>関数の偶関数拡張と奇関数拡張</li>
+		<li>フーリエ余弦級数展開、フーリエ正弦級数展開の定義と例</li>
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+	<li>周期 2L の場合
+	  <ul>
+	    <li>周期 2L の周期関数のフーリエ級数展開</li>
+	    <li>例および問題演習</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>小テスト2 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1kVYFyo83zXU7FP1sJ870voFf7nk7-XWH/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1iFNsHNPArQPBRfVUZf7nGRbu3LkjJ4zR/view?usp=sharing">解答</a> <br />
+    14名受験 &nbsp; 平均点:4.36点/7点 &nbsp; 最高点:7点 (3名)
+</ul>
+</dd>
+
+<dt>2015年10月13日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開 (続)
+      <ul>
+	<li>周期 2π の場合 (続)
+	  <ul>
+	    <li>演習問題: 角型パルス波のフーリエ級数展開</li>
+	    <li>偶関数、奇関数のフーリエ係数について</li>
+	    <li>フーリエ余弦級数展開、フーリエ正弦級数展開</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1vxNRWy9gn04WX7XoHqYGF8BvPWVZaSWm/view?usp=sharing">演習問題2</a> (Oct. 15 解答を追加) <br />
+      ※ <span style="color:red;">問題2-2. の問題文に条件の追加をしました。</span> <br />
+    詳細はリンク先を参照。ご迷惑をおかけしてすみません。</li>
+    <li>小テスト1 &nbsp; &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1kr25-9gG5xSWXWl2J3AsQArn9x7EU1h7/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1791AXyN70L4YtziKhvB-lhrbc-QZXSaw/view?usp=sharing">解答</a> <br />
+    14名受験 &nbsp; 平均点:6.0点/8点 &nbsp; 最高点:8点 (2名)
+</ul>
+</dd>
+
+  
+<dt>2015年10月6日 (火)</dt>
+<dd>
+  <ul>
+    <li>周期関数のフーリエ級数展開
+      <ul>
+	<li>周期関数、偶関数、奇関数</li>
+	<li>三角関数の直交性
+	  <ul>
+	    <li>三角関数の直交性</li>
+	    <li>証明の概略: 積和の公式の利用</li>
+	  </ul>
+	</li>
+	<li>周期 2π の場合
+	  <ul>
+	    <li>三角関数の直交性に基づいたフーリエ係数の計算方法</li>
+	    <li>例: 鋸波のフーリエ級数展開</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1G4SeGjinZ9Dmh0PnERrEVB4PnWEk1bxV/view?usp=sharing">演習問題1</a> (Oct.7. 解答を追加)</li>
+</ul>
+</dd>
+
+<dt>2015年9月29日 (火)</dt>
+<dd><span style="color:red;">休講</span></dd>
+  
+  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:600px; box-shadow:5px 5px 5px #AAA;"><span style="color:red;">2015年9月29日 (火)  &nbsp; 休講</span> とします <br />
+  なお、小テストは <span style="color:green;">10月13日 (第3回の講義) から</span> (講義開始時に) 実施予定です。</div>
+
+  
+<dt>2015年9月15日 (火)</dt>
+<dd>
+  <ul>
+    <li>フーリエ解析とはどのような学問か?
+      <ul>
+	<li>マクローリン-テイラー展開とフーリエ級数: 「三角関数を用いた無限級数」</li>
+	<li>フーリエ級数が表す関数の例
+	  <ul>
+	    <li>角型パルス波のフーリエ級数の部分和とその収束先のグラフ
+	      <table>
+		<tr>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/12T5kSIGagbg3JlIrCqqS3M-UBX-YBioE/preview" width="256" height="192"></iframe></td>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/1zFLyhR6ij7I7adEESOu7yifnxvRIlL14/preview" width="256" height="192"></iframe></td>
+		</tr>
+		<tr>
+		  <td style="text-align:center;">部分和のグラフ</td>
+		  <td style="text-align:center;">収束先 (角型パルス波)</td>
+		</tr>
+	    </table></li>
+	    <li>鋸波のフーリエ級数の部分和とその収束先のグラフ
+	      <table>
+		<tr>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/1fnuqgYlCEXsu8FwZkVENHflHIsfEin3z/preview" width="256" height="192"></iframe></td>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/18mtxeNpONdHqoJVgod9pSvdrM-yhqpfW/preview" width="256" height="192"></iframe></iframe></td>
+		</tr>
+		<tr>
+		  <td style="text-align:center;">部分和のグラフ</td>
+		  <td style="text-align:center;">収束先 (鋸波)</td>
+		</tr>
+	    </table></li>
+	    <li>方型パルス波のフーリエ級数の部分和とその収束先のグラフ
+	      <table>
+		<tr>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/1VA3LFLFKp_jjQvVz9py06JcUQLX1yOde/preview" width="256" height="192"></iframe></td>
+		  <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/18U9Q0g2a1gj2it31G6ctl5fjYDbntRPY/preview" width="256" height="192"></iframe></iframe></td>
+		</tr>
+		<tr>
+		  <td style="text-align:center;">部分和のグラフ</td>
+		  <td style="text-align:center;">収束先 (方型パルス波)</td>
+		</tr>
+	    </table></li>
+	  </ul>
+	  鋸波、方型パルス波のフーリエ級数のグラフでは、(第一種) 不連続点の周囲でギブス現象 (ノイズ) が発生していることが確認出来る。
+	</li>
+	<li>フーリエ解析の起源: 波動方程式の初期値境界値問題 (後程また扱います)</li>
+      </ul>
+    </li>
+    <li>ガイダンス，<a href="https://drive.google.com/file/d/1abR58vnH3EhE9rRA8Sq272QveQZ2xyDr/view?usp=sharing">配布資料</a></li>
+</ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">1EK・1EF科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; 15日, <span style="color:gray;"><strike>22日</strike></span> (国民の休日 / 休校日), <span style="color:red;"><strike>29日</strike> (休講)</span> <br />
+10月 &nbsp; 6日, 13日, 20日, 27日<br />
+11月 &nbsp; <span style="color: gray;"><strike>3日</strike></span> (文化の日 / 休校日), 10日, 17日, 24日 <br />
+12月 &nbsp; <span style="color:red;"><strike>1日</strike> (休講)</span>, 8日, 15日, 22日, <span style="color: gray;"><strike>29日</strike></span> (冬季休校) <br />
+1月 &nbsp; <span style="color: gray;"><strike>5日</strike></span> (冬季休校), 12日, 19日, (26日)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2016年3月21日
+</div>
+
+</body>
+
+</html>
+
+

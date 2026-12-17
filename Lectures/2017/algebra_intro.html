@@ -1,0 +1,570 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../algebra_intro.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2017年度 代数学入門 (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2017年度 > 代数学入門
+
+<hr>
+
+
+<h2>
+<span class="brushja">代数学入門</span> &nbsp; <span class="brusheng">Introduction to Algebra</span>
+</h2>
+
+<img src="../Tohyama.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Tohyama.jpeg" />
+
+<p>
+  工学部・未来科学部 1年生<br />
+  全学科 (月曜5限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 2号館2504教室 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+整数 (0,±1,±2,...) は最も「素朴な」数の概念であり、あまりにも身近な数であるため、ともすれば実数などと比べて非常に単純な数の様にも考えられがちである。しかし、〈整数の世界〉が〈実数の世界〉とはまた違った意味で非常に奥深く魅力的な構造を持っていることは古来より知られており、現代に至るまで数多の数学者達を魅了し、研究へと駆り立ててきた。さらに近年では、暗号理論など我々の生活に密接に関わる分野にも整数の理論が応用されるようになってきている。</p>
+<p>
+この講義では初等整数論の初歩について学習する。整数を割った「余り」の概念の復習から始め、「余りの数の世界」に於ける様々な法則の金字塔たるフェルマーの小定理、オイラーの定理を理解することを目指して講義を進める。時間が許せば応用的なトピックスについても扱う予定である。　</p>
+
+<p>
+教科書: 遠山啓著『数の不思議 &mdash; 初等整数論への招待』 (SBクリエイティブ)
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!-- <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:300px; box-shadow:5px 5px 5px #AAA;"><span style="color:green; text-decoration:underline;">2016年11月30日 (月)</span> は <span style="color:red;">休講</span> です</div>-->
+
+<ul style="list-style-type:none;">
+  <!--  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">期末試験は <span style="color:green;">2017年1月16日 (月)</span> (新年最初の講義時) 実施予定です。詳細は 12月5日配布の資料を参照のこと。</div>-->
+  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">今年度の講義はすべて終了しました。半年間お疲れ様でした。<br />
+    採点講評・アンケート自由回答欄へのコメントは、用意出来次第アップロードします。
+  </div>
+   <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年3月12日</span> &nbsp; 参考資料へのリンクを外しました (小テストのリンクは残しています)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年2月16日</span> &nbsp; 学期末考査の採点講評・授業アンケートの自由回答欄へのコメントをアップロードしました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年2月9日</span> &nbsp; 学期末考査の試験問題および略解を掲載しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年1月23日</span> &nbsp; <span style="color:magenta;">1月22日の講義は豪雪のため、試験答案返却のみを行いました。22日に答案を受け取っていない人は5号館11階51102A室まで取りに来て下さい。</span> <br />
+  学力試験の結果速報および、22日の講義で扱う予定だった内容の参考資料11 (フェルマーの最終定理について) を公開しました。興味がある方は個別に質問にいらして下さい。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年1月15日</span> &nbsp; 新年明けましておめでとうございます。1月15日実施の講義内容 (試験について) を公開しました。1月22日は答案の返却と、フェルマーの最終定理についての解説です (出席は自由)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月22日</span> &nbsp; 12月18日の講義内容を公開しました。東京電機大学基幹ネットワーク更新作業に伴うサーバ不良により、更新が遅れてしまい申し訳ございません m(_ _)m</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月12日</span> &nbsp; 12月11日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月30日</span> &nbsp; 11月27日の講義内容を公開しました。<br />次週は出張のため <span style="color:red;">休講</span> です!</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月22日</span> &nbsp; 11月20日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月16日</span> &nbsp; 11月13日の講義内容を公開しました (遅くなってすみません)。<br />
+ちなみに x&equiv; 1 (mod 5), x&equiv; 3 (mod 5), x&equiv; 5 (mod 11) の解は <span style="color:red;">93</span> (mod 220) でした。解けたかな? (問題が変わってたらごめんなさい m(_ _)m)</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月30日</span> &nbsp; 10月30日の講義内容を公開しました。問題5-2. の解答も公開しました。<br />次週は旭祭期間中のため <span style="color:red;">休講</span> です!</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月24日</span> &nbsp; 10月23日の講義内容を公開しました。
+また、演習問題4-3. (1) の解答が無茶苦茶だったので修正しました (ご指摘ありがとう)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月20日</span> &nbsp; 演習問題4-3. の解答がアップロードされていませんでした。すみません。現在ではアップロードされています。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月18日</span> &nbsp; 10月16日の講義内容を公開しました。演習問題4-3. の解答も公開しました (遅くなってごめんなさい)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月9日</span> &nbsp; 10月9日の講義内容を公開しました。なお、時間切れになった「2037年10月9日の日干支」は <span style="color:teal;">甲寅</span> (きのえとら) でした。正しく計算出来たかな? </li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月3日</span> &nbsp; 10月2日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月25日</span> &nbsp; 9月25日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月18日</span> &nbsp; 9月18日の講義内容を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月11日</span> &nbsp; 9月11日の講義内容を公開しました。</li>
+<li>初回講義は <span style="color:green;">9月11日 (月)</span> です。
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">11月21日の講義で、小テスト1&ndash;7 の得点集計票を配布しました。<span style="color:red;">必ず自分で確認して</span> おかしな箇所があれば証拠書類とともに申し出て下さい。たとえ得点集計票の記載事項に誤りがあったとしても <span style="color:red;">本人からの訂正の申し出がない場合には、得点票の集計結果のまま最終成績に反映させます</span>。</div>-->
+
+
+<dl class="diary" style="clear:both;"> 
+  
+ <!--
+ <dt>2016年1月23日 (月) &nbsp; </dt>
+      <dd>
+	<ul>
+      <li>学期末考査 答案返却および講評 <br />
+	<p>
+	  48名受験  期末試験平均点 <span style="color:green;">69.81点</span> 最高得点 <span style="color:brown">99点</span> &nbsp; S 7名, A 19名, B 12名, C 8名, D 92名  &nbsp;  13名欠席</p>
+	<ul style="margin-top:3pt;">
+	  <li>学期末試験の答案返却は、<span style="color:red;">1月23日(月) の補講以降 40903A室にて受け付けます</span>。
+	  <li>答案返却は基本的に<span style="color:brown;">平日のみ</span> 受け付けます。常に研究室にいるとは限りませんので、事前にメールなどでアポイントメントを取っていただいた方が確実です。</li>
+	  <li>学期末試験の採点講評およびアンケートの自由回答欄へのコメントは、作成次第こちらにアップロード致します (気長に待って下さい)。</li>
+<!--	  <li>成績は <span style="color:green;">9月2日 (金)</span> にUNIPA上で確認することも可能です (但し、UNIPA 上では評点の確認は出来ません)。</li>
+	  <li>答案返却のためのメールでのアポイントメントには応じますが、<span style="color:red;">メールによる成績照会 (単位が取れていたか) には一切応じません</span>。</li>
+	</ul>
+      </li>
+      <li>フェルマーの最終定理から代数的整数論の世界へ
+	<ul>
+	  <li>フェルマーの最終定理</li>
+	  <li>n=3,4 のときの証明の方針 &mdash; ガウスの整数、アイゼンシュタインの整数で因数分解して「素因数分解の一意性」に帰着</li>
+	  <li>ラメ、コーシー等のアイデア: 1のn乗根を付け加えた整数での「素因数分解」を考える</li>
+	  <li>ラメ、コーシー等の議論の破綻: 素因数分解の一意性の崩壊</li>
+	  <li>クンマーの理想数のアイデアとイデアル &mdash; そして代数的整数論の世界へ</li>
+	</ul>
+      </li>
+      <li><a href="http://takashi-hara.sakura.ne.jp/Lectures/2017/algebra_intro/supplement12.pdf">参考資料12</a>  (フェルマーの最終定理と整数の拡張について) <br />
+      ※ 何箇所か加筆修正しております。</li>
+    </ul>
+
+    以上です。半年間お疲れ様でした<em>!!</em>
+  </dd>-->
+
+<dt>2018年1月22日 (月)</dt>
+<dd>
+  <ul>
+    <li>学期末考査答案返却 <br />
+      <span style="border-color:red; border-width:2pt; border-style:solid; padding:2pt;">速報</span> (確定)
+	<p>48名受験 (内1名追試験)  &nbsp; 期末試験平均点: <span style="color:green;">81.56点</span> &nbsp; 最高点: <span style="color:brown;">108点</span> (2名)  &nbsp; &nbsp;成績分布: S:15名 A:17名 B:9名 C:2名 D:2名 単位放棄:2名</p></li>
+    <li>参考資料11 (フェルマーの最終定理を巡って)</li>      
+	<li><a href="https://drive.google.com/file/d/1oMz6PM8NXjqkbgVwbTTDrlpauM5ordo6/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li>
+  </ul>
+</dd>
+
+<dt>2018年1月15日 (月)</dt>
+<dd>
+  <ul>
+    <li>学期末考査 &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1YXwJ58ih-LL3AncRLlj0tzaVfRtoEWVt/view?usp=sharing">試験問題</a> &nbsp; <a href="https://drive.google.com/file/d/1iT-NUWJdlvJ2FP_4ii07QiWeweaUMeJe/view?usp=sharing">略解</a> <br />
+      <!--※ 試験問題・略解は、追試験終了後に掲載します (追試験の問題は変える予定ですが、念のため)。 <br />-->
+      採点講評およびアンケート自由回答欄へのコメントは、用意が出来次第こちらに掲載する予定です。
+  </ul>
+</dd>
+  
+ <dt>2017年12月18日 (月)</dt>
+ <dd>
+    <ul>
+      <li>初等整数論の応用2: ガウスの整数
+	<ul>
+	  <li>ガウスの整数の定義: ガウス平面 (複素数平面) 上の格子点</li>
+	  <li>ガウスの整数の分類: 単数, ガウスの素数 <br />
+	  &mdash; <span style="color:red;">通常の整数と非常に似た性質を持つ!</span></li>
+<!--	  <li>ガウスの単数の決定 &mdash; ノルムを利用して</li>-->
+	  <li>フェルマーの2平方和定理とその意味: 4で割ると1余る奇素数はガウス整数としてさらに素因数分解出来る!</li>
+	  <li>ガウスの素数とその分布 (ガウスの絨毯)</li>
+	  <li>素因数分解の一意性と単数: 1の約数 &pm;1, &pm;<em>i</em> の差は本質的ではない</li>
+	  <li>応用: 原始的ピタゴラス数の求め方</li>
+	</ul>
+      <li>参考資料10 (ガウスの整数について) &nbsp;演習問題の解答等もついています</li>
+      <li>小テスト12 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1xUeHsF4yDf3dq53uaViR2mXT0PWHFu44/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/18QDX8OpAI1gcqycDanAK4nPcT3P24qOr/view?usp=sharing">解答</a> <br />
+	33名受験 &nbsp; 平均点: 5.24点/9点 &nbsp; 最高点: 9点 (2名)
+    </li>
+    </ul>
+ </dd>
+ 
+<dt>2017年12月11日 (月)</dt>
+<dd>
+  <ul>
+    <li>初等整数論の応用1: RSA公開鍵暗号
+      <ul>
+	<li>公開鍵暗号とは
+	  <ul>
+	    <li>暗号を用いたメッセージ伝達問題の設定</li>
+	    <li>共通鍵暗号 (古典的暗号) とその問題点 &mdash; 特に鍵の共有問題 (リスク) について</li>
+	    <li>公開鍵暗号 &mdash; 鍵の共有問題に対するディフィー、ヘルマン等の「解答」 <br />
+	      ディフィー・ヘルマンの鍵共有問題の「実装化」としての RSA 公開鍵暗号</li>
+	  </ul>
+	</li>
+	<li>RSA公開鍵暗号
+	  <ul>
+	    <li>鍵生成プロトコルとメッセージ伝達方法について</li>
+	    <li>計算演習: RSA公開鍵暗号の鍵生成プロトコルと暗号化、復号プロセス</li>
+	    <li>暗号化、複合化の原理: オイラーの定理の応用</li>	      
+	    <li>RSA公開鍵暗号の安全性 &mdash; (大きい数の) 素因数分解の困難性</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>参考資料: 楫元著『工科系のための初等整数論入門 --- 公開鍵暗号をめざして』(培風館) 第6章 <br />
+      たった15ページ (!) で RSA 公開鍵暗号のエッセンスを見事に纏めてあります。講義ではやはり駆け足の説明になってしまいましたので、RSA公開鍵暗号の詳細に興味がある方は是非ご一読を。暗号の話題も散りばめられていて楽しいです。</li>
+    <li>参考資料9 (RSA 公開鍵暗号) &nbsp; 定理の証明、演習問題の解答付き</li>
+    <li>小テスト11 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1GNTFSbiIObBxnVl48LxbOTFqcXGBuvce/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1xMxydzoUCOPS1nHVMKG7opMdfH5da_Pg/view?usp=sharing">解答</a> <br />
+      38名受験 &nbsp; 平均点: 6.37点/8点 &nbsp; 最高点: 8点 (5名) 
+    </li>
+  </ul>
+</dd>
+
+
+<dt>2017年11月6日 (月)</dt>
+<dd>
+  出張による <span style="color:red;">休校日</span>
+</dd>
+
+
+  
+ <dt>2017年11月27日 (月)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの小定理とオイラーの定理 (続)
+	<ul>
+	  <li>オイラーのトーシェント関数とその性質
+	    <ul>
+	      <li>トーシェント関数の乗法性</li>
+	      <li>素数の羃乗に対するトーシェント関数の値</li>
+	      <li>一般の自然数に対するトーシェント関数の値の計算法 &mdash; トーシェント関数の乗法性を用いて</li>
+	      <li>問題演習: トーシェント関数の値の計算</li>
+	      <li>トーシェント関数の乗法性の証明の概略 </br>
+		「1,2,...,m の中でmと素なもの」と「1,2,...,nの中でnと素なもの」のペアと、「1,2,...,mnの中でmnと素なもの」との間に1対1対応 (全単射) を構成する<br />
+		(詳細は参考資料8の加筆部分を参照)</li>
+	    </ul>
+	  </li>
+	  <li>オイラーの定理の証明の概略
+	    <ul>
+	      <li>「1,2,...,nの中でnと素なもの」に対する mod n での「九九の表」とその性質<br />
+		&mdash; 各行、各列にまったく同じ数字が1度ずつ現れる</li>
+	      <li>「九九の表」を利用したオイラーの定理の証明法 <br />
+		※ 例年オイラーの定理の証明は華麗にスルーされるのですが、今年度は何名かから質問をいただきました。意欲的な方が多くて感心しています。講義では時間の関係で非常に大雑把な説明しか出来ませんでしたが、『数の不思議』の p.133&mdash;137 にも分かり易く証明の方針が書かれていますので、是非参考にして下さい!</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1lqJd65oOPqqoQMww-F2EtcMkW8QQq4TP/view?usp=sharing">学期末考査・成績評価について</a> &nbsp; (学期末試験のアナウンス)</li>
+      <li>参考資料8 (フェルマーの小定理とオイラーの定理) &nbsp; 問題の解答も付けています</li>
+      <li>小テスト10 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1EU5gqZLXjJA5P4esSsPgsPAmHii5ix0T/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/172moSDmOxSxDFRsXUJr0WNCpGvrPY3Tx/view?usp=sharing">解答</a><br />
+	36名受験 &nbsp; 平均点: 5.17点/8点 &nbsp; 最高点: 8点 (7名)
+      </li>
+    </ul>
+  </dd>
+  
+  
+ <dt>2017年11月20日 (月)</dt>
+  <dd>
+    <ul>
+      <li>フェルマーの小定理とオイラーの定理
+	<ul>
+	  <li>フェルマーの小定理
+	    <ul>
+	      <li>問題演習: a<sup>n-1</sup> (mod n) の計算</li>
+	      <li>フェルマーの小定理の例: 成り立つ場合と成り立たない場合</li>
+	      <li>応用: 「大きい羃乗」を素数 <em>p</em> で割ったときの余りの計算、法 <em>p</em> での逆元の求め方</li>
+	  </ul></li>
+	  <li>オイラーのトーシェント関数
+	    <ul>
+	      <li>オイラーのトーシェント関数: 定義と例</li>
+	      <li>問題演習: 定義に基づいてトーシェント関数の値を計算する</li>
+	  </ul></li>
+	  <li>オイラーの定理
+	    <ul>
+	      <li>オイラーの定理の主張: 法が合成数の場合へのフェルマーの小定理の拡張</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料7 (フェルマーの小定理とオイラーの定理) &nbsp; 問題の解答も付けています <br />
+      ※ 問題7-4. の内容はまだ扱っていなかったため <span style="color:red;">削除しました</span>。次回配布する参考資料8に、似たような問題が載っていますので、そちらを参照して下さい。</li>
+</li>
+      <li>小テスト9 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1_fTJ50e5bmRmXBiRWBHeBS1umYowTqRy/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1RDemgSNKxlLW-fZ6wAkqArWQ_zY2LrXb/view?usp=sharing">解答</a> <br />
+	39名受験 &nbsp; 平均点:5.21点/8点 &nbsp; 最高点: 8点 (6名)
+      </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2017年11月13日 (月)</dt>
+  <dd>
+    <ul>
+      <li>合同式 (続)
+	<ul>
+	  <li>連立1次合同方程式 &mdash; 中国式剰余定理
+	    <ul>
+	      <li>『孫子算経の数当て問題』 &mdash; 「余りの情報からもとの数を求める」</li>
+	      <li>中国式剰余定理 &mdash; 連立1次合同方程式の解の存在と一意性</li>
+	      <li>連立1次合同方程式の解法 Step 1, Step 2</li>
+	      <li>問題演習: 連立1次合同方程式</li>
+	    </ul>
+	</li></ul>	 
+      <li>参考資料6 (連立合同方程式と中国式剰余定理) &nbsp; 演習問題解答 (+講義の補足) 付き</li>
+      <li>小テスト8 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1W0ce4m72KhM7PBIIPhvZYi90oIkOYdOI/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1A-pJRWzg8RbzDYQK6t7lfY1q0sR6IIZq/view?usp=sharing">解答</a> <br />
+	39名受験 &nbsp; 平均点: 5.21点/8点 &nbsp; 最高点: 8点 (6名)
+      </li>
+    </ul>
+  </dd>
+
+<dt>2017年11月6日 (月)</dt>
+<dd>
+  旭祭による <span style="color:red;">休校日</span>
+</dd>
+
+<dt>2017年10月30日 (月)</dt>
+<dd>
+    <ul>
+      <li>合同式 (続)
+	<ul>
+	  <li>1次合同方程式 (続)
+	    <ul>
+	      <li>一般の場合の1次合同方程式
+		<ul>
+		  <li>1次合同方程式が解を持つための条件</li>
+		  <li><em>x</em> の係数と法 <em>n</em> が互いに素でない場合: &ldquo;両辺を最大公約数で約分する&rdquo;</li>
+		  <li>問題演習: 一般の1次合同方程式
+		</ul>
+	      <li>1次不定方程式への応用
+		<ul>
+		  <li>1次不定方程式の合同式を用いた解法: 適当に modulo して <em>x</em> か <em>y</em> の1次合同方程式に帰着する</li>
+		  <li>問題演習: 1次合同方程式の1次不定方程式への応用</li>
+		</ul>
+	      </li>
+	    </ul>
+	  </li>
+	</ul>
+      <li>今回は <span style="text-decoration:underline; color:green;">参考資料は配布していません</span>。次回の小テストの出題範囲は参考資料5の後半 (1次不定方程式への応用等) です。</li>
+      <li>小テスト7 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1UrbDEcHy5JQU4gzOaI1iGUfphlke3T3P/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1pMb2n-LpCzOCrjR5Ik7blOxwFkVoepTV/view?usp=sharing">解答</a> <br />
+	38名受験 &nbsp; 平均点: 6.24点/8点 &nbsp; 最高点: 8点 (15名)
+      </li>
+    </ul>
+</dd>
+  
+
+<dt>2017年10月23日 (月)</dt>
+<dd>
+  <ul>
+    <li>合同式 (続)
+      <ul>
+	<li>1次合同方程式とその応用
+	  <ul>
+	    <li>1次合同方程式とは? &mdash; (実数の世界での) 1次方程式と比較して</li>
+	    <li>1次合同方程式の解法&#8544;: <em>x</em> の係数と法 <em>n</em> が互いに素なとき <br />
+	      <ul>
+		<li>法<em>n</em>での逆元の定義: mod <em>n</em>の世界での &ldquo;逆数&rdquo;</li>
+		<li>1次合同方程式の解法: <em>x</em> の係数の逆元を両辺に掛ける</li>
+		<li>逆元と1次合同方程式: 例題と問題演習</li>
+	      </ul>
+	    </li>
+	  </ul>
+      </li></ul>
+    <li>参考資料5 (1次合同方程式とその応用) <!--問題5-1. の解答のみ公開中-->&nbsp; 10月30日 問題5-2. の解答公開
+      <br />
+      ※ 問題5-1. (1), (2), (3), (7) は <em>x</em> の係数と法 <em>n</em> が互いに素なケースなので、先ずはこれらを確実に解けるようにしておこう。<br />
+      また、テキスト『数の不思議』の問題31も解ける筈なので、是非チャレンジを!!!</li>
+    <li>小テスト6 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1bU498NG_m3bI3MPvNj__ZjFP_fOQ-cE3/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1GzFRqj2GAzeOfqlrxyG9ABCPkWbwNSxn/view?usp=sharing">解答</a><br />
+      38名受験 &nbsp; 平均点: 5.39点/7+2点 &nbsp; 最高点: 9点 (1名)
+    </li>
+  </ul>
+</dd>
+
+
+<dt>2017年10月16日 (月)</dt>
+<dd>
+  <ul>
+    <li>合同式 (続)
+      <ul>
+	<li>合同式 (続) 
+	  <ul>
+	    <li>合同式の応用&#8545;: 大きな羃乗数を割った余り
+	      <ul>
+		<li>方針: &ldquo;1と合同になるような羃乗&rdquo;を探す</li>
+		<li>問題演習: 大きな羃乗数を割った余り</li>
+		<li>羃乗の底と法が <span style="color:red;">互いに素</span> なら、必ず1と合同になるような羃乗が存在する &mdash; オイラーの定理の帰結</li>
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>今回は <span style="text-decoration:underline; color:green;">参考資料は配布していません</span>。次回の小テストの出題範囲は参考資料4の後半 (大きな数を割った余り) です。</li>
+    <li>小テスト5 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1O8phno1yLZGCZ22AqgghrwbDzM6-O7OM/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1WitrqvMX4m8stc-SVPZnsRlHwyDSsqQN/view?usp=sharing">解答</a> <br />
+      41名受験 &nbsp; 平均点: 5.26点/7+2点 &nbsp; 最高点: 9点 (7名)
+      </li>
+  </ul>
+</dd>
+
+
+<dt>2017年10月9日 (月) <span style="color:red;">体育の日</span></dt>
+<dd>
+  <ul>
+    <li>合同式
+      <ul>
+	<li>合同式とは?
+	  <ul>
+	    <li>定義とその意味 &mdash; 「整数を余りで分類する」</li>
+	    <li>合同式の基本性質: 合同式の加減乗について <br />
+	      ※ 合同式同士の <span style="color:red;">割り算は一般には出来ない</span> ことに注意!!</li></ul></li>
+	<li>合同式の応用例1: 暦の計算
+	  <ul>
+	    <li>曜日の計算の仕方の復習</li>
+	    <li>合同式の威力: &ldquo;〇年後は何曜日?&rdquo;</li>
+	    <li>干支と暦について</li>
+	    <li>問題演習: 暦の計算 &nbsp; 「2037年10月9日の曜日と日干支は?」</li> 
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>参考資料4 (演習問題解答付)<br />
+      ※ <span style="color:red;">次回もご持参下さい!!</span> <br />
+    ※ まだ 問題4-3. の内容は扱っていないので、問題4-3. の解答は次週公開します。</li>
+    <li>小テスト4 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1OAF5nPz41ghpSDx2hVmEbsfSZjQSjguJ/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1ckgQm8qotvbUlgbiRZHwllO4J9-_hgyU/view?usp=sharing">解答</a> <br />
+      39名受験 &nbsp; 平均点: 6.28点/8+1点 &nbsp; 最高点: 9点 (6名)
+    </li>
+  </ul>
+  ※ 次回の小テストは「暦の計算」 (参考資料4 演習問題4-2.) から出題します。
+</dd>
+
+  
+<dt>2017年10月2日 (月)</dt>
+<dd>
+  <ul>
+    <li>1次不定方程式 &#8544; (続)
+      <ul>
+	<li>補足1: &ldquo;ax=by&rdquo; が成り立つとき、x と y が <span style="color:red;">互いに素</span> ならば x は b の倍数、y は a の倍数</li>
+	<li>補足2: 1次不定方程式の整数解の図形的意味: 直線上の格子点の座標</li>
+	<li>ベズーの補題: 1次不定方程式が整数解を持つための必要十分条件</li>
+	<li>例題: ユークリッドの互除法を用いた1次不定方程式の特殊解の構成</li>
+	<li>演習問題: 1次不定方程式</li>
+      </ul>
+    </li>
+<!--    <li>整数の素因数分解とその一意性
+      <ul>
+	<li>素数の定義</li>
+	<li>素因数分解の存在と一意性定理</li>
+	<li>ユークリッドの補題 &mdash; ベズーの補題の応用として</li>
+	<li>素因数分解の一意性の証明方針</li>
+      </ul>
+    </li>-->
+    <li>参考資料3 (ベズーの補題 / 素因数分解の存在と一意性定理の証明) <br />
+    ※ 演習問題解答、素因数分解の存在と一意性定理の証明の概略などを加筆</li>
+    <li>小テスト3 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1zyGkZzUnobCn3TVv68_PQvDULuoM3oyG/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1j0OoV64WVEFa5e2IdKfYnkHd6mFAf9F8/view?usp=sharing">解答</a><br />
+      46名受験 &nbsp; 平均点: 7.30点/7+2点 &nbsp; 最高点: 9点 (8名)
+    </li>
+  </ul>
+   ※ 今年度は <span style="color:green;">素因数分解の一意性</span> は、時間の都合上扱いませんでした。興味のある人は、参考資料の補足説明や、テキスト『数の不思議』の p.36, p.37 などを参照して下さい。
+</dd>
+
+  
+<dt>2017年9月25日 (月) </dt>
+<dd>
+  <ul>
+    <li>約数と倍数 (続)
+      <ul>
+	<li>ユークリッドの互除法 (続)
+	  <ul>
+	    <li>互除法の原理とその証明</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>1次不定方程式
+      <ul>
+	<li>不定方程式 (ディオファントス方程式) の定義と例</li>
+	<li>1次不定方程式の整数解が存在する必要条件</li>
+	<li>1次不定方程式の解の構造 &mdash; ひとつ整数解が存在すれば、無限個の整数解が存在する</li>
+	<li>例題: 特殊解が与えられたときの、全ての整数解の求め方</li>
+      </ul>
+    </li>
+    <li>参考資料2 (演習問題の解答付) </li>
+    <li>映像資料
+      <ul><li><em>ユークリッド: 偉大な思想家の生涯 Euclid: Biography of a Great Thinker</em> (英語) <br />
+	  ユークリッド『原論』でお馴染の数学者ユークリッド。現在の「定義」「定理」「証明」型の数学様式は、『原論』から始まると言っても過言ではない。小難しい『原論』の著者にして、「幾何学に王道なし」の名言を残す、厳格そうなイメージのユークリッド。彼は果たしてどんな人物であったのか? しばしユークリッドの世界を除いてみよう。</li>
+
+	<li>【算数クイズ】古代ギリシャの数学者「ディオファントスの一生」（IQテスト・脳トレ）brain plus* <br />
+	  ディオファントスの墓石に記されているという数学の問題。まぁ単なる1次方程式ではあるが、果たして解けるであろうか? 頭の体操だと思って挑戦してみよう!! ……それにしても、墓碑銘にまで数学の問題を残すとは、根っからの数学者だったんでしょうかね?
+	</li>
+	</ul></li>
+    <li>小テスト2 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1js44HDOUJ4m26LjPRzzHPQzgHtkqAgXF/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/14Hz3_RnGi2RYFwsdTHuoW_rMOzd6wh6t/view?usp=sharing">解答</a> <br />		  47名受験 &nbsp; 平均点: 6.32点/8点 &nbsp; 最高点: 8点 (9名) <br />
+      ※ 問題2-2. が「最小公倍数」を求める問題になっていましたが、誤植です。すみませんでした。取り敢えず互除法を正しく用いて 375 が求められていると確認出来る答案はすべて満点として採点します。<br />
+      次回の小テスト3は、参考資料2 の演習問題2-1. (講義で扱った例題と同様の問題) の類題を出題します。 
+      </li>
+  </ul>
+</dd>
+
+  <dt>2017年9月18日 (月 / <span style="color:red;">敬老の日</span>)</dt>
+  <dd>
+    <ul>
+      <li>約数と倍数
+	<ul>
+	  <li>割り算定理
+	    <ul>
+	      <li>割り算定理の主張と例 (特に負の数が絡む場合)</li>
+	      <li>問題演習: 整数の割り算</li>
+	    </ul>
+	  </li>
+	  <li>約数と倍数
+	    <ul>
+	      <li>約数、倍数の定義</li>
+	      <li>素数の定義とエラトステネスの篩</li>
+	      <li>公約数、最大公約数、公倍数、最小公倍数の定義</li>
+	    </ul>	  
+	  </li>
+	  <li>ユークリッドの互除法
+	    <ul>
+	      <li>互除法を用いた最大公約数の求め方</li>
+	      <li>問題演習: ユークリッドの互除法</li>
+	    </ul>
+	  </li>
+	  <li>割り算定理の証明 (発展): 「最小性」を用いた背理法</li>
+	</ul>
+      </li>    
+      <li><参考資料1 (演習問題の解説付)</li>
+      <li>小テスト1 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1KF3-VjILRi_YoLc66PrDfRjiMV4VsWek/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1-MvI_KRdTLkUCNgnN-lS4fcoGnJHqIJm/view?usp=sharing">解答</a><br />
+	49名受験 &nbsp; 平均点: 7.43点/7+2点 &nbsp; 最高点: 9点 (15名)
+      </li>
+    </ul>
+  </dd>
+  
+<dt>2017年9月11日 (月)</dt>
+<dd>
+  <ul>
+    <li>ピタゴラス数について
+      <ul>
+	<li>ピタゴラス数の定義、例</li>
+	<li>ピタゴラス数は「整数の範囲で考えるから難しい」</li>
+	<li>ピタゴラス数の公式 (証明は後半で扱うかも?)</li>
+	<li>ピタゴラス数の性質: x<sup>2</sup>+y<sup>2</sup>=z<sup>2</sup> のとき、x, y の少なくとも一方は偶数</li>
+	<li>証明の概略: 「余りで分類する」</li>
+      </ul>
+    </li>    
+    <li>履修についてのガイダンス <a href="https://drive.google.com/file/d/1rHLAUbEjynlkHjpvwr7AKnTXjX89ibi9/view?usp=sharing">配布資料</a> <br />
+    <li>参考資料0 (ピタゴラス数について)</li>
+    <li>映像資料
+      <ul>
+	<li>ザックリTV 第2話 ザックリ ピタゴラスの定理 <br />
+	  毎週水曜22時54分から TBS 系列にて好評放送中 ……だったのですが、どうやら 9月27日 (水) で最終回のようです (汗) <br />
+	  Youtube のアカウントも9月30日 (金) で見れなくなるようなので、もう一度見たい方はお早めに。</li>
+	<li>Numberphile <em>ルート2 &nbsp; Root 2</em> (英語)<br />
+	  ルート2についてのあれこれ。中盤に出て来る「ピタゴラス教団とルート2」の話は非常に有名で、先日しくじり先生の中田偉人伝でも取り上げられていました (こちらも近日最終回ですね……)。 </br>
+	  終盤ではルート2が無理数である (分数で表せない) ことの証明も扱っていますので、忘れてしまった方は是非ご覧下さい。ゆっくりとした非常に聞き取り易い英語ですし、字幕も付けられますので、リスニングの練習にも活用出来るのでは?</li>
+      </ul>
+    </li>
+</li>
+  </ul>
+  ※ 履修予定の方は、なるべく次週の履修登録期間中に <span style="color:magenta;">速やかに</span> 履修登録を済ませていただけると助かります。
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:25px;">
+9月 &nbsp; 11日, <span style="color: red;">18日 (敬老の日 / 授業実施日)</span>, 25日<br />
+10月 &nbsp; 2日, <span style="color: red;">9日</span> (体育の日 / 授業実施日), 16日, 23日, 30日<br />
+11月 &nbsp; <span style="color: gray;"><strike>6日</strike></span> (旭祭による休校日), 13日, 20日, 27日 <br />
+12月 &nbsp; 4日, 11日, 18日, <span style="color: gray;"><strike>25日</strike></span> (休校日) <br />
+1月 &nbsp; <span style="color: red;"><strike>1日</strike> (元日 / 休校日)</red>, <span style="color: red;"><strike>8日</strike> (成人の日 / 休校日)</span>, 15日, (22日)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2018年3月12日
+</div>
+
+</body>
+
+</html>
+
+

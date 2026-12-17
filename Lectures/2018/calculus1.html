@@ -1,0 +1,651 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../calculus.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2018年度 微分積分学および演習&#8544; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2018年度 > 微分積分学および演習&#8544;
+
+<h2>
+<span class="brushja">微分積分学および演習&#8544;</span> &nbsp; <span class="brusheng">Calculus &#8544;</span>
+</h2>
+
+<img src="../Ishihara_Asano.jpeg" style="width:300px; float:right;" alt="Ishihara_Asano.jpeg">
+
+<p>
+工学部・未来科学部 1年 <br />
+EC・FI 科 (火曜4限・金曜3限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+  場所: 火曜日 5号館 5302 教室, &nbsp; 金曜日 2号館 2701 教室 <br />
+  &nbsp; &nbsp; &nbsp; &nbsp;  (<span style="color:magenta;">曜日によって教室が異なるので注意!!</span>)
+</p>
+
+<p>
+  講義内容 (シラバスより): <br />
+  　ニュートンとライプニッツにより創始され、その後さまざまな数学者によって築かれてきた微分積分学（解析学ともいう）は自然科学の基礎であり、この300年間の科学技術の発展を支えてきた。したがって、微分積分学は諸君が工学を学んでいくために欠かせない基礎知識である。<br />
+　この講義では、高校で学んだ内容に引き続いて１変数関数の微分積分を学ぶ。<br />
+　標準クラス（週２回開講）は、高校の数学&#8546;で複素数平面、三角関数、指数・対数関数の微分積分を学んだ者を主な対象とする。 　
+</p>
+
+<p>
+教科書: 石原繁・浅野重初著『理工系入門　微分積分』　裳華房
+</p>
+
+
+
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+
+<ul style="list-style-type:none;">
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月7日</span> &nbsp; 学期末試験の採点講評および授業アンケートの自由回答欄へのコメントを掲載しました (遅くなってごめんなさい)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月7日</span> &nbsp; 学期末試験の集計結果 (確定版) を更新しました。採点講評は……気長にお待ち下さい m(_ _)m</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">7月29日</span> &nbsp; 演習問題11の解答を公開しました。遅くなってすみません m(_ _)m</span></li>
+<li style="margin:0.3em 0em;"><span style="color:limegreen;">7月13日</span> &nbsp; 7月13日 (金) (<span style="color:magenta;">最終回</span>) の講義内容を更新しました。<span style="color:magenta;">学期末試験は7月31日 (火) 2限 実施です!</span></li>
+
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">7月10日</span> &nbsp; 7月10日 (火) の講義内容を更新しました。<span style="color:magenta;">次回が最終回です!</span></li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">7月6日</span> &nbsp; 7月6日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月29日</span> &nbsp; 6月29日 (金) の講義内容を更新しました。次回 (7/3) は <span style="color:magenta;">模擬試験演習</span> を実施します。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月28日</span> &nbsp; 6月21日 (金), 6月26日 (火) の講義内容を更新しました。6月26日の講義内容に <span style="color:teal;">「学期末考査・成績評価について」のプリントへのリンクを貼りました (実施日時、試験範囲等についての注意)。</span> </li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月20日</span> &nbsp; 6月19日 (火) の講義内容を更新しました。<br />
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月15日</span> &nbsp; 6月15日 (金) の講義内容を更新しました。<br />
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月12日</span> &nbsp; 6月12日 (火) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月8日</span> &nbsp; 6月8日 (金) の講義内容を更新しました。演習問題7の解答は公開済みです。<br />
+次回から <span style="color:red;">積分</span> の単元に入ります。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月5日</span> &nbsp; 6月5日 (火) の講義内容を更新しました。また、講義で解説を省略した演習問題 (問題2-2, 問題4-3, 問題5-3, 問題6-2. (10), (11), (12), 問題6-3, 問題6-4) の解答を公開しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">6月1日</span> &nbsp; 5月25日 (金), 5月29日 (火), 6月1日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">5月18日</span> &nbsp; 5月18日 (金) の講義内容を更新しました。5月22日 (火) は <span style="color:red;">休講</span> ですのでご注意下さい!</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">5月15日</span> &nbsp; 5月15日 (火) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">5月11日</span> &nbsp; 5月11日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">5月8日</span> &nbsp; 5月8日 (火) の講義内容を更新しました。演習問題3の解答は公開済みです。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">4月27日</span> &nbsp; 4月24日 (火), 27日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">4月20日</span> &nbsp; 4月20日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">4月18日</span> &nbsp; 4月17日 (火) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">4月13日</span> &nbsp; 4月13日 (金) の講義内容を更新しました。</li>
+<li style="margin:0.3em 03m;"><span style="color:limegreen;">4月11日</span> &nbsp; 4月10日 (火) の講義内容を更新しました。</li>
+<li style="margin:0.3em 0em;">初回講義は <span style="color:green;">4月10日 (火)</span> です。<span style="color:red;">UNIPA で受講クラスを確認すること!!</span></li>
+<li>この講義の試験は <span style="color:red; border-color:red; border-style:solid; border-width:2pt; padding:2pt;">特定科目考査日</span> (2018年 7月<strike>30日 または</strike> 31日) に実施されます。</li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+<dl class="diary" style="clear:both;">
+
+<dt id="test">2018年7月31日 (火)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 <br />
+	※ 東京電機大学 数学系列内の取り決めにより、『微分積分学および演習&#8544;』の学期末考査の<br />
+	問題および略解は公表しないこととなっております。予めご了承下さい。
+
+	<br />
+	<br />
+	
+      	<span style="border-color:red; border-width:2pt; border-style:solid; padding:2pt;">集計結果 (確定)</span>
+	<p>65名受験 &nbsp; 期末試験平均点 <span style="color:green;">74.97点</span> 最高得点 <span style="color:brown">98点</span> &nbsp; S 11名, A 20名, B 18名, C 6名, D 10名  &nbsp;  4名欠席 (単位放棄) <br />
+	  今年はやたらと (失礼!) 出来が良かったです。お見それいたしました。
+	</p>
+
+	※ WebClass 上で解答の返却を開始いたしました。解答用紙原本の返却を希望される方は、個別に連絡して下さい。
+      </li>
+   <li><a href="https://drive.google.com/file/d/1Vqlwt_JJypIC3vr9gHsM51Q2suK1pbcJ/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a> &nbsp; <!--<span style="color:blue;">今暫くお待ち下さい</span>--></li>
+    </ul>
+  </dd>
+
+<dt>2018年7月20日 (金)</dt>
+<dd>
+  <span style="color:red;">休講</span></dd>
+  
+
+<dt>2017年7月18日 (火)</dt>
+<dd>
+  <ul>
+    <li>積分法 (続)
+      <ul>
+	<li>模擬試験演習返却・講評</li>	
+	<li>図形の求積: 回転体の体積 &nbsp; 問題12-2. (5) まで解説 <br />
+	  &mdash; 特に刳り抜き型、<em>y</em>軸まわりの回転体とバウムクーヘン分割について解説</li>
+      </ul>
+    </li>
+    <li>参考資料: <a href="https://www.youtube.com/watch?v=5B4RkbOC14I">THE MAKING バウムクーヘンができるまで</a> <br />
+      おなかが空きますね。
+  </ul>
+</dd>
+
+  
+<dt>2018年7月10日 (火)</dt>
+<dd>
+  <ul>
+    <li>積分法 (続)
+	<ul>
+	  <li>広義積分 (続)  &mdash; 問題10-2. 残り</li>	
+	  <li>図形の求積: 回転体の体積 &nbsp; 問題12-2. (3) まで解説<!-- <br />
+	    &mdash; 特に刳り抜き型、<em>y</em>軸まわりの回転体とバウムクーヘン分割について解説--></li>
+	  <li><a href="https://drive.google.com/file/d/11yqituHo7gaKTUKeacEQzywmsD4zSQLj/view?usp=sharing">演習問題11</a> (有理関数の積分/広義積分 自習課題)</li>
+	  <li><a href="https://drive.google.com/file/d/1CALoORoQpJ_GLRSU95jPviHZTSB8JwCi/view?usp=sharing">演習問題12</a> (図形の求積) <br />
+	  ※ 問題12-2. (5) の関数が間違っていました。すみません (訂正済みです)</li>
+      </ul>
+</dd>
+
+
+
+<dt>2018年7月6日 (金)</dt>
+<dd>
+    <ul>
+      <li>積分法 (続)
+	<ul>
+	  <li>有理関数の積分 (続) &nbsp; 問題10-1. (7) 以降を解説</li>
+	  <li>広義積分 &mdash; 問題10-2.</li>	
+	</ul></li>
+    </ul>
+  </dd>
+
+<dt>2018年7月3日 (火)</dt>
+<dd>
+  <ul>
+    <li>模擬試験演習 <span style="color:magenta;">問題文等はウェブ上には計算しません</span></li>
+    </ul></li>
+    
+</ul></dd>
+
+<dt>2018年6月29日 (金)</dt>
+<dd>
+  <ul>
+    <li>積分法 (続)
+      <ul>
+	<li>有理関数の積分 (続)
+	  <ul>
+	    <li>問題演習: 有理関数の積分 &nbsp; 問題10-1. (6) まで解説</li></ul>
+	</li>
+    </ul></li>
+    
+</ul></dd>
+  
+<dt>2018年6月26日 (火)</dt>
+  <dd>
+    <ul>
+      <li>積分法 (続)
+	<ul>
+	  <li>問題演習: 定積分の計算 &nbsp; 問題8-3. 残り (ウォリスの公式の解説を含む)</li>
+	  <li>有理関数の積分: 例題</li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1satkFLJo2i18veB0OaOucX7Y_VM-eBlP/view?usp=sharing">学期末試験・成績評価について</a></li>
+      <li><a href="https://drive.google.com/file/d/1bu1MBAwLM7vNtD0ACy3TBvk0J642KBrZ/view?usp=sharing">参考資料4</a> (有理関数の積分手順について)</li>
+      <li><a href="https://drive.google.com/file/d/12Ir2lUK_SvNVT_JjD6kA-qorwpug-dfr/view?usp=sharing">演習問題9</a> (いろいろな積分の計算: 自習課題)</li>
+      <li><a href="https://drive.google.com/file/d/1szxRFynR7Avt7kqpBhAT-bY_tMBkLhpp/view?usp=sharing">演習問題10</a> (有理関数の積分と講義積分)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2018年6月21日 (金)</dt>
+  <dd>
+    <ul>
+      <li>積分法 (続)
+	<ul>
+	  <li>問題演習: 部分積分法と置換積分法 (問題8-2. のこり)</li>
+      </ul></li>
+    </ul>
+  </dd>
+  
+  <dt>2018年6月19日 (火)</dt>
+  <dd>
+    <ul>
+      <li>積分法 (続)
+	<ul>
+	  <li>不定積分の計算: 問題演習 (問題8-1)
+	  <li>部分積分法と置換積分法
+	    <ul>
+	      <li>部分積分法、置換積分法の公式の導出 (復習)</li>
+	      <li>問題演習: 部分積分法と置換積分法 (問題8-2. (1) まで)</li>
+	  </ul></li>
+	</ul>
+	※ 終了時刻を完全に間違っていたので、次回は問題8-2. (1) の解説の続きからです。ホントにごめんなさい m(_ _)m
+      </li>
+      <li><a href="https://drive.google.com/file/d/1WNN68kfCUPc_bpTH5JZO4Zf4I1ObjOyz/view?usp=sharing">演習問題8</a> (講義内問題演習用) <br />
+      ※ 問題8-3. ヒント 内の誤植は赤色で修正しました。</li>
+    </ul>
+  </dd>
+  
+    
+  
+  <dt>2018年6月15日 (金) </dt>
+  <dd>
+    <ul>
+      <li>積分法 (続)
+	<ul>
+	  <li>定積分の定義 (復習)</li>
+	  <li> 微分積分学の基本定理
+	    <ul>
+	      <li>微分積分学の基本定理 &#8544; 「面積の関数は原始関数」</li>
+	      <li>原始関数の差が定数であること: 平均値の定理の応用として</li>
+	      <li>微分積分学の基本定理 &#8545; 「定積分は原始関数の値の差」</li>
+	      <li>発展: 関数の微分積分学と数列の差分和分学</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1lDsLPHmPInmRPnZFD7lHVlydC_h3-Crf/view?usp=sharing">参考資料3</a> (数列に対する差分和分学の基本定理について)</li>
+    </ul>
+  </dd>
+
+  
+
+  <dt>2018年6月12日 (火) </dt>
+  <dd>
+    <ul>
+      <li>積分法
+	<ul>
+	  <li>アルキメデスの求積法: 放物線と弦で囲まれる部分の面積 <br />
+	    &ldquo;細かく分割して微小面積を足し合わせる&rdquo; という発想の源</li>
+	  <li>定積分の定義
+	    <ul>
+	      <li>微小長方形の面積の和による「グラフの下の部分の面積」の近似 (リーマン和)</li>
+	      <li>定積分の定義: リーマン和の極限として</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>映像資料: <a href="https://www.youtube.com/watch?v=x-xeLzH5SUw">区分求積法: 昔の数学者はこうやって面積を計算した!</a> (日本語) <br />
+	このアカウントで他にも微分積分学に関する色々な動画があがっているようですので、参考にしてみるのも良いかもしれません。</li>
+    </ul>
+  </dd>
+  
+  
+
+<dt>2018年6月9日 (金) </dt>
+  <dd>
+    <ul>
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li>複素指数関数とオイラーの公式
+	    <ul>
+	      <li> 複素指数関数
+		<ul>
+		  <li>オイラーの公式: 指数関数と三角関数は複素数の世界では &ldquo;兄弟&rdquo;である</li>
+	      	  <li>オイラーの等式   e<span style="vertical-align:super;">iπ</span>+1=0 &nbsp; &mdash; &ldquo;数学で最も美しい等式 (のひとつ)&rdquo;</li>
+		  <li>オイラーの公式の証明: マクローリン展開の応用として</li>
+		  <li>複素数の掛け算と複素数平面上での回転・拡大縮小 &mdash; 複素指数関数の観点から</li>
+		  <li>ド・モワヴル (<span style="font-variant:small-caps;">de Moivre</span>) の定理 (=複素指数法則)</li>
+		  <li>三角関数の公式と複素指数法則: 倍角の公式を例に</li>	  <li>複素指数関数の定義</li>
+		</ul>
+	      </li>
+	    </ul>
+      </li></ul></li>
+      <li><a href="https://drive.google.com/file/d/1lBXCWPuzveTlR3pLLdsylU8d_TO8jfWF/view?usp=sharing">演習問題7および解答</a> (複素指数関数とオイラーの公式; 自習課題 / 解答は公開済)</li>
+    </ul>
+  </dd>
+
+  <dt>2018年6月5日 (火) </dt>
+<dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	   <li>テイラー&ndash;マクローリンの近似定理の応用2: 不定形の極限 (族)
+	    <ul>
+	      <li>問題演習 &mdash; 不定形の極限: 問題6-2. (4) から (9) まで</li>
+	    </ul>
+	   </li>
+	   <li>複素指数関数とオイラーの公式
+	     <ul>
+	       <li>複素指数関数の定義: 指数関数のマクローリン展開を用いて</li>
+	       <li>複素指数法則: 「指数関数の積は指数の和」</li>
+	       <li>オイラーの公式 (紹介のみ)</li>
+	     </ul>
+	   </li>	   
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1zHYIbCKVQWwDcAv8UuXeqqzUlBdKHJSE/view?usp=sharing">参考資料2</a> (複素指数関数と複素指数法則)</span>
+    </ul>
+  </dd>
+
+  
+  <dt>2018年6月1日 (金) </dt>
+  <dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li>テイラー&ndash;マクローリンの近似定理の応用1: 関数の近似値の計算と誤差評価 
+	    <ul>
+	      <li>問題演習: 関数の近似値の計算 &nbsp; 問題6-1.</li>
+	      <li>誤差評価について &mdash; ラグランジェの剰余項を評価する</li>
+	  </ul></li>
+	  <li>テイラー&ndash;マクローリンの近似定理の応用2: 不定形の極限
+	    <ul>
+	      <li>不定形の極限: マクローリン展開を利用する方法と、ド・ロピタルの定理を利用する方法</li>
+	      <li>問題演習 &mdash; 不定形の極限: 問題6-2. (3) まで</li>
+	    </ul>
+	  </li>	  
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1ffPRxAIHMQM0-wk6fiuDE-SMdIfxsYoi/view?usp=sharing">演習問題6</a> (テイラー&ndash;マクローリンの近似定理の応用) &nbsp; <span style="color:red;">講義で説明していない問題の解答公開 (6/5)</li>
+    </ul>
+  </dd>
+  
+
+
+  <dt>2018年5月29日 (火) </dt>
+  <dd>
+    <ul>
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li>コーシーの平均値の定理とド・ロピタルの定理
+	    <ul>
+	      <li>コーシー (<span style="font-variant:small-caps;">Cauchy</span>) の平均値の定理とその証明</li>
+	      <li>ド・ロピタル (<span style="font-variant:small-caps">de L'Hospital</span>) の定理とその証明 </li>
+	      ※ 不定形の極限の演習は次回実施します。</ul>
+	  <li> テイラー&ndash;マクローリンの近似定理
+	    <ul>
+	      <li>テイラー展開の収束性 = 剰余項 (誤差項) が0に収束するか?
+	      <br /> → 誤差項を具体的に表したい!! </li>
+	      <li>テイラー-マクローリン (<span style="font-variant:small-caps;">Taylor-Maclaurin</span>) の近似定理: 剰余項の明示的表記 (ラグランジュ型の剰余項)</li>     
+	      <li>テイラー-マクローリンの近似定理の証明: ロルの定理の利用</li>
+	    </ul>
+	    ※ 基本的な関数のマクローリン展開の収束性 (剰余項の評価) は講義では扱いません。興味がある人は参考資料1の後半を参照してください。
+	  </li>	  
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/11ZMmJv9RkJfz5iLJ4RbGnJwcVDmsD2WQ/view?usp=sharing">参考資料1</a> (基本的な関数のマクローリン展開の収束性について)</li>
+    </ul>
+  </dd>
+
+  <dt>2018年5月25日 (金) </dt>
+  <dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li> ロルの定理と平均値の定理
+	    <ul>
+	      <li>連続関数の最大値・最小値の存在定理
+		<ul>
+		  <li>定理の主張</li>
+		  <li>定理の仮定「有界」「閉区間」「連続関数」を取り除いたら最大値・最小値が存在しないことがあること</li>
+	      </ul></li>
+	      <li>ロル (<span style="font-variant:small-caps;">Rolle</span>) の定理
+		<ul>
+		  <li>定理の主張と図形的意味</li>
+		  <li>ロルの定理の証明 &mdash; 最大値・最小値を取る点に着目する</li>
+		</ul>
+	      </li>
+	      <li>(ラグランジュ<span style="font-variant:small-caps;">Lagrange</span> の) 平均値の定理
+ 		<ul>
+		  <li>定理の主張と図形的意味、ロルの定理との関係</li>
+		  <li>平均値の定理の証明 &mdash; ロルの定理に帰着する</li>
+		  <li>応用: 微分して0となる関数は定数関数</li>
+	      </ul></li>
+	  </ul></li>	  
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+  <dt>2018年5月22日 (火) </dt>
+  <dd><span style="color:red;">休講</span></dd>
+
+  <dt>2018年5月18日 (金) </dt>
+  <dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li> マクローリン展開の計算 (続)
+	    <ul>
+	      <li>色々な関数のマクローリン展開 (続): 問題演習  問題5-1. 最後まで解説</li>
+	  </ul></li>
+	  <li>無限級数への応用 (問題5-2) &mdash;ニュートン&ndash;メルカトール級数, マダーヴァ&ndash;ライプニッツ級数</li>
+	  <li>テイラー展開の収束性
+	    <ul>
+	      <li>無限和のパラドクス &mdash; なぜ級数を考える際に &ldquo;収束性&rdquo; が重要か?</li>
+	      <li>テイラー展開が収束するとは &mdash; 「テイラー多項式の次数を上げてゆくともとの多項式に収束」</li>
+	      <li> <em>cos x, (1+x)<sup>1/2</sup></em> のマクローリン展開の収束性 (Gnuplot によるデモンストレーション)</li>
+	  </ul></li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+
+  <dt>2018年5月15日 (火) </dt>
+  <dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li>テイラー展開/マクローリン展開が求められると何が嬉しいのか? <br />
+	    微分積分が容易、近似計算、級数の計算etc......</li>
+	  <!--	  <li> テイラー展開とテイラーの近似定理 (続)
+		  <ul>
+		    <li>テイラーの近似定理の証明 (残)</li>
+	  </ul></li>-->
+	  <li>マクローリン展開の計算
+	    <ul>
+	      <li>例題: 真面目に展開係数を計算する方法と既知のマクローリン展開の公式を利用する方法</li>
+	      <li>色々な関数のマクローリン展開: 問題演習 問題5-1</li>
+	  </ul></li>
+	  ※ 次回は 問題5-1. (4), (5), (6) の解説から</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1oQooqfKl4pkgVS24SX7Cgk5SS9L-IyO3/view?usp=sharing">演習問題5</a> (講義内問題演習用) &nbsp; <span style="color:red;">問題5-3 の解答公開 (6/5)</span> 
+	<br />
+	※ 問題5-1. (4) 問題を差し替えました。(リンク先のプリントは修正済みです)
+    </ul>
+  </dd>
+
+
+  <dt>2018年5月11日 (金) </dt>
+  <dd>
+    <ul>	
+      <li>関数の羃級数展開とテイラーの近似定理 (続)
+	<ul>
+	  <li>多項式の展開級数と微分係数 (まとめ) </li>
+	  <li>関数の羃級数展開: 「多項式関数」の制限を外して「展開係数」を計算してみると……? &nbsp; 指数関数の <em>x=1</em> でのテイラー展開を例に</li>
+	  <li> 問題演習: 基本的な関数のマクローリン展開 (問題4-2)</li>
+	</ul>
+      </li>      
+      <li>参考資料: <a href="https://drive.google.com/file/d/1iUUSPaW3bPeaNBrX1mVKbZxnmnD_MW_I/view?usp=sharing">基本的な関数のマクローリン展開について</a>  &nbsp; ※ <span style="color:red; text-decoration:underline;">確実に丸暗記</span> すること!!!!!!</li>
+    </ul>
+  </dd>
+
+<!--  <dt>2017年5月12日 (金) </dt>
+  <dd>
+    <ul>
+      <li>微分法 (続)
+	<ul>
+	  <li>高階微分
+	    <ul>
+	      <li>高階導関数の定義と記法</li>
+	      <li>1階微分可能だが2階微分不可能な関数について</li>
+	      <li>関数の階層 &mdash; 連続性、微分可能性に基いて &nbsp; 無限階微分可能関数は「エリート級」</li>
+	    </ul>
+      </li></ul></li>
+    </ul>
+  </dd>-->
+  
+  
+  <dt>2018年5月8日 (火) </dt>
+  <dd>
+    <ul>
+      <li>微分法 (続)
+	<ul>
+	  <li>1次近似としての微分法
+	    <ul>
+	      <li>微分係数の別の見方 &mdash; 1次近似として</li>
+	      <li>1次近似の数値例</li>
+	      <li>「微分可能ならば連続」:1次近似の応用として</li>
+	      <li>連続ではあるが微分可能ではない関数 (詳細は問題2-2参照)</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>関数の羃級数展開とテイラーの近似定理
+	<ul>
+	  <li>多項式の展開係数と微分係数: 多項式の展開係数と高階微分係数の関係について</li>
+	  <li>問題演習: 問題4-1.</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1gYANLBuHTD8-MSzsHq_yTtNsMzXvZ9o1/view?usp=sharing">演習問題3および解答</a> (自習課題 / 解答は公開済)</li>
+      <li><a href="https://drive.google.com/file/d/1zptaqG9yCpERqR_9BbaOCrlSF_k-1ULb/view?usp=sharing">演習問題4</a> (講義内問題演習用<!-- / 問題4-3. のみ解答付-->) <span style="color:red;">問題4-3 の解答公開 (6/5)</span></li>	    
+    </ul>
+  </dd>
+
+
+
+<dt>2018年5月1日 (<span style="color:red;">火</span>), 5月4日 (<span style="color:red;">木</span>)</dt>
+<dd><span style="color:red;">ゴールデンウィーク休講</span>, <span style="color:red;">みどりの日</span> による <span style="color:red;">休講</span> <br />
+良いゴールデンウィークをお過ごし下さいノシ</dd>
+  
+  <dt>2018年4月27日 (金) </dt>
+  <dd>
+    <ul>
+      <li>微分法 (続)
+	<ul>
+	  <li>逆三角関数の微分法: 問題演習 (問題2-3)</li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+  <dt>2018年4月24日 (火) </dt>
+  <dd>
+    <ul>
+      <li>微分法 (続)
+	<ul>
+	  <li>問題演習: 色々な関数の微分 &nbsp; 問題2-1 (10) &ndash; (12) 解説</li>
+	  <li>微分法の計算法則 &mdash; 積の微分法、商の微分法、合成関数の微分法</li>
+	  <li>逆関数の微分法と例: 対数関数の微分法</li>
+	  <li>逆三角関数の微分法: <span style="text-decoration:underline;">値域に気を付けて符号を決める</span></li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+<dt>2018年4月20日 (金) </dt>
+<dd>
+  <ul>
+    <li>微分法
+      <ul>
+	<li>微分係数・導関数の定義とその意味: 「微小変化の割合」の極限</li>
+	<li>問題演習: 色々な関数の微分 (問題2-1) <br />
+	※ 基本的に <span style="color:red;">講義時間中に解説した問題の解答は公開しません!</span></li>
+	<li>微分法の計算法則 &mdash; 積の微分法、商の微分法、合成関数の微分法</li>
+	</ul>
+    </li>
+  </ul>
+</dd>
+
+  
+  <dt>2018年4月17日 (火) </dt>
+  <dd>
+    <ul>
+      <li>色々な関数 (続)
+	<ul>
+	  <li>逆三角関数 (続)
+	    <ul>
+	      <li>逆三角関数の値 (宿題の答え合わせ)</li>
+	      <li>逆正弦関数, 逆余弦関数, 逆正接関数の主値について</li>
+      </ul></li></ul></li>
+      <li>関数の極限と連続性
+	<ul>
+	  <li>関数の極限
+	    <ul>
+	      <li>関数の極限の定義</li>
+	      <li>余談: 「限りなく近づく」という表現の曖昧さとε-δ論法による極限の「厳密」な定義 (<span style="color:red;">期末考査範囲外です!!</span>)</li>
+	    </ul>
+	  </li>
+	  <li>関数の連続性
+	    <ul>
+	      <li>関数の連続性の定義とイメージ: 「関数のグラフが繋がっていること」</li>
+	      <li>連続性の定義の条件を満たさない例 (グラフを通じて理解する)</li>
+	      <li>連続関数の中間値の定理とその意味: 「川渡りの問題」のイメージで</li>	
+	  </ul></li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1CxdRCiMSy96KM9ZQdTRkU6t1trEnaiB_/view?usp=sharing">演習問題2</a> &nbsp; <span style="color:red;">問題2-2 の解答公開 (6/5)</span><br />
+	※ 次回答え合せを始めるので (4) 位までは解いておくこと!!</li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2018年4月13日 (金) </dt>
+  <dd>
+    <ul>
+      <li>色々な関数 (続)
+	<ul>
+	  <li>逆関数 (続)
+	    <ul>
+	      <li>逆関数の定義</li>
+	      <li>逆関数の定義と例 (対数関数、反比例の関数)</li></ul></li>
+	  <li>逆三角関数
+	    <ul>
+	      <li>逆三角関数 &mdash; 「範囲を変えると逆関数の様子 (グラフ) が大きく変わる!」</li>
+	      <li>逆三角関数の値: 単位円を描いて対応する角度を <span style="color:magenta;">正しい範囲で</span> 求める</li>
+	      <li>問題演習: 逆三角関数の値 (次回の冒頭で答え合わせ)</li>
+	    </ul>
+	  </li>
+	  <li><a href="https://drive.google.com/file/d/1UY9iR_MFodpbB-fB8tsPJjzNAxR7lVS1/view?usp=sharing">演習問題1および 解答</a> (自主学習用; <span style="color:red;">1度自分なりに解いてみてから解答をチェックすること!!</span>)</li>
+      </ul></li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2018年4月10日 (火) </dt>
+  <dd>
+    <ul>
+      <li>ガイダンス &mdash; 微分積分学=「関数の性質を調べる学問」 <br />
+	講義に関する事務的なガイダンス &nbsp; <a href="https://drive.google.com/file/d/1DxesjodIyZpuuPBsjf-mYVlTMoHjMF6N/view?usp=sharing">ガイダンス資料</a></li>
+      <li>数の集合の記号について &nbsp; <span style="color:white; text-shadow: #000 -1px 0px 0px, #000 1px 0px 0px;">N</span>, <span style="color:white; text-shadow: #000 -1px 0px 0px, #000 1px 0px 0px;">Z</span>, <span style="color:white; text-shadow: #000 -1px 0px 0px, #000 1px 0px 0px;">Q</span>, <span style="color:white; text-shadow: #000 -1px 0px 0px, #000 1px 0px 0px;">R</span>, <span style="color:white; text-shadow: #000 -1px 0px 0px, #000 1px 0px 0px;">C</span></li>
+      <li>色々な関数
+	<ul>
+	  <li>関数の定義 &mdash; 数を入力すると数を出力する「装置」 &nbsp; &ldquo;函数&rdquo;</li>
+	  <li>関数のグラフ &mdash; 関数の規則の「視覚化」 visualisation</li>
+	  <li>合成関数 &mdash; 2つの関数 (函) を &ldquo;くっつけて&rdquo; 1つの大きな函にしよう</li>
+	  <li>逆関数
+	    <ul>
+	      <li>単射関数の定義とグラフによる説明</li>
+	      <li>なぜ単射関数を考えるのか? &mdash; きちんと「逆再生」出来る!</li>
+	  </ul></li>
+      </ul></li>
+  </ul></dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+  <span class="month">1EC・FI科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:15px;">
+  4月 &nbsp; <!--<span style="color:red;"><strike>-->10日<!--</strike> (休講)</span>-->, 13日, 17日, 20日, 24日, 27日<br />
+  5月 &nbsp; 1日, <span style="color: magenta;"><strike>4日</strike></span> (みどりの日), 8日, 11日, 15日, 18日, 22日, 25日, 29日 <br />
+  6月 &nbsp; 1日, 5日, 8日, 12日, 15日, 19日, 22日, 26日, 29日 <br />
+  7月 &nbsp; 3日, 6日, 10日, 13日, <span style="color:red;"><strike>17日</strike> (月曜授業実施日)</span>, 20日, (24日), (27日)
+</p>
+<p style="padding-left:20px; font-size:85%;">※ 7月17日 (火) は <span style="color:teal;">月曜日の講義実施日 (14週目)</span> のため <span style="color:red;">この講義は開講されません!</span></p>
+<hr>
+
+<div id="footer">
+  <span style="float:right;">
+    Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+  </span>
+  
+  最終更新日: <script style="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

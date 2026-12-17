@@ -1,0 +1,647 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../calculus.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2014年度 微分積分学および演習&#8545; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2014年度 > 微分積分学および演習&#8545;
+
+<h2>
+<span class="brushja">微分積分学および演習&#8545;</span> &nbsp; <span class="brusheng">Calculus &#8545;</span>
+</h2>
+
+<img src="../Ishihara_Asano.jpeg" style="width:300px; float:right;" alt="Ishihara_Asano.jpeg" />
+
+<p>
+工学部・未来科学部 1年 <br />
+EJ・EH・ES 科 (月曜3限・木曜4限) <br />
+EC・FI 科 (火曜4限・金曜3限)</p>
+
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 1EJ・1EH・1ES科 … 月曜日, 木曜日共に 2号館2602教室 <br />
+<div style="margin-top:0px; text-indent:3.25em;">1EC・1FI科 … 火曜日, 金曜日共に 2号館 2604教室</div> 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+ニュートンとライプニッツによって創始され、その後様々な数学者によって築かれてきた微分積分学は、自然科学の基礎であり、この300年間の科学技術の発展<!--
+-->を支えてきた。 </p>
+
+<p>
+この講義では前期に学んだ「微分積分学および演習&#8544;」の内容に引き続き、<!--
+-->多変数（特に２変数）関数の微分、積分を学ぶ。
+</p>
+
+<p>
+予備知識として前期に学んだ「微分積分学および演習&#8544;」の内容を前提とする。
+</p>
+
+<p>
+教科書: 石原繁・浅野重初著『理工系入門　微分積分』　裳華房
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。 <br />
+更新は概ね EJ・EH・ES 科の講義 (月曜3限，木曜4限) の終了後となります。
+</p>
+
+
+<fieldset style="margin:20px 45px 30px 45px;  border-color:red; background-color:lavender;">
+<legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+学期末考査 第7問の問題文に不備があり、答えが整数にならなくなっていました。<br />
+第7問を解答された方に心からお詫び申しあげます。採点は第7問を選択した方が不利にならないように配慮致します。
+</fieldset>
+
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:800px; box-shadow:5px 5px 5px #AAA;">学期末考査は <span style="color:red;">2015年1月29日 (木) 2限</span> 実施予定 &nbsp; &nbsp;  (精確な情報は常にUNIPAを参照すること)<br />
+試験の詳細については <a href="https://drive.google.com/file/d/1y1YPwPetDpCeFqvoJKA4pKdlejpjGHAn/view?usp=sharing">こちら</a> を参照してください。</div>
+
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:800px; box-shadow:5px 5px 5px #AAA;"><span style="color:red;">2015年1月19日 (月), 2015年1月20日(火)  &nbsp; 休講</span>とします</div>
+
+<dl class="diary" style="clear:both;">
+
+  <dt>2015年1月13日 (火), 1月15日 (木)</d>
+  <dd>
+    <ul>
+      <li>陰関数定理と条件付き極値問題 (続)
+	<ul>
+	  <li>条件付き極値問題の応用
+	    <ul>
+	      <li>点と直線の距離の公式 &nbsp; 条件付き極値問題の観点から (問題10-2.)</li>
+	      <li>自然科学への応用 &nbsp; ラグランジェの解析力学について</li>
+	      <li>社会科学への応用 &nbsp; 効用最大化問題
+		<ul>
+		  <li>問題設定 &nbsp; 「効用」とは何か？</li>
+		  <li>2財の効用最大化問題とラグランジェ未定乗数法 (問題10-3.)</li>
+	      </ul></li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年1月8日 (木), 1月9日 (金)</d>
+  <dd>
+    <ul>
+      <li>陰関数定理と条件付き極値問題 (続)
+	<ul>
+	  <li>条件付き極値問題 (続)
+	    <ul>
+	      <li>ラグランジェの未定乗数法の証明 &nbsp; &ndash; 陰関数定理の応用</li>
+	      <li>極値の判定法 &ndash; 陰関数定理を利用して1変数関数に帰着</li>
+	      <li>問題10-1. (2) の解説</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年12月19日 (金), 12月22日 (月)</d>
+  <dd>
+    <ul>
+      <li>陰関数定理と条件付き極値問題 (続)
+	<ul>
+	  <li>条件付き極値問題
+	    <ul>
+	      <li>条件付き極値問題とは</li>
+	      <li>ラグランジェ関数の定義</li>
+	      <li>ラグランジェの未定乗数法</li>
+	      <li>問題演習: 問題10-1. (1)&ndash; (3)</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li> 演習問題10 及び 略解 (講義中問題演習用)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年12月16日 (火), 12月18日 (木)</d>
+  <dd>
+    <ul>
+      <li>陰関数定理と条件付き極値問題
+	<ul>
+	  <li>陰関数定理
+	    <ul>
+	      <li>1変数関数と関数のグラフ (復習)</li>
+	      <li>関数のグラフとして表されない曲線の例： 円、双曲線、デカルトの葉線、レムニスケート曲線</li>
+	      <li>陰関数定理のアイデア: 「点の回り以外の部分の曲線を&ldquo;消す&rdquo;」 </li>
+	      <li>陰関数の定義と陰関数定理の主張</li>
+	      <li>応用: 関数のグラフとして表されない曲線の接線の方程式</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li> <a href="https://drive.google.com/file/d/1w07VK7LC-Jsk24_5ZDhp9ctOxwwWLOop/view?usp=sharing">補足プリント3</a> (陰関数定理の証明について)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年12月12日 (金), 12月15日 (月)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>平面図形の重心とパップス-ギュルダンの定理 (続)
+	    <ul>
+	      <li>質点系の重心 (復習)</li>
+	      <li>平面図形の重心の座標の重積分を用いた表し方</li>
+	      <li>パップス-ギュルダンの定理の証明</li>
+	    </ul>
+	  </li>
+	  <li>曲面の表面積
+	    <ul>
+	      <li>曲面の表面積の公式</li>
+	      <li>例: 上半球面</li>
+	      <li>表面積の公式の導出について: 微小部分の面積を、接ベクトルの張る平行四辺形の面積で近似</li>
+	    </ul>
+	  </li>
+	</ul>
+    </ul>
+  </dd>
+  
+  <dt>2014年12月9日 (火), 12月11日 (木)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>立体図形の求積 (続)
+	    <ul>
+	        <li>問題演習: 問題9-1 解説</li>
+	    </ul>
+	  </li>
+	  <li>平面図形の重心とパップス-ギュルダンの定理
+	    <ul>
+	      <li>パップス-ギュルダンの定理の主張と応用例</li>
+	    </ul>
+	  </li>
+	</ul>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年11月27日 (金), 12月8日 (月)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>2変数関数の広義積分の応用: ガウス積分 (問題7-2. 解説)</li>
+	  <li>立体図形の求積
+	    <ul>
+	      <li>立体図形の体積の求め方</li>
+	      <li>例題: 上半球体の体積</li>
+	      <li>問題演習: 問題9-1</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li>演習問題9 及び 略解 (講義中問題演習用)
+    </ul>
+  </dd>
+
+  
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:800px; box-shadow:5px 5px 5px #AAA;">※ 12月1日 (月), 2日 (火), 4日 (木), 5日 (金) は<span style="color:red;">休講</span> </div>
+  
+  <dt>2014年11月25日 (火), 11月27日 (木)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>重積分の変数変換
+	    <ul>
+	      <li>重積分の変数変換: 問題演習 問題7-1.</li>
+	      <li>変数変換公式の証明の概略 : ヤコビ行列式の図形的意味</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li>演習問題8 及び 略解 (レポート問題) <br />
+      ※ ウォリスの公式の積分区間が間違っていたので、修正しておいて下さい。</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年11月21日 (金), 11月24日 (月)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>重積分の変数変換
+	    <ul>
+	      <li>変数変換公式の紹介</li>
+	      <li>重積分の変数変換: 問題演習 問題7-1.</li>
+	    </ul>
+	  </li>
+	</ul>
+      <li>演習問題7 及び 略解 (問題演習用)</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年11月18日 (火), 11月20日 (木)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>重積分と反復積分(続)
+	    <ul>
+	      <li>2重積分の計算: 問題演習 問題6-1.</li>
+	      <li>反復積分の順序交換: 問題演習 問題6-2.</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+
+  <dt>2014年11月14日 (金), 11月17日 (月)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>重積分と反復積分(続)
+	    <ul>
+	      <li>2重積分の計算: 問題演習 問題6-1. 前半</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>演習問題6 及び 略解 (問題演習用) <br />
+      ※ 問題文の訂正があります (上記プリントでは赤字で表しました)</li>
+    </ul>
+  </dd>
+  
+  <dt>2014年11月11日 (火), 11月13日 (木)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法(続)
+	<ul>
+	  <li>重積分と反復積分(続)
+	    <ul>
+	      <li>練習問題 (宿題)</li>
+	      <li>重積分と反復積分の関係と、その証明の概略</li>
+	      <li>重積分の計算例</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+  <dt>2014年11月7日 (金), 11月10日 (月)</d>
+  <dd>
+    <ul>
+      <li>多変数関数の積分法
+	<ul>
+	  <li>1変数関数の定積分 (復習) &nbsp; &mdash; &ldquo;グラフの面積は微小長方形の面積の和&rdquo;</li>
+	  <li>重積分の定義 &nbsp; &mdash; &ldquo;グラフの体積は微小直方体の体積の和&rdquo;</li>
+	  <li>重積分と反復積分
+	    <ul>
+	      <li>反復積分の定義</li>
+	      <li>反復積分の計算例及び練習問題 (宿題)</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+
+  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:800px; box-shadow:5px 5px 5px #AAA;">※ 10月28日 (火) は 講義進行調整日とします。 <br />
+    極値問題で扱った関数のグラフを紹介したのち、質問タイム等とする予定。 <br />
+    <br />
+    ※ 旭祭休講後は (1EJEHESクラスは極値問題の続きを行った後) <span style="color:green;">多変数関数の積分法</span> に入ります。 <br />
+    (陰関数定理及び条件付き極値問題は後回し)
+  </div>
+
+  <dt>2014年10月28日 (火), 11月6日 (木)</dt>
+  <dd>
+    <ul>
+      <li>多変数関数の微分法 (続)
+	<ul>
+	  <li> 極値問題 (続)
+	    <ul>
+	      <li>問題演習: 極値問題 &nbsp; 問題5-2. (3), (4)、 (5)</li>
+	      <li>問題演習で扱った関数のグラフの観察</li>
+	      <li>極値判定法の証明の概略 (後日補足プリントを作成する予定) <br />
+		※ 演習問題5のプリントのうち、講義中に解説しなかったものの解答を
+	      アップしました。下記のリンクから辿って下さい。</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2014年10月21日 (火), 10月27日 (金)</dt>
+  <dd>
+    <ul>
+      <li>多変数関数の微分法 (続)
+	<ul>
+	  <li> 極値問題
+	    <ul>
+	      <li>極大値と極小値 </li>
+	      <li>臨界値、ヘッセ行列、ヘッセ行列式の定義</li>
+	      <li>極値問題のためのフローチャート</li>
+	      <li>問題演習: 極値問題 &nbsp; 問題5-2. (1), (2) の解説</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+  
+<dt>2014年10月17日 (金), 10月23日 (木)</dt>
+<dd>
+  <ul>
+    <li>多変数関数の微分法 (続)
+      <ul>
+	<li> 多変数関数のテイラー-マクローリンの定理 (続)
+	<ul>
+	  <li> 補足説明 </li>
+	  <li> 2変数関数のマクローリン展開: 例題</li>
+	  <li> 問題演習: 2変数関数のマクローリン展開 (問題5-1.)</li>
+	</ul>
+	</li>
+      </ul>
+    </li>
+    <li> <a href="https://drive.google.com/file/d/1T2UKskNhNRGDZ4BKKQYsA7zB9nL31qDM/view?usp=sharing">補足プリント2</a> (2変数関数のテイラー展開について)</li>
+    <li>演習問題5 及び 略解 (講義中問題演習用)</li>
+  </ul>
+</dd>
+  
+<dt>2014年10月14日 (火), 10月20日 (月)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li> 高階偏微分 (続)
+<ul>
+<li> 2階連続偏微分可能関数の偏微分の順序交換可能性の証明</li>
+</ul>
+<li> 多変数関数のテイラー-マクローリンの定理</li>
+<ul>
+<li> 1変数 <em>F(t)=f(x<sub>0</sub>+t&Delta;x, y<sub>0</sub>+t&Delta;y)</em> のマクローリン展開への帰着 </li>
+<li> 偏微分作用素の定義</li>
+<li> 高階微分係数 <em>F<sup>(k)</sup>(0)</em> の計算 </li>
+<li> 2変数関数のテイラーの定理: 偏微分作用素を用いた定式化</li>
+</ul></li>
+</ul>
+</li>
+</ul>
+</dd>
+
+<dt>2014年10月10日 (金), 10月16日 (木)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li> 合成関数の微分法 (続)
+<ul>
+<li> 極座標変換: 問題4-3. の解説</li>
+</ul></li>
+<li> 高階偏微分 
+<ul>
+<li> 高階導関数の定義, <em>n</em> 階偏導関数が 2<sup><em>n</em></sup> 個あること</li>
+<li> 高階導関数の計算: 問題演習</li>
+<li> <em>n</em> 階連続偏微分可能関数の定義</li>
+<li> 2階連続偏微分可能関数の偏微分の順序交換可能性: 証明は次回</li>
+</ul>
+</li></ul>
+</li>
+<li>演習問題3 および 略解 (レポート問題)<br />
+※ 締切を <span style="color:red;">10/24 (金)</span> (1FIEC), <span style="color:red;">10/27 (月)</span> (1EJEHES) に変更します。</li>
+</ul>
+</dd>
+
+
+<dt>2014年10月7日 (火), 10月13日 (月)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li> 合成関数の微分法 (続)
+<ul>
+<li> 合成関数の微分法 &#8545; 及びヤコビ行列の復習 </li>
+<li> 問題演習: 問題4-2. (1), (2) の解説</li>
+<li> 合成関数の微分法の証明</li>
+</ul>
+※ 講義時間中に解説しなかった問題の略解を作成しました。下のリンクから閲覧出来ます。</li>
+</ul>
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年10月3日 (金), 10月9日 (木)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li> 2変数関数のグラフ <br />
+これまでに扱った2変数関数のグラフをコンピューターグラフィックスを用いて観察した (SageMath=Cocalc を利用)
+<table style="border:none;"border="0">
+<tr><td style="text-align:center;"><iframe src="https://drive.google.com/file/d/1PNTbGKr-C24hXXOSbTailzNK0KLAvL7a/preview" width="192" height="144"></iframe></td> <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/1kY1C5ZllgOPfPdKV6_s7GpyfQ6ljFQ5Q/preview" width="640" height="480"></iframe></td> <td style="text-align:center;"><iframe src="https://drive.google.com/file/d/18lMgvgYntJEV4LFC8YWCFsIfkzql1iLf/preview" width="192" height="144"></iframe></td>  </tr>
+<tr>
+  <td style="text-align:center;">y=x<sup>2</sup>+y<sup>2</sup> のグラフ</td> <td style="text-align:center;">y=x<sup>2</sup>/(x<sup>2</sup>+y<sup>2</sup>) のグラフ</td> <td style="text-align:center;">y=xy/(x<sup>2</sup>+y<sup>2</sup>) のグラフ</td> 
+</tr>
+<tr>
+  <td style="text-align:center;">回転放物面</td>
+  <td style="text-align:center;">点 (0,0) で連続でない (極限値を持たない)</td>
+  <td style="text-align:center;">点 (0,0) で偏微分可能だが全微分不可能</td>
+</tr>
+</table></li>
+<li> 合成関数の微分法
+<ul>
+<li> 合成関数の微分法 &#8544; : 1変数関数を代入した場合 </li>
+<li> 問題演習: 問題4-1. (1), (2) の演習及び解説</li>
+<li> 合成関数の微分法 &#8545; : 2変数関数を代入した場合 </li>
+<li> ヤコビ行列及びヤコビ行列式の定義</li>
+</ul></li>
+<li>演習問題4 及び 略解 (問題演習用) <br />
+※ 演習問題3はまだ配布していません。手違いでプリントの番号が逆になってしまいました。
+すみません。
+</li>
+</ul>
+</li>
+</ul>
+</dd>
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:800px; box-shadow:5px 5px 5px #AAA;">※ 10月6日 (月) は<span style="color:red;">台風のため休講</span> <br />
+補講は行わない方向で検討しております。</div>
+
+<dt>2014年9月30日 (火), 10月2日 (木)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li> 1次近似と全微分 (続)
+<ul>
+<li> 問題2-3. 解説 &mdash; 偏微分可能でも全微分可能とは限らない </li>
+<li> 連続偏微分可能関数の定義</li>
+<li> 連続偏微分可能ならば全微分可能</li>
+</ul></li>
+<li><a href="https://drive.google.com/file/d/15C4P0mwNA_CuTOD7fLD_5didxa1Mk8s7/view?usp=sharing">補足資料</a> (全微分可能性と偏微分可能性について)</li>
+</ul>
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年9月26日 (金), 9月29日 (月)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li>接平面の方程式 (続)
+<ul>
+<li>演習問題2-2. (接平面の方程式) &nbsp;  (3), (4) の解説</li>
+</ul></li>
+<li> 1次近似と全微分
+<ul>
+<li> 1変数関数の微分可能性と1次近似について (復習) </li>
+<li> 2変数関数の全微分可能性の定義 </li>
+<li> 全微分可能性と1次近似、接平面</li>
+<li> 問題演習: 全微分の計算 </li>
+<li> 全微分可能な関数は連続 </li>
+<li> 偏微分可能でも全微分可能とは限らない (詳細は次回)</li>
+</ul></li>
+</ul>
+</li>
+</ul>
+</dd>
+
+
+<dt>2014年9月23日 (火), 9月25日 (木)</dt>
+<dd>
+<ul>
+<li>多変数関数の微分法 (続)
+<ul>
+<li>偏微分法 (続)
+<ul>
+<li>問題演習: 問題2-1. (2変数関数の偏微分法)</li>
+</ul></li>
+<li>接平面の方程式
+<ul>
+<li>偏微分係数と関数のグラフの接ベクトル</li>
+<li>接平面の方程式の求め方: 例題</li>
+<li>問題演習: 問題2-2. (接平面の方程式) &nbsp;  (2) まで解説</li>
+</ul></li>
+</ul>
+</li>
+</ul>
+</dd>
+
+<dt>2014年9月19日 (金), 9月22日 (月)</dt>
+<dd>
+<ul>
+<li>多変数関数の連続性
+<ul>
+<li>連続性の定義</li>
+<li>初等関数から作られる多変数関数は連続</li>
+<li>連続でない2変数関数の例</li>
+</ul>
+</li>
+<li>多変数関数の微分法
+<ul>
+<li>偏微分法
+<ul>
+<li>偏微分法とは何か &mdash; 「一つの変数だけ動かして関数の増分を調べる」</li>
+<li>偏微分係数、偏導関数の定義</li>
+<li>問題演習: 偏微分法 <br />
+次回は 問題2-1. の解説 / 演習から</li>
+</ul>
+</li></ul></li>
+<li>演習問題2 (講義中問題演習用)</li>
+</ul>
+</dd>
+
+<dt>2014年9月16日 (火), 9月18日 (木)</dt>
+<dd>
+<ul>
+<li>多変数関数と極限 (続)
+<ul>
+<li>近づけ方を変えると、全く異なる値に収束してしまうことがある例 (続)</li>
+<li>極限が求められる場合: 極座標変換</li>
+<li>2変数関数の極限: 問題演習</li>
+<li>1変数関数の場合との比較: 1変数関数の極限は何故&ldquo;簡単&rdquo;だったか?</li>
+</ul>
+</li>
+<li>演習問題1 及び 略解 (レポート問題)</li>
+</ul>
+</dd>
+
+<dt>2014年9月12日 (金), 9月15日 (月)</dt>
+<dd>
+<ul>
+<li>ガイダンス，<a href="https://drive.google.com/file/d/1PLJ7CG0bSeMudRZaZr-KpJ7h8soQXYQq/view?usp=sharing">配布資料</a> (12日のクラスは部数が足りなかったようです。次回にも多少印刷して持って行きます)
+<ul>
+<li>1変数関数から多変数関数へ</li>
+<li>多変数関数とそのグラフの例: 気温分布、平面、回転放物面</li>
+</ul></li>
+<li>多変数関数と極限
+<ul>
+<li>多変数関数の定義、極限の定義</li>
+<li>近づけ方を変えると、全く異なる値に収束してしまうことがあること</li>
+</ul>
+</li>
+</ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">1EJ・1EH・1ES科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; <span style="color:red;">15日</span> (敬老の日 / 授業実施日), 18日, 22日, 25日, 29日<br />
+10月 &nbsp; 2日, <span style="color:red;"><strike>6日</strike> 休講</span> (台風のため), 9日, <span style="color:red;">13日</span> (体育の日 / 授業実施日), 16日, 20日, 23日, 27日,  <span style="color: gray;"><strike>30日</strike></span> (休校日)<br />
+11月 &nbsp; <span style="color: gray;"><strike>3日</strike></span> (文化の日), 6日, 10日, 13日, 17日, 20日, <span style="color:red;">24日</span> (勤労感謝の日振替休日 / 授業実施日), 27日<br />
+12月 &nbsp; 1日, 4日, 8日, 11日, 15日, 18日, 22日, <span style="color: gray;"><strike>25日</strike></span> (休校日), <span style="color: gray;"><strike>29日</strike></span> (休校日)<br />
+1月 &nbsp; <span style="color: gray;"><strike>1日</strike></span> (元日), <span style="color: gray;"><strike>5日</strike></span> (休校日), 8日, <span style="color:red;">12日</span> (成人の日 / 授業実施日), 15日, 19日, (26日)</p>
+
+<p style="padding-left:15px;">
+<span class="month">1EC・1FI科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; 12日, 16日, 19日, <span style="color:red;">23日</span> (秋分の日 / 授業実施日), 26日, 30日<br />
+10月 &nbsp; 3日, 7日, 10日, 14日, 17日, 21日, 24日, 28日,  <span style="color: gray;"><strike>31日</strike></span> (休校日)<br />
+11月 &nbsp; <span style="color: gray;"><strike>4日</strike></span> (文化の日), 7日, 11日, 14日, 18日, 21日, 25日, 28日<br />
+12月 &nbsp; 2日, 5日, 9日, 12日, 16日, 19日, <span style="color: gray;"><strike>23日</strike></span> (天皇誕生日), <span style="color: gray;"><strike>26日</strike></span> (休校日), <span style="color: gray;"><strike>30日</strike></span> (休校日)<br />
+1月 &nbsp; <span style="color: gray;"><strike>2日</strike></span> (休校日), <span style="color: gray;"><strike>6日</strike></span> (休校日), 9日, 13日, 20日</p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2015年1月30日
+</div>
+
+</body>
+
+</html>
+
+

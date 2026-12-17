@@ -1,0 +1,555 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../ode1.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2017年度 微分方程式&#8544; (原)
+</title>
+</head>
+<body>
+
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2017年度 > 微分方程式&#8544;
+
+<hr>
+
+
+<h2>
+<span class="brushja">微分方程式&#8544;</span> &nbsp; <span class="brusheng">Differential Equation &#8544;</span>
+</h2>
+
+<img src="../Burghes_Borrie.jpg" style="width:220px; float:right; margin:0em 0.5em;" alt="Burghes_Borrie.jpg">
+
+<p>
+工学部・未来科学部 2年 <br />
+FI 科 (月曜3限) <br />
+EJ 科 (木曜1限) <br />
+ES 科 (金曜2限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: FI科 2号館 21004 教室, &nbsp; EJ科 2号館 2703 教室, &nbsp; ES科 2号館 2805 教室
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+　微分方程式は「関数の微小変化の様子」から「その関数が元々どの様な関数であったか」を導き出すための数学的手法である。その汎用性は非常に広く、微分方程式の理論は単なる数学の一分野の枠を越え、物理学、工学など様々な方面で現象を記述するための数学的手段として広く用いられている。<br />
+　この講義では、常微分方程式の初等的な解法について講義する。　　
+</p>
+
+<p>
+  教科書: 特定の教科書は指定しない。ただし、以下のテキストのうち一冊は入手しておくことを強く薦める。
+  <ul>
+    <li>泉英明著『コア・テキスト　微分方程式』(サイエンス社)</li>
+    <li>水田義弘著『大学で学ぶやさしい微分方程式』(サイエンス社)</li>
+    <li>デヴィッド・バージェス, モラグ・ボリー共著『微分方程式で数学モデルを作ろう』(日本評論社)</li>
+    <li>鶴見和之他共著『常微分方程式』（東京電機大学出版局)</li>
+    <li>長崎憲一, 中村正彰, 横山利章共著『明解 微分方程式 [改訂版]』(培風館)</li>
+    <li>石村園子著 『だれにでもわかる微分方程式』 (講談社)</li>
+    <li> Ｅ．クライツィグ著『常微分方程式』（培風館）</li>
+  </ul>
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+
+<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:95%; box-shadow:5px 5px 5px #AAA;"> <span style="padding:2px; border-style:solid; border-width:2px; color:red; font-size:large;">警告</span> &nbsp; 5/8 (月) 実施のFIクラス小テストで <span style="color:red;">極めて不正行為が疑われる事例</span> (代理提出疑惑) が確認されました。再三警告したにも拘らずこのような事態となってしまい非常に遺憾です。対象者は厳正に処分致します。今後、あまりにも不正行為が多発する場合には <span style="color:red;">小テストの成績の評点へ加算を取り止める</span> (期末試験一発勝負とする) 措置を取ることも検討しますので、くれぐれも愚かな行為に走らないこと!!</div>
+
+<!--<span style="padding:2px; border-style:solid; border-width:2px; color:red;">お願い</span> &nbsp; 第2回の講義から早速小テストを実施します。小テストの集計の際の都合上、本講義を履修を希望する方は <span style="color:red;">なるべく第1回履修期間 (4/12-4/14) 中に確実に履修登録をするよう</span> お願いします。</div>-->
+
+
+
+<ul style="list-style-type:none;">
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">2018年3月12日</span> &nbsp; レジュメ・参考資料・映像資料へのリンクを外しました (小テストのリンクは残しています)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月25日</span> &nbsp; 期末試験採点講評・アンケート自由回答欄へのコメントを掲載 (2EJのコメントも26日中にはアップします)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月10日</span> &nbsp; 学期末試験の結果速報 (確定版) および学期末試験の講評・返却についてのお知らせを更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月14日</span> &nbsp; 7月10日 (月), 7月13日 (木), 7月14日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月7日</span> &nbsp; 7月3日 (月), 7月6日 (木), 7月7日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月30日</span> &nbsp; 6月26日 (月), 6月29日 (木), 6月30日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月27日</span> &nbsp; 第14回の講義のレジュメ、予習資料を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月23日</span> &nbsp; 6月19日 (月), 6月22日 (木), 6月23日 (金) 分の講義内容を更新しました。第12回の講義のレジュメ、予習資料を公開しました (遅れてすみません m(_ _)m)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月16日</span> &nbsp; 6月12日 (月), 6月15日 (木), 6月16日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月15日</span> &nbsp; 第11回の講義のレジュメ、予習資料を公開しました (遅れてすみません m(_ _)m)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月9日</span> &nbsp; 6月5日 (月), 6月8日 (木), 6月9日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月6日</span> &nbsp; 第10回の講義のレジュメ、予習資料を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月3日</span> &nbsp; 5月29日 (月), 6月2日 (木), 6月3日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月29日</span> &nbsp; 第9回の講義のレジュメ、予習資料を公開しました。次回から4回かけて <span style="color:magenta;">(定数係数) 2階線形微分方程式</span> を扱います。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月26日</span> &nbsp; 5月22日 (月), 5月25日 (木), 5月26日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月24日</span> &nbsp; 第8回の講義のレジュメ、予習資料を公開しました (相変わらず遅くなってすみません)。また、小テスト4, 小テスト5の採点講評を掲載しました (各解答の後ろに付けてあります)。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月19日</span> &nbsp; 5月15日 (月), 5月18日 (木), 5月19日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月18日</span> &nbsp; 第7回の講義のレジュメ、予習資料を公開しました。遅くなってすみません。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月12日</span> &nbsp; 5月8日 (月), 5月11日 (木), 5月12日 (金) 分の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月1日</span> &nbsp; 4月27日 (木), 4月28日 (金), 5月1日 (月) 分の講義内容を更新しました。</li>
+  <li style="margin:0.3em 0em;">初回講義は <span style="color:green;">4月6日 (木), 4月7日 (金), 4月10日 (月)</span> です。</li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+<p style="margin-top:2em; text-indent:1em;">
+講義内容の更新は概ね FI科, EJ科, ES科のすべての講義が終了した後となります (レジュメは先んじて掲載します)。
+</p>
+
+<p>※ ブレイク・タイム:  偏微分方程式を解いていたらテロリストと間違えられて通報された経済学者の話 (ニュース動画: 英語) <br />
+  皆様も電車等公共交通機関で微分方程式を解く際にはご注意を。</p>
+
+<dl class="diary" style="clear:both;">
+
+<dt id="test">2017年7月17日 (<span style="color:red;">月</span>) <span style="color:red;">海の日</span>, 7月20日 (木), 7月21日 (金)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査  &nbsp; 問題 <a href="https://drive.google.com/file/d/1VVHo3AWoQdsqB0h_I9Vs9NYLrXA8vpWe/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/193Oe65al3W40tjZ1iRQcHr1YN6zA4bjE/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1p1pvj1mGv9KXNE7jdfFXr9KQR3YLXyO1/view?usp=sharing">2ES</a> &nbsp; &nbsp;  略解 <a href="https://drive.google.com/file/d/1Wg_EqH-Ti5ra1J7v2G5zr_vWKY3f4Moo/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1BSTAyxF_lgLOxKHvoGyWqjhkqneHgHFQ/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1hPOK5BowAxqS-PaojukWthpuKPaFdyBe/view?usp=sharing">2ES</a><br />
+	<br />
+
+	<span style="padding:2pt;  border-style:solid; border-color:red; border-width:2pt;">速報 (確定)</span>  
+	<p style="text-indent:0;">
+	  2FI科 102名受験 期末試験平均点 <span style="color:green;">57.84点</span> 期末試験最高得点 <span style="color:brown">84点</span> &nbsp; S 5名, A 31名, B 27名, C 21名, D 18名 <br />
+	  2EJ科 114名受験 (うち1名追試験)  期末試験平均点 <span style="color:green;">45.48点</span> 期末試験最高得点 <span style="color:brown">84点</span> &nbsp; S 3名, A 15名, B 33名, C 22名, D 41名 <br />
+	  2ES科 28名受験 期末試験平均点 <span style="color:green;">59.39点</span> 期末試験最高得点 <span style="color:brown">97点</span> &nbsp; S 1名, A 6名, B 10名, C 7名, D 4名 <br />
+	※ 平均点はあくまでも学期末試験の素点の平均点です。実際には期末考査の得点調整+小テストの成績を加味したものが最終評点です (詳細は採点講評にて)。<!--<br />
+	  ※ 期末試験の講評および答案返却については、8月中旬頃にこちらのウェブサイトにておしらせします。--></p>
+	
+	<span style="padding:2pt;  border-style:solid; border-color:red; border-width:2pt;">学期末考査答案返却および採点講評について</span>  
+	<ul style="margin-top:3pt;">
+	  <li>答案返却希望者には <span style="color:green;">8月21日 (月), 28日 (月), 9月4日 (月) の 13時 &mdash; 16時</span> に5号館51102A研究室にて答案を返却致します (予定: 返却日変更の可能性もあり)。</li>
+	  <li>上記日程以外での答案の受け取りを希望される方は、事前にメールなどでアポイントを取って下さい (夏期休校中は常に研究室に在室しているとは限りません)。</li>
+	  <li>友達の分を一緒に返却することも可能ですが、個人情報ですので確かに代理返却を依頼された旨が分かるもの (メールや Line の画面など) をご提示下さい。</li>
+	  <li>成績は、9月上旬以降にUNIPA上で確認することも可能です (但し UNIPA 上では評点の確認は出来ません)。</li>
+	  <li>答案返却のためのメールでのアポイントには応じますが、<span style="color:red;">メールによる成績照会 (単位が取れていたか) には一切応じません</span>。</li>
+	</ul>
+      </li>
+      <li>採点講評およびアンケートの自由解答欄へのコメント &nbsp; <!--<span style="color:blue;">今暫くお待ち下さい</span>--> <a href="https://drive.google.com/file/d/1hKJioZxnq3XLNszYEVWBsZrLm-fEf_ng/view?usp=sharing">2FI</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1z-o7Jnb18R1yJ9BQJElQuUcv_XihNrM8/view?usp=sharing">2EJ</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1n21K5D0Ut7lTCZuCbxtgeR9btNlP8FH6/view?usp=sharing">2ES</a> <br />
+      ※ なるべく <span style="color:green; text-decoration:underline;">該当クラスのものだけを</span> 閲覧してね♪ (コピペがばれる〜)</li> 
+    </ul>
+  </dd>
+
+
+<dt>2017年7月10日 (月), 7月13日 (木), 7月14日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第14回レジュメ</li>
+      <li>定数係数連立微分方程式 (続)
+	<ul>
+	  <li>連立微分方程式の解の安定性 &nbsp; 講義で紹介した 連立微分方程式の解の安定性</li>
+	</ul>
+      </li>
+      <li>参考資料・演習問題14</li>
+      <li>参考資料・演習問題14+ (Strogatz の&ldquo;恋愛微分方程式&rdquo;論について)</li>
+      <li>映像資料
+	<ul>
+	  <li><em>【舘鼻則孝の方程式】8.ロトカ・ヴォルテラ方程式 </em>  (日本語) <br />
+	    フジテレビで2012年頃に放送された番組『オデッサの階段』の一部。生態系の調和を表すロトカ・ヴォルテラ方程式は、クリエイターの心をも揺さぶるのであろうか?</li>
+	  <li>恋愛の微分方程式 <em>The Differential Equation for Love</em> (英語) <br />
+	  バレンタインデーで開催された恋愛微分方程式の紹介講演 (?) の様子の記録映像。Strogatz の理論は、連立微分方程式の理論を楽しむのにはうってつけなのです。</li>
+	</ul></li>
+      <li>小テスト13 &nbsp; 問題 <a href="https://drive.google.com/file/d/18yn3Cu7qF0NeuN1fRkM9DfZ1GgdBOzqW/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1QNNmqMcJt50JYa8ql_qPvhY5oxns8URa/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1r3wDIiKC_d2i-srJ2suFwUg82voMUCpI/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/1wz78NcnFVGYRQsnw1bJgmbXUrcy8Ys1k/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1z-XiIL50yugPd8Je1JfW9ViixBUalqga/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1wOi32MwUWXPNUPH9WfYgngiLJKfTtWqG/view?usp=sharing">2ES</a><!--<br />
+	2FI: 86名受験 平均 4.58点/8点 最高点8点 (8名)  &nbsp; &nbsp; 2EJ: 集計中 86名受験 平均点 4.38/7点<br />--></li>
+    </ul>
+  </dd>
+  
+
+<dt>2017年7月3日 (月), 7月6日 (木), 7月7日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第13回 レジュメ</li>
+      <li>定数係数線形連立微分方程式
+	<ul>
+	  <li>定数係数連立微分方程式</li>
+	  <li>係数行列の固有値・固有ベクトルと連立微分方程式の解</li>
+	  <li>例題: 定数係数連立微分方程式の解法</li>
+	  <li>問題演習 演習問題詳解</li>
+	</ul>
+      </li>
+      <li><em>第2次世界大戦: ドイツのポーランド侵攻</em> &nbsp; <em>World War &#8545;: German invasion of Poland</em> (英語) <br />
+	ブリタニカの記録映像。何故戦争は起こってしまうのでしょうか&mdash;?</li>
+      <li>参考資料・演習問題13 (演習問題解答付)</li> 
+      <li>小テスト12 &nbsp; 問題 <a href="https://drive.google.com/file/d/1y-rBCz4theiU7LDxYCstEB4nOQZQqTsV/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1VAb65J_Z2asxPWqyqqHnvR6XHLg-Nuuh/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1F8cNU4eXJMFQUqoFLa8LNwvjGW-Hk45S/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/1eyafOL5ydYpBh44-wzdk9ItlZ4Q7Cdn_/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/12Nw4rcbDP57Ji_6wrFJs9ouWUIeYwmyn/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1jQOd4LIDAiIvUn4vLABaOo9s7nI6IV1V/view?usp=sharing">2ES</a><br /><!--
+	2FI: 集計中 99名受験 平均3.30点/7点 &nbsp; &nbsp; 2EJ: 集計中 88名受験 平均点 3.30/7点<br /></li>-->
+    </ul>
+
+  </dd>
+
+  
+<dt>2017年6月26日 (月), 6月29日 (木), 6月30日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第12回 レジュメ</li>
+      <li>定数係数2階線形微分方程式 (続)
+	<ul>
+	  <li>定数係数非斉次2階線形微分方程式の解法&#8546;: ヘヴィサイドの演算子法
+	    <ul>
+	      <li>微分演算子 <em>D</em> を用いた微分方程式の書き換え</li>
+	      <li>ヘヴィサイドの演算子法: &ldquo;逆演算子を文字式のように計算して特殊解を求める&rdquo;</li>
+	      <li>演算子法による特殊解の求め方: 例題を通して &nbsp;講義で扱った演習問題の詳解</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>映像資料: 地学&地学基礎2章4話「地震波の基礎」 (日本語) <br />
+      <a href="http://www.webtamajuku.com">Web玉塾</a> というインターネット上で無料公開されている教材。かなりおちゃらけてはいるけれど、基礎知識はしっかり抑えている模様。大地震が多発する近年の情勢を踏まえても、地震についてこの程度の基礎知識は持ち合わせておきたいところ。</li>
+      <li>参考資料・演習問題12 (演習問題解答付)</li>
+     <li>小テスト11 &nbsp; 問題 <a href="https://drive.google.com/file/d/1w4h0sEdJN093bBPMyeHfJ0qHzOPOW06v/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1ZFHj1GETfFPevapSUOGtOsvQcPbOUrQm/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1ouB3z4lk05mW4uVsU0ql4O0rOwrS5Uds/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/18M-7ZvbHzKhjyikyOrpx6vkwCdqlN0W_/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/14SF-zjj7aADW-f4eh-qaUHRwbQc0FxkY/view?usp=sharing">2EJ</a> &nbsp;<a href="https://drive.google.com/file/d/1SiETkpNlpfCLVEECms8Khncn8VGxoiTy/view?usp=sharing">2ES</a><!--<br />
+	2FI: 91名受験 平均4.46点/7点 最高点7点 (13名)  &nbsp; &nbsp; 2EJ: 110名受験 平均2.65点/7点 最高点6点 (8名)<br />--></li>
+    </ul>
+  </dd>
+  
+  
+
+<dt>2017年6月19日 (月), 6月22日 (木), 6月23日 (金) </dt>
+  <dd>
+    <ul>
+      <li>第11回 レジュメ</li>
+     <li>定数係数2階線形微分方程式 (続)
+	<ul>
+	  <li>定数係数非斉次2階線形微分方程式の解法&#8545;: ラグランジェの定数変化法
+	    <ul>
+	      <li>定数変化法とは: 同伴方程式の解のパラメータ <em>C<sub>1</sub>, C<sub>2</sub></em> を <em>x</em> の関数におき替える</li>
+	      <li>定数変化法とロンスキー行列</li>
+	      <li>定数係数非斉次2階線形微分方程式の解の公式</li>
+	      <li>例題: 定数変化法による微分方程式の解法</li>
+	    </ul>
+	  </li>	  
+	</ul>
+     </li>
+      <li>映像資料
+	<ul>
+	  <li>バートンの振り子 <em>Barton's Pendulum</em> (英語) <br />
+	    糸の長さの異なる振り子を用意して、別の振り子を用いて強制振動させたときの様子を観察する、<ruby><rb>所謂</rb><rp>(</rp><rt>いわゆる</rt><rp>)</rp></ruby>「バートンの振り子の実験」についての動画。工学系の学生ならば、どこかで「共振現象」については耳にしたことがあるかと思うが、このように動画を通じて見てみると、共振現象が如何に際立った現象であることが再確認させられよう。</li>
+	  <li>タコマ橋が堕ちた!! <em>Tacoma Bridge Collapse</em> (英語)<br />
+	    建築史でも有名な建造物崩壊事例であるタコマ海峡大橋の崩落事故の記録映像。想像をはるかに超える異常な橋の<ruby><rb>撓</rb><rp>(</rp><rt>たわ</rt><rp>)</rp></ruby>み具合には圧倒されるし、なかなか衝撃的であろう。この映像を公開している <a href="https://www.britishpathe.com"><em>British Path&eacute;</em></a> は、他にも歴史的に貴重な映像を数多く You Tube 等で公開しているので、興味がある人は是非覗いてみよう!</li>
+	</ul>
+      </li>
+      <li>参考資料・演習問題11 (演習問題解答付)</li>
+      <li>小テスト10 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Vhg67nmvLwKm8DOhQWFQd1UCfsLS0JQB/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1Sv7PZkNXZ8wgEUQWijR1NkX8G2oETD-H/view?usp=sharing">2EJ</a> &nbsp;  <a href="https://drive.google.com/file/d/1Xllqx6qF_ZF_BfGgjD1_3EE-E2ci-Evs/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/1bCPXjbMaak7eOVuGgpNBJdZh8wRbhNT3/view?usp=sharing">2FI</a> &nbsp;<a href="https://drive.google.com/file/d/1gRpLN0Hg8SE4u1XStKY61JctNuFJJ3Jq/view?usp=sharing">2EJ</a> &nbsp;<a href="https://drive.google.com/file/d/1FWjoP7-P3OP6jqSFe0qbuyk3J1ZPya3W/view?usp=sharing">2ES</a><br />
+	2FI: 84名受験 平均5.81点/8点 最高点8点 (39名) &nbsp; 2EJ: 74名受験 平均5.28点/8点 最高点8点 (21名) &nbsp; 2ES: 15名受験 平均6.13点/8点 最高点8点 (4名)</li>
+    </ul>
+  </dd>
+
+  
+<dt>2017年6月12日 (月), 6月15日 (木), 6月16日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第10回 レジュメ</li>
+      <li>定数係数2階線形微分方程式 (続)
+	<ul>
+	  <li>定数係数<span style="font-weight:bold">非斉次</span>2階線形微分方程式の解法&#8544;: 未定係数法
+	    <ul>
+	      <li>未定係数法の考え方: 「非斉次項 r(x) から特殊解の形を大雑把に推測して、後で細部を微調整する」</li>
+	      <li>未定係数法: 例題</li>
+	      <li>問題演習と技術的注意点 (三角関数の場合、推定した解の形では「巧くいかない」場合) &nbsp; 演習問題詳解</li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>映像資料
+	<ul>
+	  <li>共振回路 <em>Resonance Circuits: LC Inductor-Capacitor Resonating Circuits</em> (英語)<br />
+	    電荷を蓄えたコンデンサーとコイルを直列に繋ぐと、当然コンデンサーに蓄えられていた電荷が流れ出す。そうしてコイルに流れた電流は、電磁誘導の法則によって流れている電流を妨げる方向に力が働き、最終的に逆向きに電流が流れるようになる。こうして電流 (および電圧) が一定間隔で増減 (振動) を繰り返していくことが観察される。もしこの回路を外部起電力に繋いだら、電流の (固有) 振動の周波数とと外部起電力の周波数が一致するときに最も良く電流が流れるようになる。これが共振現象と呼ばれるもの。<br />
+回路図を見ながら計算してみてもいまいち良く分からない現象だが、このようにビジュアル化してみると非常にイメージしやすいだろう。
+	  </li>
+	  <li> ラジオの原理1 (受信と選局) (日本語)<br />
+	    RLC直列回路の共振現象を利用した、ラジオ波の選局の原理を「なるべく分かりやすく」解説した教材 (とは言え、おそらく回路理論や電磁気学を一切知らない人向けの講演なので、かなり無理のある説明になってしまっているが……)。「アンテナとバリコンのキャッチボール」とはインダクタ (コイル) とキャパシタ (コンデンサー) から定まる固有振動数のこと、と思って見ていただきたい。NPO法人による映像教材です。</li></ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/16YxfwHwzn-8NFPtvbb7f4JHPV8sJxSi_/view?usp=sharing">本講義の成績評価について</a> (期末考査実施日時、出題範囲等)</li>
+      <li>参考資料・演習問題10 (演習問題解答付)</li>
+      <li>小テスト9 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Tv3jAbKonlHo4mvIOb4dgyB9iq1THgcq/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1w30JFrz0BtvDmipOcwqo2nRLXfEWWh04/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/19pmAhdRgUGCwUSIVfKJa4j3cjGnh6Fiu/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答および講評 <a href="https://drive.google.com/file/d/1HdBES-4VWOpMGyKIfrMwx0jtHslqeEOI/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/15WDv7SWtfuIVAr5FtoaP8EF6tePZSBVe/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1e6lK_3L4713_09mah-EfI77R39xIMLSf/view?usp=sharing">2ES</a><br />
+	2FI: 90名受験 平均4.97点/8点 最高点8点 (13名) &nbsp; 2EJ: 72名受験 平均4.36点/8点 最高点8点 (1名)  &nbsp; 2ES: 19名受験 平均4.68点/8点 最高点8点 (3名)</li>
+    </ul>
+  </dd>
+  
+  <dt>2017年6月5日 (月), 6月8日 (木), 6月9日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第9回 レジュメ</li>
+      <li>定数係数2階線形微分方程式
+	<ul>
+	  <li>定数係数<span style="font-weight:bold">斉次</span>2階線形微分方程式の解法
+	    <ul>
+	      <li> 解の見つけ方の方針 &mdash; 「指数関数の形」で解を探す</li>
+	      <li> 特性方程式と解の基本系: 3つの場合
+		<ul>
+		  <li> 特性方程式が相異なる2実数解を持つ場合 (一番簡単)</li>
+		  <li> 特性方程式が虚数解を持つ場合: オイラーの公式を用いて三角関数解にする</li>
+		  <li> 特性方程式が重解を持つ場合: もうひとつの解を「無理矢理作る」</li>
+	      </ul></li>
+	    </ul>
+	  </li>	  
+	</ul>
+      </li>
+      <li>映像資料
+	<ul>
+	  <li>物理学: 減衰単振動 <em>Physics: Damped Simple Harmonic Motion</em> (英語)<br />
+	    高校の『物理』では、バネを伸ばして手を離すと単振動と呼ばれる運動をすると学んだ。しかし、単振動とは「永久に一定の振幅で規則正しく振動を続ける」運動であり、そんなことは実際には起こり得ないだろう。そう、実際には速度に比例する減衰因子 <em>damping factor</em> によって運動が鈍化されるので、いつかバネは止まってしまうのである。さぁ、線形微分方程式を解くことで、高校の物理では扱えなかった減衰振動の世界に飛び込もう!
+	    <br />
+	    ※ 電子教材のお試し版なので、途中でぶった切られます (^^;  聞き取り易い英語だと思いますので、是非リスニングの練習に</li>
+	  <li>「NY株反発! 不透明感抱え週末東京は?」 (日本語) <br />
+	    2015年7月10日の日経ニュース。株価、為替、売り上げの変動……。そんな、我々の生活と密接な関係のある、一見すると数学とはおよそ関係のなさそうなところにも、2階線形微分方程式は隠れている。まさに「振動あるところに2階線形微分方程式あり」と言えよう。それにしても、消費と投機という2つの経済活動の単純な原理から景気変動のメカニズムを導き出したサミュエルソンの慧眼には眼を瞠るばかり。</li>
+      </ul></li>
+      <li>参考資料・演習問題9 (演習問題解答付)</li>
+      <li>小テスト8 &nbsp; 問題 <a href="https://drive.google.com/file/d/1Hz5tDpBXUZLnnh0BxQoA79fGZqGFTFa0/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1sy5M6m8I77sBaWQAB9bPkwanetvnPY0G/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1Hw2WRw4Psehqr1PslkFN1MOilhslIwPY/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/1qSXudD4ZebYwcTo7n8Pm3IJLVu99hfCl/view?usp=sharing">2FI</a> &nbsp;<a href="https://drive.google.com/file/d/16EAAnHkt1A8JsdftkdeAAuQfY5YzBKAA/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/19vh3lMLwZnCYff5Cx-zVubm2wdPq6MJS/view?usp=sharing">2ES</a><br />
+	2FI: 86名受験 平均4.51点/8点 最高点8点 (3名) &nbsp; 2EJ: 76名受験 平均3.55点/7点 最高点7点(5名) &nbsp; 2ES: 24名受験 平均5.54点/7点 最高点7点(14名)</li>
+    </ul>
+  </dd>
+
+
+  <dt>2017年5月29日 (月), 6月1日 (木), 6月2日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第8回 レジュメ</li>
+      <li>線形微分方程式の解の構造
+	<ul>
+	  <li> <em>n</em>階線形微分方程式の定義と用語の復習</li>
+	  <li> 非斉次線形微分方程式の解の構造: 「一般解=特殊解+同伴方程式の一般解」</li>
+	  <li> 斉次線形微分方程式の解の構造
+	    <ul>
+	      <li>重ね合せの原理 &mdash; 「&ldquo;解空間&rdquo; は &ldquo;関数空間&rdquo; の線形部分空間」</li>
+	      <li>関数の線形独立性 / 線形従属性の定義</li>
+	      <li>解の基本系の存在定理 &mdash;「&ldquo;解空間&rdquo;の次元は<em>n</em>次元」 <br />
+		→ <em>n</em> 個の線形独立な解 (&ldquo;解空間&rdquo; の基底) を見付ければ良い(!)</li>
+	    </ul>
+	  <li> ロンスキー行列式と関数の線形独立性: 例題を通して</li>
+	</ul>
+      </li>
+      <li>映像資料: 織り糸アールデコ作品『心の宇宙』制作映像<br />
+      織り糸を少しずつずらしながら張り詰めていくだけで、驚く程美しく、神秘的な幾何学模様が描かれる&mdash; そんな意外性が、最近人気のストリング・アートの魅力なのかもしれません。ぴんと張った糸の一本々々は何の変哲もないただの直線なのに、それがより集まると何故これ程多彩な表情を見せるのでしょうか? そこには包絡線の数学が見え隠れしています。そして包絡線とは切っても切れない関係にあるのが、1階微分方程式の中でも異色なクレーローの微分方程式。チャレンジ問題8 を解いたとき、貴方はどんな神秘的な模様に出会えるでしょうか?</li>
+      <li>参考資料・演習問題8 (演習問題の解答付)</li>
+      <li>小テスト7 &nbsp; 問題 <a href="https://drive.google.com/file/d/13CdfKPMzjHW0YSgO7uKd2WBDvONootCr/view?usp=sharing">2FI</a> &nbsp;  <a href="https://drive.google.com/file/d/1K7gtQwQSHACN5r293FY5sQxxR_lGSG4t/view?usp=sharing">2EJ</a> &nbsp;  <a href="https://drive.google.com/file/d/1foOifbrnDVW9Rf9DM1JwyNnx5ZS0hFHs/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答 <a href="https://drive.google.com/file/d/1Ohy9m1EeeFtdUQoY9hIxKkxIjxExjohn/view?usp=sharing">2FI</a> &nbsp;<a href="https://drive.google.com/file/d/1zI3pWNtNqkT4NNqxCWRAnJoOmukNNHiA/view?usp=sharing">2EJ</a> &nbsp;<a href="https://drive.google.com/file/d/132YWOuGdST410gaLyKhq4rP2Xmnxvrrr/view?usp=sharing">2ES</a><br />
+	※ EJクラスの小テストの問題に致命的な誤植がありました。大変申し分けありません。採点の際には不利のないよう配慮致します (掲載している問題等は誤植を修正したものです)。
+	2FI: 81名受験 平均2.90点/7点 最高点7点 (6名) &nbsp; 2EJ: 80名受験 平均3.01点/7点 最高点7点 (5名) &nbsp; 2ES: 22名受験 平均3.68点/7点 最高点7点 (3名)</li>
+    </ul>
+  </dd>
+
+  <dt>2017年5月22日 (月), 5月25日 (木), 5月26日 (金)</dt>
+  <dd>
+    <ul>
+      <li>第7回 レジュメ</li>
+      <li>常微分方程式の解の存在と一意性定理
+	<ul>
+	  <li>導入: 初期値問題の存在と一意性とは? <br />
+	    &ldquo;勾配場に &ldquo;葉っぱ&rdquo;を浮かべると、きちんと流れるか? また、その軌跡 (流線) は常に1つに定まるか?</li>
+	  <li>解の一意性について &mdash; 一意性が破れるとき
+	    <ul>
+	      <li>一意性が破れる例: 微分方程式 <em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em></li>
+	      <li>参考資料: 微分方程式 <em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em> の 勾配場と解曲線 <br />
+	放物線群が <em>y=0</em> という解曲線と交わっているのが観察出来る</li>
+	      <li>リプシッツの条件が成り立てば一意性が成り立つ (解曲線に枝分かれが生じない)</li>
+	      <li><em>dy/dx=&radic;<span style="text-decoration: overline">y</span></em> が <em>y=0</em> 上でリプシッツの条件を満たさないこと</li>
+	  </ul></li>
+	  <li>解の存在について: ピカールの逐次近似法
+	    <ul>
+	      <li>微分方程式の積分方程式への書き換え</li>
+	      <li>ピカールの逐次近似法とそのデモンストレーション</li>	      
+	      <li>参考資料: ロジスティック方程式 <em>dy/dx=y(1-y/11), y(0)=1</em> の 解の逐次近似の計算結果 (目がちかちかしますので体調が万全なときにご覧下さい)</li>
+	  </ul></li>
+	</ul>
+      </li>
+      <li>参考書籍: 笠原晧司著『微分方程式対話』(日本評論社) <br />
+	謎の関西弁を話す学生3人と教授が、わいわいやりながら微分方程式を勉強していく対話形式の本。第3週, 第4週が解の一意性定理、解の存在定理に相当しますが、それ以外の部分も面白く読めると思います。これで2,500円は安い! と思います (あくまで個人の感想です)</li>
+      <li>映像資料: 懸垂線 &mdash; 我々の周りに溢れる数学<br />
+      電線、ネックレス、ウォレットチェーン……。紐状のものが描く優美な曲線、それがカテナリー (懸垂線)。……えっ? 放物線じゃないのかって? 確かに一見放物線と見まごうこの曲線、でも実際に紐と見比べてみると微妙に違うような……。そんな不思議な懸垂線の正体を探るべく、先ずは懸垂線の満たす微分方程式を導き出してみよう!</li>
+      <li>参考資料7 (演習問題の解答付き) </li>
+      <li>小テスト6 &nbsp; 問題 <a href="https://drive.google.com/file/d/1XxrSsctShYkpv-wd3E7ql5UvamIn5fv1/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1ckHk_fMWhunqA3gDM3xOrQwjDEYJPqhX/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/149A5fyEEv4h_Vtxa0cQ3DaE5ARXgYCep/view?usp=sharing">2ES</a> &nbsp;  解答 <a href="https://drive.google.com/file/d/1P4xVLD2HPMlE-pafamVFLjHofJ29YgIx/view?usp=sharing">2FI</a>  &nbsp; <a href="https://drive.google.com/file/d/17ZBDMlqd-88TSKukuknvFhKAmM0Io-Zy/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1PSzy4jQonPc_TfLHrMgtYw0Ty-TPnCdT/view?usp=sharing">2ES</a><br />
+	2FI: 92名受験 平均3.34点/7点 最高点7点 (4名) &nbsp; 2EJ: 78名受験 平均4.55点/7点 最高点7点 (14名) &nbsp; &nbsp; 2ES: 25名受験 平均2.96点/7点 最高点5点 (6名)</li>
+    </ul>
+  </dd>
+  
+  
+<dt>2017年5月15日 (月), 5月18日 (木), 5月19日 (金)</dt>
+<dd>
+  <ul>
+    <li>第6回 レジュメ</li>
+    <li>完全微分方程式
+      <ul>
+	<li>完全微分方程式の定義と例</li>
+	<li>完全微分方程式の一般解: <em>F(x,y)=C</em></li>
+	<li>2変数関数の全微分との関係: <em>pdx+qdy</em> の&ldquo;原始関数&rdquo; を求めれば一般解は求まる</li>
+	<li>完全微分方程式の解法: 完全性条件と線積分による &ldquo;原始関数&rdquo;の構成 &nbsp; &nbsp; 講義で扱った例題の 詳解</li>	
+      </ul>
+    </li>
+    <li>映像資料: エントロピーって何? (英語) <br />
+      <em>Don't cry over spilled milk</em> &mdash; コップからこぼれたミルクは二度ともとのコップに戻ることはない。そんな「当たり前」の現象を説明する際に用いられるのがエントロピー (乱雑さ) の概念である。事象はエントロピーが増大する方向に変化することを主張するのが熱力学第二法則。この何とも「良く分からない」概念であるエントロピー、微分方程式の観点から見るとまた別の側面を覗かせるようで……<br />
+    ※ 時間の都合で ES 科の授業でのみ流しました。早口ではあるものの、割合聴き取りやすい英語だと思いますよ。</li>
+    <li>参考資料・演習問題6 (加筆および演習問題解答付き) <br />
+    <span style="color:red;">※ 次回の小テストは 問題6-1. の類題を出題します (問題6-2. の積分因子は範囲外)</span></li>
+    <li>小テスト5 &nbsp; 問題 <a href="https://drive.google.com/file/d/16_3bPAUClkVtw21mNT87dqxhHXZoihZo/view?usp=sharing">2FI</a> &nbsp;  <a href="https://drive.google.com/file/d/1J3Kij--elqk2-nh7DNOFg93KB3bhCB_2/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/12vdwNM81EwHbQFnf18jzCHkX3D8yYBpQ/view?usp=sharing">2ES</a> &nbsp;  解答 <a href="https://drive.google.com/file/d/1IThI7xSIZ6roQrMyfDye9vd-JiuiuG6W/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1XW2zRE9ZD_9uj7xb2Az5ldxAiLr5JXiH/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1EbzKTJa-BbwV-FmkhYPSSD5Dd_Igey8P/view?usp=sharing">2ES</a><br />
+      2FI: 92名受験 平均4.18点/7点 最高点7点 (15名)  &nbsp; &nbsp; 2EJ: 90名受験 平均4.36点/7点 最高点7点 (13名) &nbsp; &nbsp; 2ES: 28名受験 平均3.86点/7点 最高点7点 (3名) </li>
+  </ul>
+</dd>
+
+
+
+
+<dt>2017年5月8日 (月), 5月11日 (木), 5月12日 (金)</dt>
+<dd>
+  <ul>
+    <li>第5回 レジュメ</li>
+    <li>1階線形微分方程式 (続)
+      <ul>
+	<li>非斉次1階線形微分方程式の解法 &mdash; ラグランジェの定数変化法</li>
+	<li>問題演習 &nbsp; &nbsp; 詳解</li>
+	<li>非斉次1階線形微分方程式の解の公式 (参考: 必ずしも覚える必要はない)</li>
+      </ul>
+    </li>
+    <li>参考資料: 講義で扱った例題の 勾配場と解曲線 <br />
+    特殊解に「同伴方程式の一般解 (&ldquo;指数関数&rdquo;)」が巻き付いているイメージが観察出来る。</li>
+    <li>映像資料:
+      <ul>
+	<li>BBC アガサ・クリスティ ミス・マープル『牧師館の殺人』 <em>The Murder at the Vicarage</em> (ジョーン・ヒックソン主演)<br />
+	  <em>4月のある日、セント・メアリー・ミード村の牧師館で殺人事件が起きた。殺されたのはプロセロウ大佐。しかし、ミス・マープルはこうなることを予感していた。大佐は、ほとんどの村人に嫌われていて、日毎にその感情が高まっていたからだ。それにしても容疑者が多すぎる。そしてミス・マープルが真相を掴む間もなく、3人の村人がそれぞれ自白を始める…</em> <br />
+	  ※ 著作権関係により動画は貼れません。興味を持った方はレンタルして観てみましょう。原作小説もお薦め。</li>
+	<li>ニホンウナギ稚魚の乱獲防止、政府が呼び掛け (ニュース動画: 日本語)</a><br />
+2014年のニュース映像。「鰻が食べられなくなるかも?」というセンセーショナルなニュースは、記憶に新しい人も多いのではなかろうか? 最近も乱獲による水産資源の枯渇の話題が世間を騒がせているが、水産資源を守るためには「どの成長段階の魚を獲っても良いのか」のガイドラインを規定する必要があり、したがって第一に「魚がどのような過程を辿って成長するのか」を知ることが重要となってくる。……そう、そこにも微分方程式を用いたモデルが登場するのである。微分方程式は、こうして我々の食生活にまで深く関わってきているのである。</li>
+</ul>
+    <li>参考資料・演習問題5 (演習問題解答付き)</li>
+<li>小テスト4 &nbsp; 問題 <a href="https://drive.google.com/file/d/14PQGASpcdG8Gdg4AOZCwu3qaBb08-pit/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/14OVqi0HBdKXsLUIDaxEJhUPnD5wxms2a/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1JvJs-7O17yRjK2HdX0BTkA6oKL8mEaFp/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答および講評 <a href="https://drive.google.com/file/d/1IJlaHXB4GmCnuMpTESFZz2-bfW03kNg3/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1KTKS8IeSwl2tdYsCtIQpjN3EO7TCAfwz/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/15cgIRlycJZZ9nsu9eoRRfP--s5zpcK5a/view?usp=sharing">2ES</a><br />
+  2FI: 98名受験 平均5.49点/8点 最高点8点 (32名) &nbsp; 2EJ: 87名受験 平均5.03点/8点 最高点8点 (12名) &nbsp; 2ES: 26名受験 平均4.92点/8点 最高点8点 (7名)  </li>
+</ul>
+</dd>
+
+<dt>2017年5月4日 (<span style="color:red;">木</span>), 5月5日 (<span style="color:red;">金</span>)</dt>
+<dd><span style="color:red;">みどりの日</span> (2EJクラス), <span style="color:red;">こどもの日</span> (2ESクラス) による <span style="color:red;">休講</span> </dd>
+
+  
+<dt>2017年4月27日 (木), 4月28日 (金), 5月1日 (月)</dt>
+<dd>
+  <ul>
+    <li>第4回 レジュメ</li>
+    <li>1階線形微分方程式 
+      <ul>
+	<li>1階線形微分方程式の定義と例</li>
+	<li>1階線形微分方程式にまつわる用語: 斉次、非斉次、同伴方程式</li>
+	<li>斉次1階線形微分方程式の解法
+	  <ul>
+	    <li>解法1: 変数分離法による解法 (および対数を外す際の注意事項)</li>
+	    <li>解法2: 積分因子 <em>e<sup>+∫p(x)dx</sup></em> を掛ける方法</li>
+	</ul></li>
+	<li>問題演習 &nbsp; &nbsp; 詳解</li>
+	<li>1階線形微分方程式の解の構造: 「特殊解+同伴方程式の一般解」<br />
+	<span style="color:red;">※ 解説時間が少なくなってしまい申し訳ありませんでした。次回の小テストは <span style="text-decoration:underline;">演習問題4-2. の類題を出題します</span> ので、良く復習しておいて下さい!</span> </li>
+      </ul>
+    </li>
+    <li>映像資料: ピサの地で再現されたガリレオの「落体」の実験<br />
+      アリストテレスが唱えた「物体は重いもの程速く落下する」という説を検証するために、ガリレオ=ガリレイがピサの斜塔から重さの異なる金属球を落下させる実験を実施したのは有名な話。今回の資料は、2009年のガリレオ=ガリレイの記念年にその実験を再現した様子を捉えたものである。ただ、もしすべての物体が同じように加速して落下するのであれば、雨粒が地表に到達する頃には我々の身体を突き抜ける勢いになっている筈である! 勿論実際にはそんなことにならないが (なったら大変)、その原因は空気抵抗にある。さぁ、高校の物理では扱われなかった、空気抵抗のある状態での落下運動にチャレンジしてみよう!!<br />
+	※非常に聞き取り易い英語なのでリスニングの練習がてら聴いてみて下さい。音楽に比べてナレーション部が大分小さいので注意。</li>
+    <li>参考資料・演習問題4 (解答付)</li>
+    <li>小テスト3 &nbsp; 問題 <a href="https://drive.google.com/file/d/1oM98wE6kyM0PTof0h2NQaVwJWo8Haqjs/view?usp=sharing">2FI</a>  &nbsp; <a href="https://drive.google.com/file/d/1AsF-v4MucnZHn1R38L45K5KmT6ny2E1x/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1wybK6VERqgN_hr6zCwJGsRWL4fhpLUi-/view?usp=sharing">2ES</a>&nbsp; &nbsp;  解答および講評  <a href="https://drive.google.com/file/d/1AuIG2CeK9lFnTgi4ibTuAFMZVb2MfLT4/view?usp=sharing">2FI</a> &nbsp;<a href="https://drive.google.com/file/d/1tVLUxJMeAdNPrvsPQaD253nTRbD-rcL5/view?usp=sharing">2EJ</a> &nbsp;<a href="https://drive.google.com/file/d/1VMjAUvc9DaBxz5BKhtKsoV8euY7Dnlpt/view?usp=sharing">2ES</a><br />
+      2FI: 103名受験 平均3.30点/7点 最高点6点 (6名) &nbsp; 2EJ: 95名受験 平均4.40点/7点 最高点7点 (16名) &nbsp; 2ES: 28名受験 平均4.21点/7点 最高点7点 (3名)</li>
+  </ul>
+</dd>
+
+  
+<dt>2017年4月20日 (木), 4月21日 (金), 4月24日 (月)</dt>
+<dd>
+  <ul>
+    <li>第3回 レジュメ</li>
+    <li>同次形1階微分方程式
+      <ul>
+	<li>同次形1階微分方程式の定義と例、見分け方 &mdash; &ldquo;同じ次数の同次式の商&rdquo; は同次形</li>
+	<li>同次形1階微分方程式の解法: <em>u=y/x</em> と変数変換して変数微分形に帰着</li>
+	<li>問題演習 &nbsp; &nbsp; 詳解</li>
+    </ul></li>
+    <li>参考資料: 講義で扱った例題の 勾配場と解曲線 <br />
+      変数変換を挟んでいることもあって、大分複雑な解曲線が現れるようになっていますね。</li>
+    <li>映像資料: 勾配流 (英語)<br />
+      　山頂に球体をおいて静かに手を話すと、球体は最も急な斜面を谷底へと転がってゆく。その球体の軌跡が勾配流 (gradient flow) である。&ldquo;1番急な斜面&rdquo; とは、それ即ち等高線に直交するルート。というわけで、チャレンジ問題では等高線に直交するルートを探す問題である。ちなみに勾配流はベクトル解析の勾配ベクトル場 grad f とも勿論密接に関係している。勾配ベクトル場は、最も急な斜面が「どの位急か?」を表すベクトル場なのだから。</li>
+    <li>参考資料・演習問題3 (解答付)</li>
+    <li>小テスト2 &nbsp; 問題 <a href="https://drive.google.com/file/d/1otCEQ-ZaLE4gXWNesyiGV4IVSUGUGjCu/view?usp=sharing">2FI</a>  &nbsp; <a href="https://drive.google.com/file/d/1cxkYGaIi5GnmDm8dRhhTGYsXxNDagMA7/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1d3bgRHWs09Cu444XRPDtsD6U4WeVXdCM/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答および講評  <a href="https://drive.google.com/file/d/10AQjGjymyQAp2--ew0xn8cU9X2oPaiKB/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1VEWEH0Z_rpNVxDoSc6lwIFe47Bp2iyrX/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1O2F4H1JJGubeKV-Vq9jLtfBlzwVc7Ovr/view?usp=sharing">2ES</a><br />
+          2FI: 104名受験 平均4.04点/7点 最高点7点 (9名) &nbsp; 2EJ: 110名受験 平均3.34点/7点 最高点7点 (4名) &nbsp; 2ES: 29名受験 平均4.24点/7点 最高点7点 (8名) </li>
+  </ul>
+</dd>
+  
+<dt>2017年4月13日 (木), 4月14日 (金), 4月17日 (月)</dt>
+<dd>
+  <ul>
+    <li>第2回 レジュメ</li>
+    <li>変数分離形微分方程式
+      <ul>
+	<li>変数分離形微分方程式の定義と例</li>
+	<li>変数分離形微分方程式の解法 &mdash; 変数分離法</li>
+	<li>例題および問題演習  &nbsp; &nbsp; 詳解</li>
+    </ul></li>
+    <li>参考資料: 講義で扱った微分方程式の 勾配場と解曲線</li>
+    <li>映像資料: 指数増大するウサギちゃん (英語)<br />
+      　マルサスの人口論によると「人口は指数関数的に増え続けるため、食糧需給が追い付かずいずれ破綻をきたす」ことになるが、実際には様々な要因で「人口を減少させる」作用も働くため、少なくとも「人口が無限に増え続ける」なんてことはあり得ないだろう。そんな自然の摂理を分かり易く表現した (？) クレイアニメ作品である。キーワードは 0:22 辺りに登場する &ldquo;<em>logistic growth</em>&rdquo;. さぁ、チャレンジ問題2. を解いて、ロジスティックモデルの世界に飛び込もう!</li>
+    <li>参考資料・演習問題2 (解答付)</li>
+    <li>小テスト1 &nbsp; 問題 <a href="https://drive.google.com/file/d/1zgpa_-qmgeGlInjGa8tg3ie-JFlYEEY2/view?usp=sharing">2FI</a> &nbsp; <a href="https://drive.google.com/file/d/1uGwO-CGVFZv0_YyGrjVXybd34wSRdH5s/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1qzbBQ7Aw64nXjrHTVauhr1AH4iNKBhPy/view?usp=sharing">2ES</a> &nbsp; &nbsp;  解答および講評 <a href="https://drive.google.com/file/d/1ZzBjaOVotxz--42VXWUjXUKDPOslklX2/view?usp=sharing">2FI</a>  &nbsp;  <a href="https://drive.google.com/file/d/1wkVlNAj0XWFQoW_gLkNEFziW7UOo-Et6/view?usp=sharing">2EJ</a> &nbsp; <a href="https://drive.google.com/file/d/1fUC2i331cUA2-cO4tDyXx60Aa2T-WVrx/view?usp=sharing">2ES</a><br />
+    2FI: 96名受験 平均3.95点/8点 最高点8点 (3名) &nbsp; 2EJ: 114名受験 平均4.15点/8点 最高点8点 (15名) &nbsp; 2ES: 33名受験 平均5.18点/8点 最高点8点 (9名) </li>
+  </ul>
+</dd>
+  
+<dt>2017年4月6日 (木), 4月7日 (金), 4月10日 (月)</dt>
+<dd>
+  <ul>
+    <li>第1回 レジュメ</li>
+    <li>微分方程式とは何か? &nbsp; &mdash; アメーバの増殖問題を例に
+      <ul>
+	<li>アメーバの増殖問題 &mdash; 「10,000匹を超えるのは何秒後?」</li>
+	<li>微分方程式の立式、「微分方程式を解く」とは</li>
+	<li>自然科学と微分方程式 &mdash; なぜ「微分方程式を解ける」ようになる必要があるのか?</li>
+	<li>微分方程式の図形的意味: 勾配場</li>
+	<li>厳密解の求め方: 変数分離法 (次回詳しく扱います)</li>	
+    </ul></li>
+    <li>講義に関するガイダンス <a href="https://drive.google.com/file/d/1M345aa2_6fwd-CJ5oNzATJNmgi7xGiOq/view?usp=sharing">ガイダンス資料</a></li>
+    <li>参考資料: 微分方程式 <em>dx/dt=x</em> の 勾配場と解曲線</li>
+    <li>映像資料: バクテリアの増殖 (英語)<br />
+      　ナレーションの最後の部分で &ldquo;Just one bacterium, dividing every 20 minute, could produce nearly 5 thousand billion billion bacteria in one day&rdquo; と言っているのが聴きとれたでしょうか? つまり、20分に1度分裂するバクテリアを1匹捕まえて放置しておくと、1日で約 5,000,000,000,000,000,000,000 匹に増殖する (?!) とのたまわっているわけです (勿論理論値に過ぎませんが)。<br />
+    　これから夏場になるにつれて「ペットボトル飲料の飲みかけを放置しておくのは危険!」という注意喚起が増えてくると思いますが、この事実を知ってしまうと、そんな警告もより深刻に受けとめられるのではないでしょうか。</li>
+    <li>参考資料・演習問題1 (解答付)</li>
+  </ul>
+</dd> 
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">2FI科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 10日, 17日, 24日 <br />
+5月 &nbsp; 1日, 8日, 15日, 22日, 29日 <br />
+6月 &nbsp; 5日, 12日, 19日, 26日 <br />
+7月 &nbsp; 3日, 10日, <span style="color:red;">17日</span> (海の日 / 授業実施日), (24日) </p>
+
+<p style="padding-left:15px;">
+<span class="month">2EJ科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 6日, 13日, 20日, 27日 <br />
+5月 &nbsp; <span style="color:gray;"><strike>4日</strike></span> (みどりの日), 11日, 18日, 25日 <br />
+6月 &nbsp; 1日, 8日, 15日, 22日, 29日<br />
+7月 &nbsp; 6日, 13日, 20日, (27日)</p>
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">2ES科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 7日, 14日, 21日, 28日 <br />
+5月 &nbsp; <span style="color:gray;"><strike>5日</strike></span> (こどもの日), 12日, 19日, 26日 <br />
+6月 &nbsp; 2日, 9日, 16日, 23日,30日<br />
+7月 &nbsp; 7日, 14日, 21日, (28日)</p>
+</p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2018年3月12日
+</body>
+
+</html>
+
+

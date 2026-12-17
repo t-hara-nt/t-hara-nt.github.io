@@ -1,0 +1,474 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../algebra_intro.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2015年度 代数学入門 (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2015年度 > 代数学入門
+
+<hr>
+
+
+<h2>
+<span class="brushja">代数学入門</span> &nbsp; <span class="brusheng">Introduction to Algebra</span>
+</h2>
+
+<img src="../Tohyama.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Tohyama.jpeg" />
+
+<p>
+  工学部・未来科学部 1年生〜<br />
+  全学科 (月曜5限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 2号館2501教室 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+整数 (0,±1,±2,...) は最も「素朴な」数の概念であり、ともすれば実数などと比べて非常に単純な数の様にも考えられがちである。しかし、〈整数の世界〉が〈実数の世界〉とはまた違った意味で非常に奥深く魅力的な構造を持っていることが徐々に明らかになり、古来より数多くの数学者達を研究に駆り立ててきた。さらに近年では、暗号理論など我々の生活に密接に関わる分野にも整数の理論が応用されるようになっている。</p>
+
+<p>
+この講義では初等整数論の初歩について学習する。整数を割った「余り」の概念の復習から始め、「余りの数の世界」に於ける様々な法則の金字塔たるフェルマーの小定理、オイラーの定理を理解することを目指して講義を進める。時間が許せば応用的なトピックスについても扱う予定である。　</p>
+
+<p>
+教科書: 遠山啓著『数の不思議 &mdash; 初等整数論への招待』 (SBクリエイティブ)
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!-- <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:300px; box-shadow:5px 5px 5px #AAA;"><span style="color:green; text-decoration:underline;">2015年11月30日 (月)</span> は <span style="color:red;">休講</span> です</div>-->
+
+<ul style="list-style-type:none;">
+  <li>今年度の講義はすべて終了しました。半年間お疲れ様でした。</li>
+  <li><span style="color:red;">答案の返却は1月28日(木) の補講以降 40903A室にて受け付けます</span></li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+<dl class="diary" style="clear:both;">
+
+ <dt>2016年1月28日 (木) &nbsp; </dt>
+  <dd>
+    <ul>
+      <li>学期末考査 答案返却 <br />
+	 <span style="color:red;">答案の返却は1月28日(木) 補講以降 40903A室にて受け付けます</span> <br />
+    基本的に平日のみ / 1月29日 (金) は 14:40&mdash;15:00 か 18:30&mdash; のみ <br />
+	 いつも在室しているとは限らないので、事前にメールでアポイントを取ることをお奨めします。
+      </li>
+      <li>フェルマーの最終定理から代数的整数論の世界へ
+	<ul>
+	  <li>フェルマーの最終定理</li>
+	  <li>n=3,4 のときの証明の方針 &mdash; ガウスの整数、アイゼンシュタインの整数を用いて「因数分解」する</li>
+	  <li>ラメ、コーシー等のアイデア: 1のn乗根を付け加えた整数での「因数分解」</li>
+	  <li>ラメ、コーシー等の議論の破綻: 素因数分解の一意性の崩壊</li>
+	  <li>クンマーの理想数のアイデアとイデアル &mdash; そして代数的整数論の世界へ</li>
+	</ul>
+      </li>
+      <li>参考資料12 <br />
+      ※ 1の3乗根の誤植を赤字で修正してあります。</li>
+    </ul>
+
+    お疲れ様でした。
+  </dd>
+
+  
+ <dt>2016年1月25日 (月)</dt>
+ <dd>
+    <ul>
+      <li>学期末考査 &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1cSUgAth2qBWEWtRgQymexmxQ4yCboSYd/view?usp=sharing">試験問題</a> &nbsp; <a href="https://drive.google.com/file/d/170VeULOvz8AY3zyPgcQmF19fPRMmBQjv/view?usp=sharing">略解</a> <br />
+	<span style="color:red;">速報</span> 55名受験 &nbsp; S:18名 A:21名 B:10名 C:4名 D:2名 11名放棄 <br />
+	※ 試験問題の訂正 (第8問) は赤字で反映してあります。また、「2016年度」ではなく「2015年度」学期末考査でした。<br />
+	最後まで詰めが甘くてごめんなさい m(_ _)m</li>
+      <li><a href="https://drive.google.com/file/d/12qnKqZP80r5yQPvrsu_18xTWenNoB3v-/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li> 
+    </ul>
+ </dd>
+  
+ <dt>2016年1月18日 (月)</dt>
+  <dd>
+    <ul>
+      <li>応用2: ガウスの整数
+	<ul>
+	  <li>ガウスの整数の定義</li>
+	  <li>ガウスの単数とその求め方 &mdash; ノルムを利用して</li>
+	  <li>ガウスの素数とその分布</li>
+	  <li>フェルマーの2平方和定理とその意味: 4で割ると1余る奇素数はガウス整数としてさらに因数分解出来る!</li>
+	  <li>素因数分解の一意性とピタゴラス数の求め方への応用</li>
+	</ul>
+      </li>
+      <li>参考資料11 (取り敢えず演習問題の解答のみ追加) <br />
+      ※ 演習問題11-1. (1) の問題文を間違えていたので赤字で修正しておきます。混乱させてすみません。</li>
+      <li>小テスト10 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1WVdosREEq4XTWO4WajRQkoP20ESNyFcp/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1-CpT_JDoN0VQxJFsRhYuy3afZ5yEIdrB/view?usp=sharing">解答</a> <br />
+	39名受験 &nbsp; 平均点: 2.33点/7点 &nbsp; 最高点: 7点 (1名)
+      </li>
+    </ul>
+  </dd>
+
+  
+ <dt>2015年12月21日 (月)</dt>
+  <dd>
+    <ul>
+      <li>応用1: RSA公開鍵暗号
+	<ul>
+	  <li>共通鍵暗号と公開鍵暗号
+	    <ul>
+	      <li>共通鍵暗号 (古典的暗号) とその問題点</li>
+	      <li>公開鍵暗号 &mdash; 鍵の共有問題に対するディフィー、ヘルマン等のアプローチ</li>
+	    </ul>
+	  </li>
+	  <li>RSA公開鍵暗号
+	    <ul>
+	      <li>鍵生成プロトコルについて</li>
+	      <li>暗号化、複合化の手順について (オイラーの定理の応用)</li>
+	      <li>計算演習: RSA公開鍵暗号の鍵生成プロトコルと暗号化、複合化</li>
+	      <li>RSA公開鍵暗号の安全性 &mdash; (大きい数の) 素因数分解の困難性</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料10 (2016. Jan. 14 
+演習問題解答追加)</li>
+      <li>小テスト9 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/12_eYU9rmwhpuW96NuuFgtn_qMxMN2G8Y/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/15Et-gFi3NG_UX16gp5u0ONrhWyeFbTaM/view?usp=sharing">解答</a> <br />
+	49名受験 &nbsp; 平均点: 3.78点/7点 &nbsp; 最高点: 7点 (4名)
+      </li>
+    </ul>
+  </dd>
+
+  
+ <dt>2015年12月14日 (月)</dt>
+  <dd>
+    <ul>
+      <li>合同式 (続)
+	<ul>
+	  <li>オイラーのφ関数とオイラーの定理 (続)
+	    <ul>
+	      <li>オイラーの定理の証明の概略 (フェルマーの小定理の証明と比較して)</li>
+	    </ul>
+	  </li>
+	  <li>オイラーのφ関数の性質
+	    <ul>
+	      <li>素因数がひとつの場合のφの計算</li>
+	      <li>オイラーのφ関数の乗法性 <br />
+		詳しい解説をする時間が無くなってしまいました。すみません。<br />
+	      詳細はテキスト『数の不思議』の p.p.139&mdash;142 を参照して下さい。</li>
+	      <li>オイラーのφ関数の計算法: <em>n</em> の素因数分解を基に</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1VZofQ3cxsfKQ88nMSbIJrr4VK1qqTbcm/view?usp=sharing">本講義の成績評価について</a></li>
+      <li>参考資料9<br />
+	※ 系の中の数式の <em>p<sub>r</sub></em> の指数が間違っていました。正しくは <em>e<sub>r</sub></em>&ndash;1 です。すみません。<br />
+      こちらに置いてあるものでは赤字で直しておきました。</li>
+      <li>小テスト8 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1ww9zfVKyIk7OkBZEirhzRiyAFGN9LZtH/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1lyPn8zKrdNFuBLP8ZnCCJkvK1icYMm1I/view?usp=sharing">解答</a> <br />
+	51名受験 &nbsp; 平均点:5.43点/7点 &nbsp; 最高点: 7点 (13名)
+      </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年12月7日 (月)</dt>
+  <dd>
+    <ul>
+      <li>合同式 (続)
+	<ul>
+	  <li>フェルマーの小定理 (続)
+	    <ul>
+	      <li>応用: 法 <em>p</em> での逆元の求め方 (続)</li>
+	      <li>証明の概要: 「法 <em>p</em> での掛け算の表」を観察する</li>
+	    </ul>
+	  </li>
+	  <li>オイラーのφ関数とオイラーの定理
+	    <ul>
+	      <li>オイラーのφ関数の定義と計算例</li>
+	      <li>オイラーの定理</li>
+	      <li>応用: 法 <em>n</em> での逆元の求め方</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料8 (Dec. 17. 演習問題の解答追加)</li>
+      <li>小テスト7 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1ENYxdslh92Uq3ZZkUVSl0BHr7a1scuzL/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1qsaQujJKckD9vqL2A2wH9BmqUPS4BDkN/view?usp=sharing">解答</a> <br />
+	57名受験 &nbsp; 平均点: 5.28点/7点 &nbsp; 最高点: 7点 (20名)
+      </li>
+    </ul>
+  </dd>
+  
+  <dt>2015年11月30日 (月)</dt>
+  <dd>
+    <span style="color:red;">休講</span>
+  </dd>
+  
+  
+  <dt>2015年11月23日 (月) &nbsp; <span style="color:red;">勤労感謝の日</span></dt>
+  <dd>
+    <ul>
+      <li>合同式 (続)
+	<ul>
+	  <li>連立合同方程式と中国式剰余定理
+	    <ul>
+	      <li>孫子算経の数当て問題 &mdash; 「余りの情報からもとの数を求める」</li>
+	      <li>連立合同方程式による書き換えと中国式剰余定理</li>
+	      <li>連立合同方程式の解法について</li>
+	    </ul>
+	  </li>
+	  <li>フェルマーの小定理
+	    <ul>
+	      <li>フェルマーの小定理の主張と例</li>
+	      <li>応用: 法 <em>p</em> での逆元の求め方</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料6 (連立合同方程式と中国式剰余定理; Dec. 7. 解答を追加)</li>
+      <li>参考資料7 (フェルマーの小定理; Dec. 16. 解答を追加)</li>
+      <li>小テスト6 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1UbqVgKpXF4-ZSzvVnfIM9pAFvVWZ5eHa/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/11KRQKM8yJAbLO004VgfhTJlslqhe1rD9/view?usp=sharing">解答</a> <br />
+	54名受験 &nbsp; 平均点: 5.67点/7点 &nbsp; 最高点: 7点 (23名)
+      </li>
+    </ul>
+  </dd>
+  
+<dt>2015年11月16日 (月)</dt>
+<dd>
+  <ul>
+    <li>合同式 (続)
+      <ul>
+	<li>一次合同方程式 (続)
+	  <ul>
+	    <li>一次合同方程式の解法&#8545; &mdash; <em>x</em> の係数と法 <em>n</em> が互いに素でないとき <br />
+	    最大公約数で <span style="color:green;">法 <em>n</em> も含めて約分する</span></li>
+	    <li>問題演習: 一次合同方程式の解法&#8545;</li>
+	  </ul>
+	</li>
+	<li>不定方程式への応用
+	  <ul>
+	    <li>不定方程式への応用 &mdash; 適当に modulo して <em>x</em> か <em>y</em> の一次合同方程式に帰着する</li>
+	    <li>問題演習: 不定方程式への応用</li>
+	  </ul>
+	</li>
+	</ul>
+    </li>
+    <li>今回は参考資料は配布していません。参考資料5の後半が今回の講義の該当部分です。</li>
+    <li>小テスト5 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1Fgv4a0tplOMlHrn30yY72-NaviAYbdfZ/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1ZO9wcSUShMlHLlYJepP6jgoQJl_mqO_A/view?usp=sharing">解答</a> <br />
+      55名受験 &nbsp; 平均点: 5.93点/7点 &nbsp; 最高点: 7点 (27名)
+      </li>
+  </ul>
+</dd>
+
+
+<dt>2015年11月9日 (月)</dt>
+<dd>
+  <ul>
+    <li>合同式 (続)
+      <ul>
+	<li>合同式の応用例
+	  <ul>
+	    <li>大きな数を割ったときの余り: 1と合同になるような羃乗を探す</li>
+	  </ul>
+	</li>
+	<li>一次合同方程式
+	  <ul>
+	    <li>一次合同方程式とは? &mdash; 一次方程式と比較して</li>
+	    <li>一次合同方程式の解法&#8544; &mdash; <em>x</em> の係数と法 <em>n</em> が互いに素なとき</li>
+	    <li>問題演習: 一次合同方程式の解法&#8544;</li>
+	    <li>法 <em>n</em> での逆元の定義</li>
+	    <li>法と互いに素な整数には逆元が存在する <br />
+	      証明はフェルマーの小定理, オイラーの定理によるので、取り敢えず保留 (お楽しみに!)</li>
+	</li>
+      </ul>
+    </li>
+    <li>参考資料5 (Nov. 16 すべての問題の解答を公開)
+      <br />
+      ※ 問題5-1. (1), (2), (3), (7) は今回の講義の内容で解けるので、解いておこう。<br 
+/>
+      また、テキスト『数の不思議』の問題31も解ける筈なので、是非チャレンジを!!!</li>
+    <li>小テスト4 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1dSXV2xjs7BjMfpEJP81UFEcd5RYbrzQy/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1rwNyrhDP_xHLCNhsJGnmRptvUVbWJt7Z/view?usp=sharing">解答</a> <br />
+      51名受験 &nbsp; 平均点: 5.35点/7点 &nbsp; 最高点: 7点 (20名)
+      </li>
+  </ul>
+</dd>
+
+<dt>2015年11月2日 (月)</dt>
+<dd>
+<span style="color:red;">休校日</span>
+</dd>
+  
+
+<dt>2015年10月26日 (月)</dt>
+<dd>
+  <ul>
+    <li>合同式
+      <ul>
+	<li>合同式
+	  <ul>
+	    <li>定義のその意味 &mdash; 「整数を余りで分類する」</li>
+	    <li>合同式の基本性質: 合同式の加減乗について</li>
+	  </ul>
+	</li>
+	<li>合同式の応用例
+	  <ul>
+	    <li>暦の計算 &mdash; 曜日、日干支の計算</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>参考資料4 (Nov.4. 演習問題の解答追加) </li>
+    <li>小テスト3 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1W-9uYEaal80TkhM8b0U10SKlzWGRfaPI/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1jmmRavVHriN71HdGURhWWCA_nwmeGJAe/view?usp=sharing">解答</a> <br />
+      56名受験 &nbsp; 平均点: 5.32点/7点 &nbsp; 最高点: 7点 (17名)
+      </li>
+  </ul>
+</dd>
+  
+  
+<dt>2015年10月19日 (月)</dt>
+<dd>
+  <ul>
+    <li>一次不定方程式 &#8544; (続)
+      <ul>
+	<li>ベズーの補題 &mdash; ユークリッドの互除法を用いた一次不定方程式の特殊解の構成</li>
+	<li>演習問題: ユークリッドの互除法を用いた一次不定方程式の特殊解の構成</li>
+      </ul>
+    </li>
+    <li>整数の素因数分解
+      <ul>
+	<li>ユークリッドの補題 &mdash; ベズーの補題の応用として</li>
+	<li>素因数分解の存在と一意性定理 (詳細は下記参考資料参照)</li>
+      </ul>
+    </li>
+    <li>参考資料3 (ベズーの補題と素因数分解の存在と一意性定理の証明、演習問題の解答付) </li>
+    <li>小テスト2 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1-gZoiSz6t4M0LFgIO0OnOpjBAqy_nNab/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1Y2EvFdZXx-jYczxXxFhMw-oZlq6DjGT4/view?usp=sharing">解答</a> <br />
+      58名受験 &nbsp; 平均点: 6.09点/7点 &nbsp; 最高点: 7点 (32名)
+      </li>
+  </ul>
+</dd>
+
+  
+<dt>2015年10月12日 (月) <span style="color:red;">体育の日</span></dt>
+<dd>
+  <ul>
+    <li>約数と倍数 (続)
+      <ul>
+	<li>ユークリッドの互除法 (続)
+	  <ul>
+	    <li>互除法の原理の証明</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>一次不定方程式 &#8544;
+      <ul>
+	<li>一次不定方程式の定義と例</li>
+	<li>一次不定方程式の整数解が存在する必要条件</li>
+	<li>一次不定方程式の解の構造 &mdash; ひとつ整数解が存在すれば、無限個の整数解が存在する</li>
+      </ul>
+    </li>
+    <li>参考資料2 (演習問題の解答付) </li>
+    <li>小テスト1 &nbsp; &nbsp; &nbsp;<a href="https://drive.google.com/file/d/1L2TVAAmDpAOWB4cjJaft6nlsim-jfpFD/view?usp=sharing">問題</a> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1ZYmVdZYcBvsxeu123RhSQbYxyRvmkETl/view?usp=sharing">解答</a> <br />
+      58名受験 &nbsp; 平均点: 6.41点/7点 &nbsp; 最高点: 7点 (44名)
+      </li>
+  </ul>
+</dd>
+  
+<dt>2015年10月5日 (月)</dt>
+<dd>
+  <ul>
+    <li>約数と倍数
+      <ul>
+	<li>割り算定理
+	  <ul>
+	    <li>割り算定理の主張と例 (特に負の数が絡む場合)</li>
+	    <li>割り算定理の証明: 商と余りの存在と一意性</li>
+	    <li>約数、倍数、素数の定義</li>
+	    </ul>
+	</li>
+	<li>公倍数と公約数
+	  <ul>
+	    <li>公約数、最大公約数の定義</li>
+	    <li>公倍数、最小公倍数の定義</li>
+	    <li>「互いに素」の概念</li>
+	  </ul>	  
+	</li>
+	<li>ユークリッドの互除法
+	  <ul>
+	    <li>互除法の原理の紹介 (証明は次週)</li>
+	    <li>互除法を用いた最大公約数の求め方</li>
+	    <li>ユークリッドの互除法の問題演習</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>    
+    <li>参考資料1 (演習問題の解説付)</li>
+  </ul>
+</dd>
+
+<dt>2015年9月28日 (月)</dt>
+<dd><span style="color:red;">休講</span> (補講等の日程は未定)
+  
+    <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:700px; box-shadow:5px 5px 5px #AAA;"><span style="color:red;">2015年9月28日 (月)  &nbsp; 休講</span> とします <br />
+      なお、小テストは <span style="color:green;">10月12日 (第3回の講義 / 授業実施日) から</span> 開始予定です。<br />
+    ※ 4限に実験が入っている学生がいるため、小テストの実施を <span style="color:purple; text-decoration:underline;">講義終了時</span> に変更致します。</div>
+
+
+  
+<dt>2015年9月14日 (月)</dt>
+<dd>
+  <ul>
+    <li>ピタゴラス数
+      <ul>
+	<li>ピタゴラス数の定義、例</li>
+	<li>ピタゴラス数の性質: a<sup>2</sup>+b<sup>2</sup>=c<sup>2</sup> のとき、a, b の少なくとも一方は偶数</li>
+	<li>余りに関する分類: 合同式へ</li>
+	<li>フェルマーの最終定理について</li>
+      </ul>
+    </li>    
+    <li>履修についてのガイダンス <a href="https://drive.google.com/file/d/1ZgulShpojBIFQBO07ppU_O640eB0dU-P/view?usp=sharing">ガイダンス資料</a> (足りなくてすみません) <br />
+    ※ 小テストについて： 前の時間に実験が入っている学生には何らかの対策をします。少々お待ち下さい。</li>
+  </ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">1EK・1EF科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+9月 &nbsp; 14日, <span style="color: gray;"><strike>21日</strike></span> (敬老の日 / 休校日), <span style="color:red;"><strike>28日</strike> (休講)</span><br />
+10月 &nbsp; 5日, 12日, 19日, 26日<br />
+11月 &nbsp; <span style="color: gray;"><strike>2日</strike></span> (休校日), 9日, 16日, <span style="color: red;">23日</span> (勤労感謝の日 / 授業実施日), <span style="color:red;"><strike>30日</strike> (休講)</span> <br />
+12月 &nbsp; 7日, 14日, 21日, <span style="color: gray;"><strike>28日</strike></span> (冬季休校) <br />
+1月 &nbsp; <span style="color: gray;"><strike>4日</strike></span> (冬季休校), <span style="color: gray;"><strike>11日</strike></span> (成人の日 / 休校日), 18日, 25日, (28日 / 月曜日授業実施日)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2016年3月28日
+</div>
+
+</body>
+
+</html>
+
+

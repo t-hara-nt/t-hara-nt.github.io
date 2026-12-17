@@ -1,0 +1,399 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2016年度 メディア処理の (ための) 基礎数学 (線形代数学&#8546;) (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2016年度 > メディア処理の (ための) 基礎数学 (線形代数学&#8546;) 
+
+<hr>
+
+
+<h2>
+<span class="brushja">メディア処理の (ための) 基礎数学 (線形代数学&#8546;) </span> &nbsp; <span class="brusheng">Linear Algebra &#8546; for Media Processing</span>
+</h2>
+
+<img src="../Miyake.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Miyake.jpeg" />
+
+<p>
+未来科学部2年 <br />
+FI科 (月曜5限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+  場所: 2号館2504教室
+</p>
+
+<p>
+  講義内容 (シラバスより): <br />
+　「行列の標準形」の理論とは、ベクトル空間の基底を巧く取り替えて行列 (線形変換) をなるべく簡潔な形で表す理論であり、実用上も非常に重要な理論である。<br />
+　本講義では計量ベクトル空間及び行列の標準形の理論の基礎事項について解説する。最初にベクトル空間の内積及び正規直交基底の概念について学び、続いてどの様な正方行列が対角化可能であるかについて、ベクトル空間の内積と関連付けながら解説する。応用として、２次形式や２次曲線、2次曲面の分類などを取り上げる。 　
+</p>
+
+<p>
+教科書: 特に指定しない (プリントを配布する; 画像は昨年度の教科書) <!--  教科書: 三宅敏恒著 『入門線形代数』, 『線形代数 &mdash;初歩からジョルダン標準形へ』--> <br />
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+  このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+  <p style="text-indent:1em;">今年度の『メディア処理の (ための) 基礎数学 (線形代数学&#8546;)』の講義はすべて終了致しました。半年間お疲れさまでした。</p>
+
+  <p><span style="color:red;">採点が一段落したため、成績速報を掲載しました!</span> 全員単位を取得されています。答案返却希望者は、以下の説明文に目を通して研究室まで取りに来て下さい。</p>
+  
+  <p style="text-indent:1em;">採点講評等につきましては、準備が出来次第こちらのページでお知らせいたします。</p>
+<!--<ul>
+<br />
+学期末試験の問題、略解、講評、授業評価アンケートの自由解答欄へのコメントを <a href="#test">こちら</a> に置いておきます。<br />
+期末試験の答案の返却を希望する方は、UNIPA の「授業資料」のページの記載事項を良く読んだ上で、答案を取りに来て下さい。<br />
+なお、授業評価アンケートの集計結果は <a href="http://evaluation.soe.dendai.ac.jp">こちら</a> から閲覧出来ます (東京電機大学の共通パスワードが必要)。
+</ul>-->
+</fieldset>
+
+
+<ul style="list-style-type:none;">
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月19日</span> &nbsp; 期末試験採点講評・アンケート自由回答欄へのコメントを掲載 (遅くなってすみません; 誤植等は気力があれば随時更新予定)。</li>
+    <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月19日</span> &nbsp; 7月19日 (月) 実施の学期末考査の成績速報を掲載いたしました。</li>
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月18日</span> &nbsp; 7月18日 (月) 実施の学期末考査の問題および略解を掲載いたしました。</li>
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">7月11日</span> &nbsp; 7月11日 (月) までの講義内容を更新しました。演習問題解答等は早急にアップします。</li>
+  <li style="margin:0.3em 0em;"><span style="color:limegreen;">6月27日</span> &nbsp; 6月20日 (月), 6月27日 (月) 分の講義内容を更新しました。</li>
+<!--  <li style="margin:0.3em 0em;"><span style="color:limegreen;">4月22日</span> &nbsp; 小テスト1の集計結果と講評を掲載 (講評は解答の後ろにつけます)。</li>-->
+  <li style="margin:0.3em 0em;">初回講義は <span style="color:green;">4月11日 (月)</span> です。</li>
+</ul>
+
+<h4><span>講義内容</span></h4>
+
+
+<dl class="diary" style="clear:both;">
+
+<dt id="test">2015年7月18日 (月) &nbsp; <span style="color:red;">海の日</span></dt>
+  <dd>
+    <ul>
+      <li>学力考査
+	<ul>
+	  <li>学期末考査 &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1wm8pwaW_EUQ8xzeUPxsScezex--ejIrx/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1YHHzIwcuQo3XG6u4vy6Q_dUv4OOfX9LS/view?usp=sharing">略解</a> <br />
+	    <span style="color:red;">速報</span> 19名受験 &nbsp; S:4名 A:7名 B:5名 C:3名 D:0名 0名放棄 &nbsp; &nbsp;(全員単位を取得しております) 
+	    <ul>
+	      <li> 試験中に訂正した問題文の誤植 (第3問 および 第7問 (3)) については赤字で修正しておきました。</li></ul>
+	    </li>
+	  <li> <a href="https://drive.google.com/file/d/1oQfrFSpiXIT0bJhkJyXVq1kWIG5MXvpK/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li>
+	</ul>
+      </li>
+    </ul>
+    <span style="color:red;">答案の返却は7月21日(木) 午後以降 40903A室 にて受け付けます</span> <br />
+    基本的に平日のみ。なお、いつも在室しているとは限らないので、事前にメールでアポイントを取ることをお奨めします。
+  </dd>
+  
+  
+  <dt>2016年7月11日 (月)</dt>
+    <dd>
+    <ul>
+      <li>行列のジョルダン標準形について
+	<ul>
+	  <li>2次正方行列のジョルダン標準形 &mdash; 対角化不可能な行列の &ldquo;標準形&rdquo;</li>
+	  <li>演習問題: 2次正方行列のジョルダン標準形</li>
+	</ul>
+      </li>
+      <li>参考資料10 (2次・3次行列のジョルダン標準形について)</li>
+      <li>小テスト13 &nbsp; <a href="https://drive.google.com/file/d/1tpy7x5tpwjPYBVVELvBPz1SCVnWda2Vt/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1giCITjyG11WQl7mmGBy-v85intzBcFE5/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 集計中 <!-- 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)--></li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年6月29日 (月)</dt>
+    <dd>
+      <ul>
+	<li>2次曲線・2次曲面の分類
+	  <ul>
+	    <li>2次形式の直交化と2次曲線の概形</li>
+	    <li>2次形式の符号による2次曲線・2次曲面の分類</li>
+	</ul>
+	</li>
+	<li>参考資料9 (2次曲線・2次曲面の分類)</li>
+    <li>小テスト12 &nbsp; <a href="https://drive.google.com/file/d/109QIdYPiy8N7-uaa6xaIfkGfbBQVfkod/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1aHDjc3DAu4VCofWdboPen8nyRTiCGds_/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 集計中 <!-- 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)--></li>
+    </ul>
+  </dd>
+
+<dt>2015年6月27日 (月)</dt>
+<dd>
+  <ul>
+    <li>2次形式 (続) 
+      <ul>
+	<li>直交変数変換による2次形式の対角化 (続) </li>
+	<li>2次形式の標準形とシルヴェスターの慣性法則 <br />
+	  どんな変数変換でクロスタームを消しても、符号は一定になる!</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1wm8pwaW_EUQ8xzeUPxsScezex--ejIrx/view?usp=sharing">学期末考査および成績評価について</a></li>
+    <li>小テスト11 &nbsp; <a href="https://drive.google.com/file/d/1L6RrRXReJVAWS9lRNh9xPvcWRDHo8Qrz/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1RMgEEG0_Gsmk2abuWqFH5AFKMvkA8060/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 集計中 <!-- 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)--></li>
+  </ul>
+</dd>
+    
+  
+<dt>2015年6月22日 (月)</dt>
+<dd>
+  <ul>
+    <li>行列の対角化 (続)
+      <ul>
+	<li>対称行列の対角化 (続)
+	  <ul>
+	    <li>直交行列による対称行列の対角化について (補足)</li>
+	    <li>対称行列の相異なる固有値に関する固有ベクトルが (自動的に) 直交すること</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li>2次形式 
+      <ul>
+	<li>2次形式の定義</li>
+	<li>2次形式と対称行列の関係</li>
+	<li>2次形式の理論でやりたいこと: 変数変換をしてクロスタームを消去する</li>
+	<li>直交変数変換による2次形式の対角化 </li>
+      </ul>
+    </li>
+    <li>参考資料8 (2次形式)</li>
+    <li>小テスト10 &nbsp; <a href="https://drive.google.com/file/d/1CWxCakO2sMh5Ehrdyruec2t3kv2iz4Ze/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1ovZj4AAjFlOwOTySub_3xu0pjtvfjgB6/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 集計中 <!-- 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)--></li>
+  </ul>
+</dd>
+
+<dt>2015年6月13日 (月)</dt>
+<dd>
+  <ul>
+    <li>行列の対角化 (続)
+      <ul>
+	<li>対称行列の対角化 (続)
+	  <ul>
+	    <li>練習問題: 対称行列の対角化</li>
+	    <li>直交行列での対角化: 固有ベクトルを正規直交化する</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li>小テスト9 &nbsp; <a href="https://drive.google.com/file/d/1_qSz8KAMLkNK7MTtfhj8bAK8Zo-COq8X/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1prmPxh92uZnvpOC77QXqRoY-9RKoQQBm/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 集計中 <!-- 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)--></li>
+  </ul>
+</dd>
+
+  <dt>2015年6月6日 (月)</dt>
+  <dd>
+    <ul>
+      <li>行列の対角化 (続)
+	<ul>
+	  <li>対角化可能性: 対角化不可能な行列の例と対角化可能な条件</li>
+	  <li>対称行列の対角化
+	    <ul>
+	      <li>対称行列の定義</li>
+	      <li>対称行列の性質1: 「対称行列の特性多項式の根は全て実数」</li>
+	      <li>特性多項式の根が実数でない例: 回転行列</li>
+	      <li>対称行列の性質2: 「対称行列は直交行列によって対角化出来る」</li>
+	  </ul></li>
+	  <li>参考資料7 (対称行列の対角化)</li>
+	  <li>小テスト8 &nbsp; <a href="https://drive.google.com/file/d/1EITWmdBGP38Oz3HHgh6Da9VApq41dCMA/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/17qukckBxRcczbFUGh8tUrGO0wvADHWmI/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 17名受験 平均6.21点/8点 最高点8点(3名) </li>
+      </ul></li>
+    </ul>
+  </dd>
+  
+  <dt>2015年5月30日 (月)</dt>
+  <dd>
+    <ul>
+      <li>行列の対角化 (続)
+	<ul>
+	  <li>固有値・固有ベクトルと行列の対角化: 問題演習</li>
+	  <li>補足1: 固有値と固有ベクトルの求め方について (復習)</li>
+	  <li>補足2: 行列の対角化の意味 &mdash; 固有ベクトルを基底としたときの線形変換の行列表示</li>
+	  <li>対角化可能性: 特性多項式が重根を持つときは、対角化できない可能性がある</li>
+      </ul></li>
+      <li>小テスト7 &nbsp; <a href="https://drive.google.com/file/d/1vlFVURrLPCANn_YU8O3UkxMjXSHKunvC/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1gAYDTHy1xkZuOKynbHPkNmUQNC_D8HiS/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 15名受験 平均2.17点/7点 &nbsp; 最高点: 6点 (1名)</li>
+    </ul>
+  </dd>
+  
+
+<dl class="diary" style="clear:both;">
+  <dt>2015年5月23日 (月)</dt>
+  <dd>
+    <ul>
+      <li>直交変換と直交行列 (続)
+	<ul>
+	  <li>直交変換の行列表示と直交行列</li>
+	  <li>直交行列は「正規直交基底を並べたもの」</li>
+      </ul></li>
+      <li>行列の対角化
+	<ul>
+	  <li>固有値と固有ベクトル
+	    <ul>
+	      <li>固有値、固有ベクトルの定義</li>
+	      <li>固有値の求め方: 特性多項式</li>
+	  </ul></li>
+       <li>参考資料6 (行列の対角化と対角化可能性)</li>
+      <li>小テスト6 &nbsp; <a href="https://drive.google.com/file/d/12NZCASkr5xcXCe4N7qcXQNeWNhoEO6ps/view?usp=sharing">問題</a> &nbsp;   <a href="https://drive.google.com/file/d/1maqikPnVh1mdZiNkfkcNWikNB57Z98sp/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 16名受験 平均4.40点/7点 &nbsp; 最高点: 7点 (1名) </li>
+    </ul>
+  </dd>
+
+  <dt>2015年5月16日 (月)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトルの内積 (続)
+	<ul>
+	  <li>グラム・シュミットの正規直交化法: 問題演習 </li>
+      </ul></li>
+      <li>直交変換と直交行列
+	<ul>
+	  <li>直交変換の定義 &mdash; 内積との両立性</li>
+	  <li>直交変換の例: 平面ベクトルの回転変換</li>
+	  <li>正規直交基底の直交変換での像は正規直交基底</li>
+      </ul></li>
+      <li>参考資料5 (直交変換と直交行列)</li>
+      <li>小テスト5 &nbsp; <a href="https://drive.google.com/file/d/11UZGk8FU3xtcjkIuyk839ko-KqI22Wan/view?usp=sharing">問題</a> &nbsp;    <a href="https://drive.google.com/file/d/1-zOv5SM91OLBV9RfoU2d5R-BsLWTeT4F/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 19名受験 平均4.00点/7点 &nbsp; 最高点: 7点 (2名)</li>
+    </ul>
+  </dd>
+  
+  <dt>2015年5月9日 (月)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトルの内積 (続)
+	<ul>
+	  <li>フーリエ級数展開と正規直交基底 (続)
+	    <ul>
+	      <li>フーリエ級数展開の例</li>
+	      <li>フーリエ級数展開=正規直交基底に関する成分表示</li>
+	      <li>関数を「ベクトル」と捉えるために &mdash; 抽象ベクトル空間について</li>
+	  </ul></li>
+	  <li>グラム-シュミットの正規直交化法 &mdash; 与えられた基底から正規直交基底を構成するアルゴリズム
+	    <ul>
+	      <li>数ベクトルの正射影の定義、直交化の原理</li>
+	      <li>正規直交化の例</li>
+      </ul></li></ul></li>
+      <li>参考資料4 (グラム・シュミットの正規直交化法)</li>
+      <li>小テスト4 &nbsp; <a href="https://drive.google.com/file/d/1bwFyGCSu9czFIRnNRVTCOVyqICoqwPD9/view?usp=sharing">問題</a> &nbsp;    <a href="https://drive.google.com/file/d/1AH_MUli5mLoQM5njEqU0XeDQy29R8pce/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 19名受験 平均4.67点/7点 &nbsp; 最高点: 7点 (4名)</li>
+      </ul>
+  </dd>
+  
+  <dt>2015年5月2日 (月)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトルの内積
+	<ul>
+	  <li>コーシー-シュワルツの不等式と三角不等式、及びその証明の概略</li>
+	  <li>正規直交基底
+	    <ul>
+	      <li>正規直交基底の定義</li>
+	      <li>正規直交基底の例: 標準基底、平面の標準基底の「回転」</li>
+	      <li>正規直交基底の成分表示と内積</li>
+	  </ul></li>
+	  <li>フーリエ級数展開と正規直交基底 (発展)
+	    <ul>
+	      <li>区間 [-π,π] 上の関数の「内積」</li>
+	      <li>三角関数の直交性の「正規直交基底」としての再解釈</li>
+	      <li>フーリエ級数展開=正規直交基底に関する成分表示 (次回もう少し補足します)</li>
+	  </ul></li>
+	</ul>
+      </li>
+      <li>参考資料3 (ベクトルの内積と正規直交基底)</li>
+      <li>小テスト3 &nbsp; <a href="https://drive.google.com/file/d/1_MhdIPi5J7QtIFsQJdMd7X1wHO0mFynK/view?usp=sharing">問題</a> &nbsp;    <a href="https://drive.google.com/file/d/1XThDbuM4i-Ctn3SlL8ZRfU1P3QbkE4wN/view?usp=sharing">解答<!--と講評--></a> &nbsp; &nbsp; 17名受験 平均5.93点/7点 &nbsp; 最高点: 7点 (12名)</li>
+    </ul>
+  </dd>
+
+  <dt>2015年4月25日 (月)</dt>
+  <dd>
+    <ul>
+      <li>数ベクトル空間の基底 (続)
+	<ul>
+	  <li>線形変換と基底の取り替え
+	    <ul>
+	      <li>順序付き基底に関する線形変換の行列表示 (または表現行列) の例 (復習)</li>
+	      <li>基底の取り替えと線形変換の行列表示</li>
+	      <li>「行列の標準形の理論」=「基底を巧く取り替えて線形変換の行列表示をなるべく単純にすることを目指す理論」</li>
+	  </ul></li>
+      </ul></li>
+      <li>数ベクトルの内積
+	<ul>
+	  <li>数ベクトルの内積、ノルム、直交性の定義 &mdash; 平面ベクトル、空間ベクトルの内積を拡張して、「図の描けない世界」に内積を導入する</li>
+	  <li>内積の性質 &mdash; 可換性、双線形性、コーシー=シュワルツの不等式、三角不等式 (次回補足します)</li>
+	</ul>
+      </li>
+      <li>参考資料2+ <span style="color:red;">(4/26 追加)</span></li>
+      <li>小テスト3 &nbsp; <a href="https://drive.google.com/file/d/18UWiqlPJgK1HXm_5xZJDHpAoSWzik0Ry/view?usp=sharing">問題</a> &nbsp;    <a href="https://drive.google.com/file/d/1xUhpu1kJ_WydtUdbec4VJOOJNF7p6YS4/view?usp=sharing">解答と講評</a> &nbsp; &nbsp; 19名受験 平均4.07点/7点 &nbsp; 最高点: 7点 (3名)</li>
+    </ul>
+  </dd>
+
+<dt>2015年4月18日 (月)</dt>
+<dd>
+  <ul>
+    <li>数ベクトル空間の基底 (続)
+      <ul>
+	<li>基底の変換行列
+	  <ul>
+	    <li>基底の変換行列の定義</li>
+	    <li>基底の変換行列の計算方法と例, 計算演習</li>
+	    <li>異なる基底に関するベクトルの成分表示の間の関係</li>
+	</ul></li>
+	<li>線形変換
+	  <ul>
+	    <li>数ベクトル空間 <span style="font-weight:bold">R</span><sup>n</sup> の線形変換の定義</li>
+	    <li>基底に関する線形変換の行列表示 (または表現行列)</li>
+	    <li>線形変換の行列表示の意味 &mdash; 線形変換を「行列を掛ける」操作として捉える</li>
+	</ul></li>
+    </ul></li>
+    <li>参考資料2 (線形変換と基底の取り替え) <span style="color:red;">次回 (4/25) も持参して下さい!</span></li>
+    <li>小テスト1 &nbsp; <a href="https://drive.google.com/file/d/1nS1DMSA6PXKDIZ7osH4_Lr9uGNfvlPDT/view?usp=sharing">問題</a> &nbsp;    <a href="https://drive.google.com/file/d/1qeRAJTPEkndcG0Vnm95y8cfn3M8HUdL9/view?usp=sharing">解答と講評</a> &nbsp; &nbsp; 19名受験 平均5.47点/7点 &nbsp; 最高点: 7点 (8名)</li>
+  </ul>
+</dd>
+
+<dt>2015年4月11日 (月)</dt>
+<dd>
+  <ul>
+    <li>はじめに &mdash; 本講義で扱う内容=「線形変換の幾何学と行列の標準形」</li>
+    <li>講義についてのガイダンス <a href="https://drive.google.com/file/d/1o2Rs-5JuPoFFzzcQyohbdAd62jco30J-/view?usp=sharing">配布資料</a></li>
+    <li>数ベクトル空間の基底
+      <ul>
+	<li>ベクトルの線形独立性 (復習) </li>
+	<li>ベクトルの線形独立性の判定: 問題演習</li>
+	<li>数ベクトル空間の基底の定義</li>
+	<li>基底の例: 標準基底, 標準基底以外にも基底は沢山存在する</li>
+	<li>基底に関する成分表示とその求め方: 問題演習</li>
+    </ul></li>
+    <li>参考資料1 (誤植訂正あり / <span style="color:red;">次回 (4/18) も持参して下さい!</span>)</li>
+  </ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">2FI科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 11日, 18日, 25日 <br />
+5月 &nbsp; 2日, 9日, 16日, 23日, 30日 <br />
+6月 &nbsp; 6日, 13日, 20日, 27日 <br />
+7月 &nbsp; 4日, 11日, <span style="color:red;">18日</span> (海の日 / 授業実施日), (25日) </p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2017年3月27日
+</div>
+
+</body>
+
+</html>
+
+

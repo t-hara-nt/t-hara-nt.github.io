@@ -1,0 +1,754 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../calculus.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2018年度 微分積分学および演習&#8545; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2018年度 > 微分積分学および演習&#8545;
+
+<h2>
+<span class="brushja">微分積分学および演習&#8545;</span> &nbsp; <span class="brusheng">Calculus &#8545;</span>
+</h2>
+
+<img src="../Ishihara_Asano.jpeg" style="width:300px; float:right;" alt="Ishihara_Asano.jpeg" />
+
+<p>
+工学部・未来科学部 1年 <br />
+EC・FI 科 (火曜4限・金曜3限)</p>
+
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 火曜日, 金曜日共に 2号館 2601教室</div> 
+</p>
+
+<p>
+講義内容 (シラバスより): <br />
+ニュートンとライプニッツによって創始され、その後様々な数学者によって築かれてきた微分積分学は、自然科学の基礎であり、この300年間の科学技術の発展<!--
+-->を支えてきた。 </p>
+
+<p>
+この講義では前期に学んだ「微分積分学および演習&#8544;」の内容に引き続き、<!--
+-->多変数（特に2変数）関数の微分、積分を学ぶ。
+</p>
+
+<p>
+予備知識として前期に学んだ「微分積分学および演習&#8544;」の内容を前提とする。
+</p>
+
+<p>
+教科書: 石原繁・浅野重初著『理工系入門　微分積分』　裳華房
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+
+<ul style="list-style-type:none;">
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">期末試験は <span style="color:green;">2018年1月27日 (土)</span> (特定科目考査日) 2限に2803教室にて実施予定です。詳細は 12月1日配布の資料を参照のこと。</div>-->
+<!--<li>今年度の講義はすべて終了しました。半年間お疲れ様でした。</li>
+    <li><span style="color:teal;">期末考査答案の返却は2月7日(水) 以降 5号館11階 51102A室にて受け付けます。</span></li>-->
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">2月7日</span> WebClass に学期末考査答案をアップロードしました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月24日</span> 学期末考査結果速報を掲載しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月15日</span> 1月15日の講義内容を更新しました。演習問題13の解答を公開しました。<br />
+  本年度の講義はすべて終了しました。半年間お疲れ様でした。それでは試験頑張って<em>!!</em></li>
+ <li style="margin: 0.3em 0em;"><span style="color:limegreen;">1月11日</span> 明けましておめでとうございます。1月8日, 11日の講義内容を更新しました。演習問題11の解答を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月18日</span> &nbsp; 12月18日の講義内容を公開しました。<br />
+  なお、次回 (2018年12月21日) は <span style="color:magenta;">模擬試験演習</span> としますので、次回の講義は <span style="color:magenta;">1月8日 (火)</span> です!!</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月14日</span> 12月14日の講義内容を更新しました。演習問題12の解答は公開済みです。次回 (年内最終講義) とその次の回 (年始の最初の講義) に授業アンケートを実施します。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月11日</span> 12月11日の講義内容を更新しました。演習問題10の解答をアップロードしました。次回は変数変換公式の解説 (特になぜヤコビ行列式が出て来るのか) を簡単に解説した後、図形の求積問題に入ります。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月7日</span> 12月7日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月4日</span> 12月4日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月20日</span> 11月16日, 20日の講義内容を更新しました。演習問題9の解答も公開しています。なお11月27日、30日は<span style="color:red;">出張のため休講</span> です! 次回の授業は12月4日 (火) です。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月13日</span> 11月13日の講義内容を更新しました。演習問題8の解答をアップロードしました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">11月10日</span> 11月9日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月30日</span> 10月30日の講義内容を更新しました。次回は旭祭明けの <span style="color:magenta;">11月9日 (金)</span> です。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月26日</span> 10月26日の講義内容を更新しました。演習問題5の解答を公開しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月23日</span> 10月23日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月19日</span> 10月19日の講義内容を更新しました。<span style="color:magenta;">演習問題4の略解を公開しました。</span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月16日</span> 10月16日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月12日</span> 10月12日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月9日</span> 10月9日の講義内容を更新しました。<span style="color:magenta;">演習問題2の略解を公開しました。</span></li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月28日</span> 9月28日の講義内容を更新しました。<span style="color:red;">次週 10月2日 (火)、5日 (金) は <span style="border: solid 3px;">休講</span></span> なのでご注意ください!!</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月25日</span> 9月25日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月21日</span> 9月21日の講義内容を更新しました。</li>
+<li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月18日</span> 9月18日の講義内容を更新しました。</li>
+<li>9月11日 (火) は創立記念日のため <span style="color:red;">休校日</span>, 9月14日 (金) は出張のため <span style="color:red;">休講</span> です。初回講義は <span style="color:magenta;">9月18日 (火)</span> です。
+    <li>この講義の試験は <span style="color:red; border-color:red; border-style:solid; border-width:2pt; padding:2pt;">特定科目考査日</span> (2019年1月22日 または 23日) に実施されます。</li>
+</ul>
+<h4><span>講義内容</span></h4>
+
+<dl class="diary" style="clear:both;">
+
+  <dt id="test">2019年1月23日 (水)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 <br />
+	※ 東京電機大学 数学系列内の取り決めにより、『微分積分学および演習&#8545;』の学期末考査の問題および解答は公表しないこととなっております。予めご了承下さい。<br />
+	<br />
+	<span style="border-color:red; border-width:2pt; border-style:solid; padding:2pt;">速報</span> (2/1確定)
+	<p>62名受験   &nbsp; 期末試験平均点: <span style="color:green;">72.58点</span> &nbsp; 最高点: <span style="color:brown;">100点</span> (1名)  &nbsp; &nbsp;成績分布: S:10名 A:14名 B:17名 C:9名 D:12名 単位放棄:3名</p>
+
+	　……まぁ大筋で例年通り、って感じ。単位取れてると良いですね〜♪
+	<ul style="margin-top:1em;">
+	  <li> 答案は WebClass を通じて返却予定です。<strike>2月1日くらいに返却……出来ると良いよね (他人事)</strike>  <strike><span style="color:orange;">入試で2号館に入れなくなっちゃったんで、2月7日以降に WebClass にアップロードします</span></strike> <span style="color:magenta;">2/7 WebClass に学期末考査答案をアップロードしました</span></li>
+	  <li>WebClass に入って「成績→テスト結果」と進めば見られる……と信じてます (管理者からは確認出来ない …なんちゅうシステムや >_<) &nbsp;  もし閲覧出来なかったらメール等でお知らせください。</li>
+	<li>答案の原本の返却を希望される方は、5号館11階51102A室まで取りに来てください。ただ、春休み中は結構不在にしていると思いますので、予めメール等でアポイントを取っていただいた方が確実です。 <br />
+	   なお、アポイントを取った上で連絡もなく指定日時にやって来ない人は <span style="color:magenta;">マジ心象最悪です</span> ので気をつけて (?)</li>
+	  <li>右上の点数が試験の得点で、それに従って S, A,... が決まります (書き間違えてたらゴメンね)。</li>
+	  <li>採点についての疑問、質問、イチャモン等はお早めにどうぞ。採点結果を事務に提出した後の変更は原則出来ません (まぁ 2/8 が最終締切なんだが)。 &nbsp; なお、答案はスキャンしてありますので、<span style="color:magenta;">書き足しなどの狡い真似はしない方が身のためです。</span></li>
+	  <li>   採点講評およびアンケート自由回答欄へのコメントは、用意が出来次第こちらに掲載する予定です。……気長にお待ち下さい (結構大変なのよ、作るの)。。<!-- 	<li><a href="calculus2/calculus2.pdf">採点講評およびアンケートの自由解答欄へのコメント</a></li>--></li>
+      </ul></li>
+    </ul>
+  </dd>
+  
+
+
+<dt>2019年1月15日 (火)</dt>
+<dd>
+  <ul>
+    <li>条件付き極値問題とラグランジュの未定乗数法 (続)
+      <ul>
+	<li>問題演習: 問題13-1. (1), (3), (5) の解説</li>
+	<li>身の回りの条件付き極値問題
+	  <ul>
+	    <li>シャノンの情報理論 (エントロピー最大化問題) <br />
+	      最も平均情報量が多い (&ldquo;曖昧な&rdquo;) 状況は、全ての事象が等確率で起こるとき</li>
+	    <li>ミクロ経済学の話題から &mdash;2財の効用最大化問題</li>
+	  </ul>
+	<li>ラグランジュの未定乗数法の原理
+	  <ul>
+	    <li>陰関数定理 &mdash; 「或る点の回りに限れば &ldquo;すべての&rdquo; 平面曲線は関数のグラフ」</li>
+	    <li>ラグランジュの未定乗数法の原理: 陰関数を用いて &ldquo;1文字消去&rdquo;</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+<!--    <li>映像資料: <a href="https://www.youtube.com/watch?v=8ZDcmXxuCXs&t=201s">02 平均情報量</a> (キマツウォーズ) <br />
+      講義で紹介したモンティ・ホール問題でのエントロピーの計算が説明されています。</li>
+    <li>Wikipedia: <a href="https://ja.wikipedia.org/wiki/モンティ・ホール問題">モンティ・ホール問題</a><br />
+	モンティ・ホール問題についての詳しい解説が書かれています (そんなに変なことは書かれていないはず)。</li>-->
+  </ul>
+</dd>
+
+
+
+
+<dt>2019年1月11日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>平面図形の重心とパップス&ndash;ギュルダンの定理 (続)
+	  <ul>
+	    <li>平面図形の重心 (復習)</li>
+	    <li>パップス&ndash;ギュルダンの定理の証明: 特に重心の <em>x</em>座標の定義式とバウムクーヘン分割の関係について</li>
+	  </ul>
+      </li></ul>
+    </li>
+    <li>条件付き極値問題とラグランジェの未定乗数法 
+      <ul>
+	<li>条件付き極値問題<br />
+	  <ul>
+	    <li>一般の極値問題との違い: <em>x,y</em> が動く範囲が制限 (束縛) される<em>!!</em></li>
+	    <li>条件付き極値問題の素朴な解法: 束縛条件を用いて &ldquo;1文字消去&rdquo;</li>
+	    <li>束縛条件が複雑な式の場合に、どのようにして極値を取る点の候補を求めるか?</li>
+	</ul></li>
+	<li>ラグランジュの未定乗数法
+	  <ul>
+	    <li>ラグランジュのアイデア: 「2変数関数+束縛条件」の問題を「3変数関数+束縛条件なし」の問題に変えてしまおう<em>!</em></li>
+	    <li>ラグランジュ関数の定義: 考えている関数と束縛条件から <em>x, y, </em> λ の3変数関数を作り出す</li>
+	    <li>ラグランジュの未定乗数法: ラグランジュ関数の臨界点が条件付き極値問題に於ける極値を取る点の候補</li>
+	    <li>簡単な場合の実例</li>
+	  </ul>
+	</li>
+	次回 (最終回) は問題13-1. (1), (3), (5) の答え合わせから
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1EBvtLWzJnGKr_JSvfwwLbXNe8pWAvKdx/view?usp=sharing">参考資料8</a> (条件付極値問題とラグランジュの未定乗数法)</li>
+    <li><a href="https://drive.google.com/file/d/1F5S6dO2XD94pZBn5PsrDX-xchA1u88_e/view?usp=sharing">演習問題13</a> (講義内問題演習用: ラグランジュの未定乗数法) <!--<span style="color:red;">解答は1月23日に公開済</span>--></li>
+  </ul>
+</dd>
+ 
+<dt>2019年1月8日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>重積分の応用: 空間図形の体積 (続)
+ 	  <ul>
+	    <li>問題演習: 空間図形の体積 (続)<br />
+	    …… 問題11-1.  (6) を解説</li>
+	  </ul>
+	</li>
+	<li>パップス&ndash;ギュルダンの定理と平面図形の重心
+	  <ul>
+	    <li>パップス&ndash;ギュルダンの定理の紹介と例</li>
+	    <li>平面図形の重心
+	      <ul>
+		<li>直線上の質点系の重心: 2質点, 多質点</li>
+		<li>平面上の質点系の重心</li>
+		<li>平面図形の重心: &ldquo;細かく分けて質点系の重心公式で近似して、極限を取る&rdquo;
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+    </ul></li>
+  </ul>
+</dd>
+
+<dt>2018年12月21日 (金)</dt>
+<dd>
+  <ul>
+    <li>模擬試験演習 <span style="color:magenta;">問題文等はウェブ上には計算しません</span></li>
+</ul></li>
+火曜日に問題を受け取り損ねた人は、誰かにコピーさせて貰うなり海賊版を入手するなり逞しく生きて下さい。
+</ul></dd>
+
+
+<dt>2018年12月18日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>重積分の応用: 空間図形の体積 (続)
+ 	  <ul>
+	    <li>問題演習: 空間図形の体積 (続)<br />
+	    …… 問題11-1. (4) 解説まで。次回は (5),(6) の解説から</li>
+	  </ul>
+	</li>
+      </ul>
+  </ul>
+</dd>
+
+
+<dt>2018年12月14日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>2重積分の変数変換公式 (続)
+	  <ul>
+	    <li>変数変換公式の証明の概略: &ldquo;uv平面の領域Eを碁盤の目状に切断し、xy平面の領域Dはそれに応じてカットする&rdquo;<br />
+	      &mdash; ヤコビ行列式は、uv平面での面積ΔuΔvの長方形に対応するxy平面の領域の面積を平行四辺形に近似して計算したもの</li>
+	  </ul>
+	<li>重積分の応用: 空間図形の体積
+	  <ul>
+	    <li>空間図形の求積問題について: &ldquo;底面&rdquo; (積分領域) と&ldquo;高さ&rdquo; (被積分関数) を正しく設定すること</li>
+	  <!--  <li>計算例: 三角柱の平面による切断</li>
+	    <li>問題演習: 空間図形の体積 (問題11-1) <br />
+	      次回は問題11-1. (1) の答え合わせから</li>-->
+	  次回は問題11-1.の答え合わせから始めます。
+	  </ul>
+	</li>	
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1OHlE-1sEZbvE2b0zy7yUcgz0OPxKxe5E/view?usp=sharing">参考資料7</a> (2重積分の変数変換公式の証明)</li>
+    <li><a href="https://drive.google.com/file/d/1pmj6jKHrw1KPTifDq63hp2nbyNyD-Ak8/view?usp=sharing">演習問題11</a> (講義内問題演習用 / 空間図形の体積と曲面積 / パップス-ギュルダンの定理)  &nbsp;  <span style="color:magenta;">2019年1月11日 解答公開<span></li>
+    <li><a href="https://drive.google.com/file/d/1nxa9KGQvBzMDtqrxaC6P9-GN8t5Shb6I/view?usp=sharing">演習問題12</a> (自習課題) &nbsp; 解答は公開済みです</li>
+  </ul>
+</dd>
+
+
+<dt>2018年12月11日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>2重積分の変数変換公式 (続)
+	  <ul>
+	    <li>問題演習: 2重積分の変数変換 &nbsp;  問題10-1. (6) まで解説</li>
+	    <li>変数変換公式の応用: ガウス積分 &nbsp; (問題10-2. の解説) 
+	      <ul>
+		<li>ガウス積分とは: 背景等</li>
+		<li>ガウスのアイデア: xy平面全体での exp(-x<sup>2</sup>-y<sup>2</sup>) の広義積分を2通りの方法で計算する</li>
+		<li>ガウス積分の計算</li>
+	    </ul></li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li>映像資料: <a href="https://www.youtube.com/watch?v=V5xW-aKHMbM&feature=youtu.be">統計データのできるまで&mdash;第2章　正規分布とは&mdash;第1回：正規分布の意味</a> (日本語) <br />
+      正規分布についての解説。ぶっちゃけ面白い動画ではありません。まぁ途中に出て来るヒストグラムとかグラフを見て「あぁ、確かに統計データで良く見る形のグラフだなぁ」と感じとっていただければ十分かと思います。ガウス積分は「正規分布のグラフの面積を計算する」こと、つまり「その統計分布の母集団の総数を計算すること」に相当するので、ガウス積分の値を求めることは統計分野への応用の観点からも非常に重要なのです。
+    </li>
+  </ul>
+</dd>
+
+
+
+<dt>2018年12月7日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>2重積分の変数変換公式 (続)
+	  <ul>
+	    <li>問題演習: 2重積分の変数変換 &nbsp;  問題10-1. (4) まで解説</li>
+	  </ul>
+	</li>
+      </ul>
+      次回は問題10-1. (5), (6) の答え合わせから始めますので、まだ解き終わっていない人は解いておくこと!!
+    </li>
+  </ul>
+</dd>
+
+
+<dt>2018年12月4日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>重積分の変数変換公式; &ldquo;置換積分の重積分版&rdquo;
+	  <ul>
+	<!--    <li>1変数の場合 &mdash; 置換積分</li>-->
+	<li>重積分の積分変換公式 &mdash; dxdy を書き換える際にヤコビ行列式が掛かる <br />
+	3つの書き換えポイント: 1. 被積分関数の書き換え &nbsp; 2. 積分領域の書き換え &nbsp; 3. dxdyの書き換え (ヤコビ行列式の計算)</li>
+	    <li>例1: 変数変換で積分領域を &ldquo;簡単にする&rdquo;</li>
+	    <li>例2: 極座標変換の計算例 &mdash; 積分領域に円が現れるとき</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    次回は問題10-1. の演習から
+    <li><a href="https://drive.google.com/file/d/114zeYOMp0f-utTsRDK247erkgb7ex7or/view?usp=sharing">学期末考査・成績評価について</a>
+          <div style="border-style: solid; border-width:2px; margin-top:10px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:purple; border-radius:10px; width:90%; box-shadow:5px 5px 5px #AAA;">東京電機大学数学系列の取り決めにより <span style="color:red;">試験の過去問はウェブページ上には公開しません</span>。受け取っていない者は、ツテを頼りに入手するか個別に申し出ること。解答は作成していませんが、分からない問題への質問や解いた問題のチェックなどには応じますので遠慮なく申し出て下さい!</div></li>
+    <li><a href="https://drive.google.com/file/d/1ImGxsrIaAeu9JKHySvgshw7eqgc96_41/view?usp=sharing">演習問題10</a> (講義内問題演習用 / 重積分の変数変換) &nbsp; <span style="color:magenta;">12月11日 解答公開 (問題10-2. は略解のみ)</span></li>
+  </ul>
+</dd>
+
+ 
+
+ <dt>2018年11月27日 (火), 30日 (金)</dt>
+  <dd>
+    出張のため <span style="color:red;">休講</span>
+  </dd>
+
+<dt>2018年11月23日 (<span style="color:red;">金</span>) <span style="color:red;">勤労感謝の日</span></dt>
+  <dd>
+    <span style="color:red;">休校日</span>
+  </dd>
+
+ 
+<dt>2018年11月20日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法 (続)
+      <ul>
+	<li>2重積分の計算 (続)
+	  <ul>
+	    <li>問題演習: 2重積分の計算 &nbsp; 問題9-1. (8) まで解説</li>
+	  </ul>
+※ 次回 (12月4日) は重積分の変数変換公式を扱います。
+	</li>
+      </ul>
+    </li>
+  </ul>
+</dd>
+
+
+<dt>2018年11月16日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の積分法
+      <ul>
+	<li>重積分の定義 &mdash; 1変数関数の定積分と比較して
+	  <ul>
+	    <li>1変数関数の定積分の定義 (復習): 微小長方形の面積の総和 (リーマン和) の極限</li>
+	    <li>重積分の意味: &ldquo;関数のグラフの下の部分の体積&rdquo;</li>
+	    <li>重積分の定義: 微小直方体の体積の総和 (リーマン和) の極限</li>
+	    <li>参考資料: <a href="../img/Riemann_Sum_3d.jpg">リーマン和の極限としての重積分の定義</a>  (画像資料)<br />
+	      分割を細かくすればするほど、微小直方体の体積の和がグラフの下の部分の体積に近づいてゆく様子が観察出来る (図はMathematicaで作成)</li>
+	  </ul>
+	</li>
+	<li>重積分の計算法
+	  <ul>
+	    <li>例題: 重積分の計算</li>
+	</ul></li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1280RLHnwJA3b3eQJO3WuvjpO3F78uQVq/view?usp=sharing">演習問題9</a> (重積分の計算: 講義内問題演習用) &nbsp; 解答も公開済みです (問題9-1.は略解のみ)</li>
+  </ul>
+</dd>
+
+<dt>2018年11月13日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用 (続)
+      <ul>
+	<li>2変数関数の極値問題 (続)
+	  <ul>
+	    <li>問題演習: 2変数関数の極値問題 &nbsp; 問題8-1. (4) &mdash; (6) の答え合わせ</li>
+	    <li>極値判定法の証明の概略 &mdash; 臨界点でのテイラー展開の2次の項を取り出して、2次不等式の問題に帰着する</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+  </ul>
+</dd>
+
+<dt>2017年11月9日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開展開とその応用 (続)
+      <ul>
+	<li>2変数関数の極値問題
+	  <ul>
+	    <li>1変数関数の極値問題: 極値を取る点の候補=微分係数が0となる点、2階導関数 (凹凸) を用いた極値の判定</li>
+	    <li>2変数関数の場合の困難: <span style="color:red;">増減表が描けない!</span> &nbsp; → 2階導関数を利用する</li>
+	    <li>臨界点の定義 &mdash; 「接平面が水平になる点」「極値を取るの候補」</li>
+	    <li>ヘッセ行列, ヘッセ行列式の定義と2変数関数の極値の判定法</li>
+	    <li>例題: 2変数関数の極値問題</li>
+	    <li>問題: 2変数関数の極値問題 &nbsp; 問題8-1. (1)&mdash; (3)
+	  </ul>
+	  次回は演習問題8-1. (4)&mdash; の答え合わせから始めます。
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1yjb91gdjD2A4yHU-CfUhCN4w2bW8Hs0k/view?usp=sharing">参考資料6</a> (2変数関数の極値問題について)</li>
+    <li><a href="https://drive.google.com/file/d/1p3s-OnC04B4pGhL6yKwHmmzlAhJhdC5E/view?usp=sharing">演習問題8</a> (2変数関数の極値問題 / 講義内問題演習用) <!--&nbsp; <span style="color:red;">11月21日 &nbsp; 解答公開</span>--></li>
+  </ul>
+</dd>
+
+<dt>2018年11月2日 (金), 11月6日 (火)</dt>
+<dd>
+ <span style="color:red;">旭祭による休校日</span>
+</dd>
+
+
+
+<dt>2018年10月30日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用 (続)
+      <ul>
+	<li>2変数関数の合成関数の微分法 (続)
+	  <ul>
+	    <li>合成関数の微分法 Case 2 &mdash; <em>x, y</em> に2変数関数を代入する (変数変換)
+	      <ul>
+		<li>定理の主張, ヤコビ行列とヤコビ行列式の定義</li>
+	       </ul>
+	    </li>
+	  </ul>
+	</li>
+	<li>2変数関数のテイラー&ndash;マクローリンの近似定理
+	  <ul>
+	    <li>2変数関数のテイラーの近似定理</li>	
+	    <li>証明の概略: 1変数関数のマクローリンの近次定理 + 合成関数の微分法 Case 1.</li>
+	  </ul>
+	</li>	
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1eQFUXxgKOapxgOREOdIYmKlntJwp5EBW/view?usp=sharing">参考資料5</a> (2変数関数のテイラー&ndash;マクローリンの近似定理とその証明について)</li>
+    <li><a href="https://drive.google.com/file/d/16gx_NN6oHora2pM8tCBV6yPvbrEBXN_o/view?usp=sharing">演習問題7</a> (2変数関数の微分法総合演習; 自習課題) &nbsp; 解答は公開済</li>
+  </ul>
+</dd>
+
+
+<dt>2018年10月26日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用(続)
+      <ul>
+	<li>2変数関数のテイラー&ndash;マクローリン展開 (続)
+	  <ul>
+	    <li>問題演習: 2変数関数のマクローリン展開 &nbsp; 問題5-2. 残りの解説</li>
+	  </ul>
+	</li>
+	<li>2変数関数の合成関数の微分法
+	  <ul>
+	    <li>1変数関数の場合との違い; 関数を代入する箇所が <em>x</em>, <em>y</em> の2箇所ある</li>
+	    <li>合成関数の微分法 Case 1 &mdash; <em>x</em>, <em>y</em> に1変数関数を代入する
+	      <ul>
+		<li>定理の主張と計算例</li>
+	    </ul></li>
+	  </ul>
+	</li>
+    </ul></li>
+    <li><a href="https://drive.google.com/file/d/1QaB5rHqrEDhKMq0E39ltiZP2UD6B6D7Q/view?usp=sharing">参考資料4</a> (2変数関数の合成関数の微分法) &nbsp; ※ 5ページ目の【自由研究】の部分を加筆してあります。</li>
+   <li><a href="https://drive.google.com/file/d/1eTSbKYH76YS6_qE-X2XEard67TQTvNxu/view?usp=sharing">演習問題6</a> (2変数関数の合成関数の微分法) &nbsp; 今年度は <span style="color:red;">自習課題</span> とします (略解は公開済み)</li>
+  </ul>
+</dd>
+
+
+<dt>2018年10月23日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用 (続)
+      <ul>
+	<li>2変数関数のテイラー&ndash;マクローリン展開
+	  <ul>
+	    <li>2変数関数のテイラー展開/マクローリン展開の展開係数の公式</li>
+	    <li>例題: 2変数関数のマクローリン展開 <br />
+	      解法1: 愚直に展開係数を計算する &nbsp; 解法2: (1変数関数の) マクローリン展開の公式を利用する</li>
+	    <li>問題演習: 2変数関数のマクローリン展開 &nbsp; 問題5-2. (1), (2) まで<br />
+	    ※ 問題5-1. は自習課題とするので、各自で解いてみてください!</li>
+      </ul></li></ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1IbBssn_YmUrbIhlxNuF9LznwxxQ_HBvm/view?usp=sharing">演習問題5</a> (講義内問題演習用)</li>
+  </ul>
+</dd>
+
+ 
+<dt>2018年10月19日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用 (続)
+      <ul>
+	<li>高階偏微分 (続)
+	  <ul>
+	    <li>問題演習: 高階偏導関数の計算 &nbsp 問題4-1. (5), (6) の答え合わせ</li>
+	    <li>定理: 2階連続偏微分可能な関数に対しては偏微分の順序交換が可能 <br />
+	      ポイント: f<sub>xy</sub>(x,y) と f<sub>yx</sub>(x,y) は、同じ式に対して極限を取る順序を入れ換えたもの <br />
+&nbsp; &nbsp; → (2階偏導関数の) 連続性から極限の順序交換が可能である</li>
+	    <li>偏微分の順序交換が出来ない例について &nbsp; <a href="https://drive.google.com/file/d/1TQKoAU9EjdVbuHdW5dG3ph8Ub2cykDvK/view?usp=sharing">問題4-2. の関数のグラフ</a></li>
+	  </ul>
+	</li>
+	<li>2変数関数のテイラー&ndash;マクローリン展開
+	  <ul>
+	    <li>1変数関数のテイラー展開の展開係数の求め方 (復習)</li>
+	    <li>2変数の場合の厄介さ &mdash; 高次の項が文字の組合せにより複数現れる</li>
+	  </ul>
+	  ※ 2変数関数のテイラー展開の求め方の詳細は、次回解説します。
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1pjYgrp_uNA4V7WzG6VI1Zqi6D-NrUeRm/view?usp=sharing">参考資料3</a> (偏微分の順序交換可能性について)</li>
+  </ul>
+</dd>
+
+
+
+
+<dt>2018年10月16日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の羃級数展開とその応用
+      <ul>
+	<li>高階偏微分
+	  <ul>
+	    <li>高階偏導関数とその個数: <em>n</em> 階偏導関数は2<sup>n</sup>個 (<span style="color:green;">&ldquo;ねずみ算&rdquo; 式に増えてゆく</span>)</li>
+	    <li>例題: 2階偏導関数の計算</li>
+	    <li>問題演習: 高階偏導関数の計算 &nbsp 問題4-1. (4) まで答え合わせ</li>
+<!--	    <li>2階連続偏微分可能関数と偏微分の順序交換可能性 (証明は参考資料4参照)</li>-->
+	  </ul>
+	  ※ 次回は問題4-1. (5), (6) の答え合わせから (残りは自習課題とします)
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/195sCTYrAUIE_R0_G38wmXHZ5tJjfo615/view?usp=sharing">演習問題4</a> (高階偏微分; 講義内問題演習用) &nbsp; <span style="color:magenta;">10月19日解答公開</span></li>
+  </ul>
+</dd>
+
+
+<dt>2018年10月12日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の微分法 (続)
+      <ul>
+	<li>関数の最良1次近似と全微分可能性
+	  <ul>
+	    <li>1変数関数の場合
+	      <ul>
+		<li>動機付け: (アウトプットの) 増分 Δy を インプットのずれ Δx の1次関数で近似したい</li>
+		<li>最良1次近似の条件: 「Δx を 0 に近づけるスピードより誤差が小さくなるスピードが圧倒的に速い」</li>
+		<li>最良1次近似の比例係数としての微分係数</li>
+		<li>&ldquo;接線=最良近似直線&rdquo;</li>
+	    </ul></li>
+	    <li>2変数関数の場合
+	      <ul>
+		<li>動機付け: (アウトプットの) 増分 Δz を インプットのずれ Δx, Δy の1次関数で近似したい</li>
+		<li>全微分可能性の定義 &mdash; &ldquo;(Δx, Δy) をどのように (0,0) に近づけても、誤差関数の方が圧倒的に速く0に収束する&rdquo;</li>
+		<li>最良1次近似の比例係数は偏微分係数</li>
+		<li>偏微分可能でも全微分可能とは限らない (問題2-3. の関数 z=xy/(x<sup>2</sup>+y<sup>2</sup>) を例に)</li>
+	      </ul>
+	    </li>
+	  </ul>
+	</li>
+      </ul>
+<!--    <li>画像資料: 問題2-2. の接平面の図 (工事中: 近日公開予定)</li>-->
+    <li>画像資料: <a href="https://drive.google.com/file/d/1gCuqAutKfdC80_cSehX2i0kvHg9x2_oa/view?usp=sharing">全微分可能性</a> (講義中にプロジェクターで見せた図)</li>
+    <li><a href="https://drive.google.com/file/d/1mtowQ1U2ioJFVMz51Mha03hrnPjSN9-D/view?usp=sharing">参考資料2</a>  (全微分可能性について)</li>
+     <li><a href="https://drive.google.com/file/d/1J9YaL4TF9HPwv1HWZBR7GtJVXW3WAZhq/view?usp=sharing">演習問題3</a> &nbsp;  (偏微分と全微分 / 解答公開済み)</li>
+  </ul>
+      ※ 全微分可能性の概念はかなり高度な概念で、一朝一夕で身につくものではないと思いますので、今回の講義で良く分からなかった点、理解が追いつかなかった点があってもあまり気にせず、取り敢えず先に進んでしまいましょう。ふと気になったときにまたノートを見返してみると、新たな発見があるかもしれません。
+</dd>
+
+
+<dt>2018年10月9日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の微分法 (続)
+      <ul>
+	<li>接平面の方程式 (続)
+	  <ul>
+	    <li>問題演習: 接平面の方程式  &nbsp; 問題2-2., 問題2-3. 解説</li>
+	    <li>問題2-3. の解説と疑問点: 「これは本当に接平面?」</li>
+	    <li>偏微分の限界: 「y=一定」「x=一定」での切り口しか見ていない!! <br />
+	    → 全微分の概念へ (次回詳しく説明します)</li>
+	  </ul>	  
+	</li>
+      </ul>
+    </li>
+    <li>参考資料: <a href="https://drive.google.com/file/d/1Fdcy_ptbGUmbGvaw6kJ4R_YW5MomGICY/view?usp=sharing">接平面の図</a> (講義中にプロジェクターで見せたもの)</li>
+  </ul>
+</dd>
+
+	  
+ <dt>2018年10月2日 (火), 5日 (金)</dt>
+  <dd>
+    出張のため <span style="color:red;">休講</span>
+  </dd>
+
+
+<dt>2018年9月28日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の微分法 (続)
+      <ul>
+	<li>偏微分係数と偏導関数 (続)
+	  <ul>
+	    <li>問題演習: 偏微分の計算 &nbsp; 問題2-1. (8) の解説</li>
+	  </ul>
+	</li>
+	<li>偏微分係数の図形的意味: y=b, x=a という平面での &ldquo;グラフの切り口&rdquo; の接線の傾き</li>
+	<li>接平面の方程式
+	  <ul>
+	    <li>接平面の方程式の求め方 <br />
+	      Step 1. 偏微分を用いて接ベクトルを2つ求める &nbsp; Step 2. 法線ベクトルを求める &nbsp; Step 3. 接平面の方程式を求める</li>
+	    <li>例題: 回転放物面の場合</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    ※ 問題2-2., 問題2-3. を宿題にしましたので <span style="color:magenta;">休講期間中に必ず解いておくこと!!</span>
+  </ul>
+</dd>
+
+<dt>2018年9月25日 (火)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の微分法
+      <ul>
+	<li>偏微分係数と偏導関数
+	  <ul>
+	    <li>復習: 1変数関数の微分係数と導関数</li>
+	    <li>偏微分係数・偏導関数の定義と計算例</li>
+	    <li>問題演習: 偏微分の計算 (問題2-1.)</li>
+	  </ul>
+	</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1X4pM3irf8G-DpV3vkqD1u2H8423hX5q6/view?usp=sharing">演習問題2</a> (偏微分および接平面の方程式; 講義内問題演習用) &nbsp; <span style="color:magenta;">10月9日 略解公開</span> <br />
+      次回は 問題2-1. (8) の後、接平面の求め方に入ります。
+  </ul>
+</dd>
+
+
+  
+<dt>2018年9月21日 (金)</dt>
+<dd>
+  <ul>
+    <li>2変数関数の極限と連続性 (続)
+      <ul>
+	<li>近づけ方を変えると、全く異なる値に収束してしまうことがある例 (続)
+	  <ul>
+	    <li><a href="https://drive.google.com/file/d/1U9z6yemhlXg3L4hWnp-JwMVwNXlwUC-n/view?usp=sharing" style="text-decoration:none;">z=x<sup>2</sup>/(x<sup>2</sup>+y<sup>2</sup>) のグラフ</a>  &nbsp; (x,y)=(0,0) のとき z=0 としても 点 (0,0) で不連続 (極限値を持たない)</li>
+	    <li><a href="https://drive.google.com/file/d/1Wd7L__fxg91iTWyY4KiEM5YS-Ntb1y78/view?usp=sharing" style="text-decoration:none;">z=x<sup>3</sup>/(x<sup>2</sup>+y<sup>2</sup>) のグラフ</a>  &nbsp; (x,y)=(0,0) のとき z=0 とすると 点 (0,0) で連続 (極限値 0 を持つ) <br />
+	      &nbsp; &nbsp;(少しつままれた感じになっている部分が点 (0,0,0))</li>
+	  </ul>
+	</li>
+	<li>極限の問題へのアプローチ :「極限値を持つこと」を示すのは想像以上に難しい!!
+	  <ul>
+	    <li>Step 1. 直線 <em>y=mx</em> に沿って近づける</li>
+	    <li>Step 2. 極座標変換を用いた「極限値」の検証</li>
+	    <li>極座標変換の落とし穴: <em>r</em> を0に近づける際にθを巧く動かすと、違う値に収束することがある!!</li>
+	    <li>極座標変換により極限値が計算できる場合の絡繰り: 挾み撃ちの原理の応用</li>
+	  </ul>
+	  <span style="color:red;">※ この辺りは発展的な内容も含んでいるので、理解が追いつかなかった人も心配には及びません。</span>
+	</li>
+	<li>2変数関数の連続性の定義 &mdash; &ldquo;グラフが繋がっている&rdquo;</li>
+      </ul>
+    </li>
+    <li><a href="https://drive.google.com/file/d/1KsZf-q6YqGmlTMcVAUErsij5OACP5EcL/view?usp=sharing">参考資料1</a>  (2変数関数の極限)</li>
+    <li><a href="https://drive.google.com/file/d/1LBEWMYFBnUAOD8G8wYR1-w3-sudubIav/view?usp=sharing">演習問題1</a>  (2変数関数の極限 / 解答公開済み)</li>
+  </ul>
+  次回から <span style="color:green;">偏微分法</span> です。
+</dd>
+  
+<dt>2018年9月18日 (火)</dt>
+<dd>
+  <ul>
+    <li>イントロダクション: 「2変数関数の微分積分学とは?」
+      <ul>
+	<li>1変数関数から2変数 (多変数)関数へ ……「インプットが1つの数字 (変数) から2つの数字 (変数) へ」</li>
+	<li>2変数関数とそのグラフの例: 平面、回転放物面、気温分布
+	  <ul>
+	    <li><a href="https://drive.google.com/file/d/1V-TnkpQVhtw-hmDHC9VUMz2XPczMjt_9/view?usp=sharing" style="text-decoration:none;">関数 z=f(x,y)=x<sup>2</sup>+y<sup>2</sup> のグラフ</a> &nbsp; (回転放物面) </li>
+	  </ul>
+	</li>
+	<li>2変数関数を調べる意義: 天気予報など</li>
+    </ul></li>
+    <li>履修に関するガイダンス <a href="https://drive.google.com/file/d/1vXlHicXiA3ESa0lICiiHQsXENwCHWtLN/view?usp=sharing">ガイダンス資料</a></li>
+    <li>2変数関数の極限
+      <ul>
+	<li>2変数関数の極限の定義 &mdash; 「近づけると」=「どんな近づけ方で近づけても」</li>
+	<li>近づけ方を変えると、全く異なる値に収束してしまうことがある例</li>
+      </ul>
+    </li>
+  </ul>
+</dd>
+
+       <dt>2018年9月14日 (金)</dt>
+  <dd>
+    出張のため <span style="color:red;">休講</span>
+  </dd>
+
+       <dt>2018年9月11日 (<span style="color:red;">火</span>) <span style="color:red;">創立記念日</span></dt>
+  <dd>
+    <span style="color:red;">休校日</span>
+  </dd>
+
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+
+<p style="padding-left:25px;">
+9月 &nbsp; <span style="color:red;"><strike>11日</strike> (創立記念日)</span>, <span style="color:gray;"><strike>14日</strike></span> (出張のため休講), 18日, 22日, 25日, 28日<br />
+10月 &nbsp; <span style="color:gray;"><strike>2日</strike></span> (出張のため休講), <span style="color:gray;"><strike>5日</strike></span> (出張のため休講), 9日, 12日, 16日, 19日, 23日, 26日, 30日<br />
+11月 &nbsp; <span style="color: gray;"><strike>2日</strike></span> (旭祭準備のための休校日), <span style="color: gray;"><strike>6日</strike></span> (旭祭片付けのための休校日), 9日, 13日, 16日, 20日, <span style="color:red;"><strike>23日</strike> (勤労感謝の日)</span>, 27日, 30日<br />
+12月 &nbsp; 4日, 7日, 11日, 14日, 18日, 21日, <span style="color: gray;"><strike>25日</strike></span> (火曜授業実施日), <span style="color: gray;"><strike>28日</strike></span> (冬季休校)<br />
+1月 &nbsp; <span style="color: red;"><strike>1日</strike> (元日)</span>, <span style="color: gray;"><strike>4日</strike></span> (冬季休校), 8日, 11日, (15日, 18日)</p>
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script type="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+

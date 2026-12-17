@@ -1,0 +1,397 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2015年度 線形代数学&#8544; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2015年度 > 線形代数学&#8544;
+
+<hr>
+
+
+<h2>
+<span class="brushja">線形代数学&#8544;</span> &nbsp; <span class="brusheng">Linear Algebra &#8544;</span>
+</h2>
+
+<img src="../Arai_et_al.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Arai_et_al.jpeg" />
+
+<p>
+工学部 1年 <br />
+EJ・EH・ES 科 (木曜2限) </p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 2号館2604教室 
+</p>
+
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+<legend style="font-size:1.3em; color:red;">警告</a></legend>
+金曜1限の <span style="color:blue;">2年生再履修クラス</span> のページは <a href="linear_algebra1re.html">こちら</a> となりますので、間違えないように注意して下さい。
+</fieldset>
+
+
+
+<p>
+  講義内容 (シラバスより): <br />
+  この科目では、高校で学んだベクトルをさらに深く学んだ上で、行列について入門的事項を学ぶ。<br />
+　線形代数は、多くの理工系分野の基礎をなしている。線形代数において、幾何学的なイメージをもつことは非常に重要であるので、前半では、３次元ベクトルと空間図形とが関連する題材を扱う。行列については、２行２列の行列から始め、平面の１次変換などを通じ十分慣れ親しんでから、一般の行列へ進む。後半は、行列の応用として連立１次方程式の解法などを学習する。　
+</p>
+
+<p>
+  教科書: 新井啓介 他共著，『ベクトルと行列 &mdash;基礎から始める線形代数&mdash;』 （培風館）<br />
+  <span style="color:red;">注意</span>: 本教科書は <span style="color:red; text-decoration:underline;">4月下旬頃</span> 生協にて入荷予定となっていますので、4月中は応急措置としてテキスト該当部分を印刷して配布します。このテキスト該当部分については <span style="color:red;">本ウェブページには掲載しません</span>のでご注意下さい (初回講義で配布するので、可能な限り出席すること)。
+</p>
+
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+  <legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+今年度の『線形代数学&#8544;』の講義はすべて終了致しました。<br />
+学期末試験の採点講評および授業評価アンケートの自由解答欄へのコメントを <a href="#test">こちら</a> に置いておきます。<br />
+期末試験の答案の返却を希望する方は、UNIPA の「授業資料」のページの記載事項を良く読んだ上で、答案を取りに来て下さい。<br />
+なお、授業評価アンケートの集計結果は <a href="http://evaluation.soe.dendai.ac.jp">こちら</a> から閲覧出来ます (東京電機大学の共通パスワードが必要)。
+</fieldset>
+<!-- <fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+<legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+<ul>
+  <li>7月16日 (木) は <span style="color:red; text-decoration:underline;">休講</span> です (海外出張のため大学にもおりませんのでご注意下さい)。
+  <li>学期末考査は <span style="color:red;">7月30日 (木) 2限 2503教室</span> (特定科目考査日) にて実施予定です。詳細は <a href="linear_algebra1/announce.pdf">こちら</a> をどうぞ。</li>
+</ul>
+</fieldset>-->
+
+
+<dl class="diary" style="clear:both;">
+
+
+  <dt id="test">7月30日 (木)</dt>
+  <dd>
+    <ul>
+      <li>学期末考査 <br />
+	※ 東京電機大学 数学系列内の取り決めにより、『線形代数学&#8544;』の学期末考査の<br />
+	問題および略解は公表しないこととなっております。予めご了承下さい。
+      </li>
+      <li><a href="https://drive.google.com/file/d/1MAzFSQEGGnI7YUJWJsS_zHnedvZDRjcm/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li> 
+    </ul>
+  </dd>
+
+  
+  <dt>2015年7月16日 (木)</dt>
+  <dd>
+    <span style="color:red;">休講</span>
+  </dd>
+
+  
+  <dt>2015年7月9日 (木)</dt>
+  <dd>
+    <ul>
+      <li>レポート返却および解説</li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年7月2日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行標準形と連立一次方程式
+	<ul>
+	  <li>行列の行基本変形と行標準形 (続)
+	    <ul>
+	      <li>行標準形の存在と一意性定理の証明の概略</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1IMop2eBljWejHBUHi0ETRKdS3Rk8GSJQ/view?usp=sharing">本講義の成績評価について</a></li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年6月25日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行標準形と連立一次方程式
+	<ul>
+	  <li>行列の行基本変形と行標準形 (続)
+	    <ul>
+	      <li>基本行列と行基本変形</li>
+	      <li>基本行列の正則性</li>
+	      <li>行基本変形の応用 &#8545;: 逆行列の求め方</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+
+
+  <dt>2015年6月18日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行標準形と連立一次方程式
+	<ul>
+	  <li>行列の行基本変形と行標準形 (続)
+	    <ul>
+	      <li>行標準形の求め方: ガウルの消去法のアルゴリズム</li>
+	      <li>行基本変形の応用 &#8544;: 連立一次方程式の解法</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+      <li>参考資料3 (ガウスの消去法のアルゴリズム) </li>
+     <li>演習問題4 および 略解 (レポート問題: 7月2日 (木) 締切) </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年6月11日 (木)</dt>
+  <dd>
+    <ul>
+      <li>行列の行標準形と連立一次方程式
+	<ul>
+	  <li>ガウスの消去法 (Gaussian elimination)</li>
+	  <li>行列の行基本変形と行標準形
+	    <ul>
+	      <li>行列の行基本変形 (R1), (R2), (R3) の定義, 行基本変形の可逆性</li>
+	      <li>行標準形 (row normal form) の定義, 行標準形の判定</li>
+	      <li>すべての行列は行基本変形によって行標準形に一意的に変形できる</li>
+	    </ul>
+	  </li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2015年6月4日 (木)</dt>
+<dd>
+<ul>
+  <li>一般の行列の演算
+    <ul>
+      <li>一般の行列の定義と用語の解説</li>
+      <li>行列の演算: 足し算、スカラー倍、積</li>
+      <li><em>n</em>次正方行列の逆行列の定義</li>
+    </ul>
+  </li>
+</ul>
+</dd>
+
+  
+<dt>2015年5月28日 (木)</dt>
+<dd>
+<ul>
+  <li>逆変換と逆行列
+    <ul>
+      <li>恒等変換の定義とその性質</li>
+      <li>恒等変換の行列表示: 単位行列</li>
+      <li>逆変換の定義</li>
+      <li>逆変換は常に存在するとは限らない: x軸への正射影を例に</li>
+      <li>逆変換の行列表示: 逆行列</li>
+      <li>逆行列が存在するための条件: 行列式が0にならない</li>
+      <li>2次正方行列の逆行列</li>
+    </ul>
+  </li>
+  <li>演習問題3 および 略解 (レポート問題: 6/25 (木) 締切)</li>
+</ul>
+※ レポート (問題演習2) の締切を 6月4日に延長しました。
+</dd>
+
+  
+<dt>2015年5月21日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの線形変換と行列 (続)
+    <ul>
+      <li>平面ベクトルの線形変換 (続)
+	<ul>
+	  <li>線形変換の行列表示の計算法</li>
+	  <li>問題演習</li>
+	</ul>
+      </li>
+      <li>行列の演算と線形変換
+	<ul>
+	  <li>行列の和、スカラー倍、積の定義 &mdash; 線形変換との対応を重視して</li>
+	  <li>行列の積の問題演習</li>
+	  <li>「行列の積」と「線形変換の合成」の対応</li>
+	</ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+※ レポート問題を返却するのを忘れました。すみません。<br />
+次回講義時に返却致します。
+</dd>
+
+  
+<dt>2015年5月14日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの線形変換と行列
+    <ul>
+      <li>平面ベクトルの線形変換
+	<ul>
+	  <li>線形変換の定義 &mdash; 特に「線形性」に注目して</li>
+	  <li>線形変換の例: 回転変換、鏡映変換</li></ul>
+      <li>線形変換の行列表示
+	<ul>
+	  <li>線形変換でうつる先は <em>e<sub>x</sub>, e<sub>y</sub></em> のうつる先で決まる (!)</li>
+	  <li>回転変換の計算と回転行列</li>
+	  <li>線形変換と (2次正方) 行列との対応について</li>
+	</ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</dd>
+
+  
+<dt>2015年5月7日 (木)</dt>
+<dd>
+<ul>
+  <li>空間図形とベクトル (続)
+    <ul>
+      <li>平面のベクトル方程式
+	<ul>
+	  <li>平面を定めるデータ: 「通る1点」と「平面上の (平行でない) 2ベクトル」または 「法線ベクトル」</li>
+	  <li>平面のベクトル方程式 &#8544; &mdash; 「通る1点」と「平面上の (平行でない) 2ベクトル」がデータのとき</li>
+	  <li>平面のベクトル方程式 &#8545; &mdash; 「通る1点」と「法線ベクトル」がデータのとき</li>
+	  <li>問題演習: 3点を通る平面の方程式 (2通りの求め方)</li>
+	</ul>
+      </li>
+    </ul>
+  </li>
+  <li>演習問題2 および 略解 (レポート問題: 5/28 (木) 締め切り)</li>
+</ul>
+</dd>
+
+  
+<dt>2015年4月30日 (木)</dt>
+<dd>
+<ul>
+  <li>空間ベクトルと3次行列式
+    <ul>
+      <li>平行六面体の体積とスカラー三重積 (復習)</li>
+      <li>3次行列式の定義: 「3次行列式=スカラー三重積」</li>
+      <li>平行六面体の体積公式の証明</li>
+      <li>3次行列式の符号の意味: 右手系か左手系か？</li>
+      <li>問題演習</li>
+      <li>3次行列式の計算法: サラスの公式</li>
+    </ul></li>
+  <li>空間図形とベクトル
+    <ul>
+      <li>直線のベクトル方程式
+	<ul>
+	  <li>直線を特徴付ける情報: 方向ベクトルと通る1点</li>
+	  <li>直線のベクトル方程式の立て方</li>
+	  <li>直線のパラメータ表示、直線の方程式</li>
+	</ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+</dd>
+
+  
+<dt>2015年4月23日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの外積 
+    <ul>
+      <li>空間ベクトルの外積の定義</li>
+      <li>ベクトルの外積の性質: 外積の歪対称性、(双)線形性 <br />
+      参考資料2 (外積の分配法則について)</li>
+      <li>外積の成分表示: 双線形性を用いて</li>
+      <li>外積の計算演習</li>
+    </ul>
+  </li>
+  <li>空間ベクトルと3次行列式
+    <ul>
+      <li>3つの空間ベクトルが張る平行六面体の定義</li>
+      <li>平行六面体の体積とスカラー三重積 (詳細は次回)</li>
+    </ul>
+  </li>
+  <li>演習問題1 および 略解 (レポート問題: 5/7 (木) 締め切り)</li>
+</ul>
+</dd>
+
+  
+<dt>2015年4月16日 (木)</dt>
+<dd>
+<ul>
+  <li>ベクトルの内積 (続)
+    <ul>
+      <li>ベクトルの張る平行四辺形の面積公式</li>
+  </ul></li>
+  <li>平面ベクトルと2次行列式
+    <ul>
+      <li>平面ベクトルの成分表示と平行四辺形の面積</li>
+      <li>2次行列式の定義</li>
+      <li>2次行列式の符号の意味 &mdash; ベクトルの位置関係</li>
+    </ul>
+  </li>
+</ul>
+</dd>
+  
+<dt>2015年4月9日 (木)</dt>
+<dd>
+<ul>
+  <li>ガイダンス: この講義で扱うこと &mdash; 「ベクトルとその変換の幾何学」 &nbsp; <a href="https://drive.google.com/file/d/1LxFed3Vw9z9pJt9_83rpocrM4PCYiWDX/view?usp=sharing">配布資料</a></li>
+  <li>ベクトルの内積
+    <ul>
+      <li>空間ベクトルの成分表示
+	<ul>
+	  <li>空間ベクトルの成分表示 (復習)</li>
+	  <li>標準基底 <em>e<sub>x</sub>, e<sub>y</sub>, e<sub>z</sub></em> と成分表示の関係</li>
+      </ul></li>
+      <li>内積の定義と性質
+	<ul>
+	  <li>内積の定義 (復習) &mdash; 特に「正射影の大きさ」との関係について</li>
+	  <li>内積の性質 &mdash; 特に(双)線形性を中心に, &nbsp; 参考資料1 (内積の分配法則について)</li>
+	  <li>ベクトルの成分表示と内積 &mdash; 内積の「線形性」の応用として</li>
+      </ul></li>
+    </ul></li></ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">1EK・1EF科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 9日, 16日, 23日, 30日 <br />
+5月 &nbsp; 7日, 14日, 21日, 28日 <br />
+6月 &nbsp; 4日, 11日, 18日, 25日<br />
+7月 &nbsp; 2日, 9日, 16日, (23日)</p>
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2015年8月24日
+</div>
+
+</body>
+
+</html>
+
+

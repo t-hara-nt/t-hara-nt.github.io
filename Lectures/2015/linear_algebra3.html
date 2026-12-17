@@ -1,0 +1,366 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-2022-jp">
+<link rel="stylesheet" href="../linear_algebra.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2015年度 線形代数学&#8546; (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2015年度 > 線形代数学&#8546; 
+
+<hr>
+
+
+<h2>
+<span class="brushja">線形代数学&#8546; </span> &nbsp; <span class="brusheng">Linear Algebra &#8546; </span>
+</h2>
+
+<img src="../Miyake.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Miyake.jpeg" />
+
+<p>
+工学部・未来科学部2年 <br />
+FI科以外の全学科 (月曜5限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+場所: 2号館2505教室 
+</p>
+
+<p>
+  講義内容 (シラバスより): <br />
+　「行列の標準形」の理論とは、ベクトル空間の基底を巧く取り替えて行列 (線形変換) をなるべく簡潔な形で表す理論であり、実用上も非常に重要な理論である。<br />
+　本講義では計量ベクトル空間及び行列の標準形の理論の基礎事項について解説する。最初にベクトル空間の内積及び正規直交基底の概念について学び、続いてどの様な正方行列が対角化可能であるかについて、ベクトル空間の内積と関連付けながら解説する。応用として、２次形式や２次曲線、2次曲面の分類などを取り上げる。 　
+</p>
+
+<p>
+  教科書: 三宅敏恒著 『入門線形代数』, 『線形代数 &mdash;初歩からジョルダン標準形へ』 <br />
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+  このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+
+  <fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+  <legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+今年度の『線形代数学&#8546;』の講義はすべて終了致しました。<br />
+学期末試験の採点講評および授業評価アンケートの自由解答欄へのコメントを <a href="#test">こちら</a> に置いておきます。<br />
+期末試験の答案の返却を希望する方は、UNIPA の「授業資料」のページの記載事項を良く読んだ上で、答案を取りに来て下さい。<br />
+なお、授業評価アンケートの集計結果は <a href="http://evaluation.soe.dendai.ac.jp">こちら</a> から閲覧出来ます (東京電機大学の共通パスワードが必要)。
+</fieldset>
+<!--
+<fieldset style="margin:20px 150px 30px 50px;  border-color:red; background-color:lavender;">
+<legend style="font-size:1.3em; color:red;">お知らせ</a></legend>
+<ul>
+  <li>7月13日 (月) は <span style="color:red; text-decoration:underline;">休講</span> です。 (海外出張のため大学にもおりません。注意して下さい)。
+  <li>学期末考査は <span style="color:red;">7月20日 (月) 5限 2505教室</span> (いつもの教室) で実施する予定です。詳細は <a href="linear_algebra3/announce.pdf">こちら</a> をどうぞ。</li>
+</ul>
+</fieldset>-->
+
+
+<dl class="diary" style="clear:both;">
+
+  <dt id="test">2015年7月20日 (月)</dt>
+  <dd>
+    <ul>
+      <li>学力考査
+	<ul>
+	  <li>学期末考査 &nbsp;<a href="https://drive.google.com/file/d/1pKRc2gK4rCpXs2dAM-DXLDOsiwRny6LP/view?usp=sharing">問題</a> &nbsp; <a href="https://drive.google.com/file/d/1m1ySA0UIpkyHvN5ruT4eORRWeOEcdpvi/view?usp=sharing">略解</a>
+	    <ul>
+	      <li> 試験中に訂正した問題文の誤植 (第5問 &#8545; (2)) については赤字で修正しておきました。</li>
+	      <li> 第4問 (1) の略解が全然違っていました。申し訳ございません。赤字で修正しておきました。<br />
+		勿論評点は正答の方で付けますのでご安心下さい。</li></ul>
+	    </li>
+	  <li> <a href="https://drive.google.com/file/d/1v7KfwJVTAwlq77-PtJEQfsncovfTFW3r/view?usp=sharing">採点講評およびアンケートの自由解答欄へのコメント</a></li>
+	</ul>
+      </li>
+    </ul>
+  </dd>
+  
+  
+  <dt>2015年7月6日 (月)</dt>
+    <dd>
+    <ul>
+      <li>2次形式 (続)
+	<ul>
+	  <li>2次曲線・2次曲面の分類 (続)</li>
+	</ul>
+      </li>
+      <li>ジョルダン標準形について
+	<ul>
+	  <li>2次正方行列のジョルダン標準形 &mdash; 対角化不可能な行列の &ldquo;標準形&rdquo;</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1QMytbxtiFoPW1od68eAUqiLwKXSQnGrz/view?usp=sharing">本講義の成績評価について</a></li>
+      <li>参考資料3 (2次曲線・2次曲面の分類)</li>
+      <li>参考資料4 (2次・3次正方行列のジョルダン標準形の求め方について)</li>
+      <li>確認問題13 および 略解 </li>
+    </ul>
+  </dd>
+
+  
+  <dt>2015年6月29日 (月)</dt>
+    <dd>
+    <ul>
+      <li>2次形式 (続)
+	<ul>
+	  <li>シルヴェスターの慣性法則 (続)</li>
+	  <li>2次形式の符号</li>
+	  <li>2次曲線・2次曲面の分類</li>
+	</ul>
+      </li>
+      <li>参考資料2</li>
+      <li>確認問題12 および 略解</li>
+    </ul>
+  </dd>
+
+    <dt>2015年6月29日 (月)</dt>
+    <dd>
+    <ul>
+      <li>2次形式 (続)
+	<ul>
+	  <li>シルヴェスターの慣性法則 (続)</li>
+	  <li>2次形式の符号</li>
+	  <li>2次曲線・2次曲面の分類</li>
+	</ul>
+      </li>
+      <li>参考資料2</li>
+      <li>確認問題12 および 略解 </li>
+    </ul>
+  </dd>
+
+  
+    <dt>2015年6月22日 (月)</dt>
+    <dd>
+    <ul>
+      <li>2次形式 (続)
+	<ul>
+	  <li>直交変数変換による2次形式の対角化 (続) </li>
+	  <li>2次形式の標準形 </li>
+	  <li>2次形式の標準形の求め方: 直交変数変換の利用と平方完成による方法 (ラグランジェの方法)</li>
+	  <li>シルヴェスターの慣性法則</li>
+	</ul>
+      </li>
+      <li>確認問題11 および 略解<br />
+	※ いくつか酷い誤植がありました。申し訳ありません。ウェブ掲載版は赤字で訂正してあります。</li>
+    </ul>
+  </dd>
+
+  <dt>2015年6月15日 (月)</dt>
+    <dd>
+    <ul>
+      <li>対称行列の対角化 (続)
+	<ul>
+	  <li>対称行列が直交行列で対角化されることの証明</li>
+      </ul></li>
+      <li>2次形式
+	<ul>
+	  <li>2次形式の定義</li>
+	  <li>2次形式に対応する対称行列</li>
+	  <li>直交変数変換による2次形式の対角化</li>
+	</ul>
+      </li>
+      <li>確認問題10 および 略解</li>
+    </ul>
+  </dd>
+
+  <dt>2015年6月8日 (月)</dt>
+  <dd>
+    <ul>
+      <li>対称行列の対角化 (続)
+	<ul>
+	  <li>固有多項式が重解を持つ場合の例: グラム-シュミットの正規直交化法の利用</li>
+	  <li>対称行列の異なる固有値に関する固有ベクトルは直交する</li>
+	  <li>対称行列の固有値は全て実数</li>
+      </ul></li>
+      <li>確認問題9 および 略解</li>
+    </ul>
+  </dd>
+
+  <dt>2015年6月1日 (月)</dt>
+  <dd>
+    <ul>
+      <li>行列の対角化 (続)
+	<ul>
+	  <li>行列の対角化可能性: 「重複度の分だけ線形独立な固有ベクトルが必要」</li>
+      </ul></li>
+      <li>対称行列の対角化
+	<ul>
+	  <li>対角行列の定義</li>
+	  <li>対角行列の対角化: 「対角行列は直交行列によって対角化出来る」</li>
+	  <li>2次正方行列のときの実例</li>
+      </ul></li>
+      <li>参考資料: 行列の対角化可能性について</li>
+      <li>確認問題8 および 略解</li>
+    </ul>
+  </dd>
+
+
+<dl class="diary" style="clear:both;">
+  <dt>2015年5月25日 (月)</dt>
+  <dd>
+    <ul>
+      <li>行列の対角化
+	<ul>
+	  <li>固有値と固有ベクトル
+	    <ul>
+	      <li>固有値、固有ベクトルの定義</li>
+	      <li>固有値の求め方: 特性多項式</li>
+	      <li>固有ベクトルの求め方: 連立一次方程式の解を求める</li>
+	  </ul></li>
+	  <li>行列の対角化
+	    <ul>
+	      <li>固有値、固有ベクトルと行列の対角化</li>
+	  </ul></li>
+      </ul></li>
+      <li>確認問題7および略解</li>
+    </ul>
+  </dd>
+
+  <dt>2015年5月18日 (月)</dt>
+  <dd>
+    <ul>
+      <li>直交変換と直交行列
+	<ul>
+	  <li>直交変換の定義 &mdash; 内積との両立性</li>
+	  <li>直交変換の例: 平面ベクトルの回転変換</li>
+	  <li>正規直交基底の直交変換での像は正規直交基底</li>
+	  <li>直交変換の正則性、逆変換も直交変換となること</li>
+	  <li>直交変換の行列表示と直交行列</li>
+      </ul></li>
+      <li>確認問題6および略解</li>
+    </ul>
+  </dd>
+  
+  <dt>2015年5月11日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ベクトルの内積と正規直交基底 (続)
+	<ul>
+	  <li>正規直交基底 (復習)</li>
+	  <li>正規直交基底の &ldquo;作り方&rdquo; &mdash; 平面ベクトル、空間ベクトルの場合</li>
+	  <li>グラム-シュミットの正規直交化法 &mdash; 与えられた基底から正規直交基底を構成するアルゴリズム</li>
+	  <li> 問題演習 &nbsp; 補足プリント1 (例題の略解)</li>
+      </ul></li>
+      <li>確認問題5および略解</li>
+    </ul>
+  </dd>
+  
+  <dt>2015年4月27日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ベクトルの内積と正規直交基底
+	<ul>
+	  <li>数ベクトルの内積
+	    <ul>
+	      <li>数ベクトルの内積の定義</li>
+	      <li>数ベクトルの大きさ (ノルム)、直交性の定義</li>
+	      <li>数ベクトルの内積の性質: 交換法則, 双線形性</li>
+	      <li>コーシー-シュワルツの不等式と三角不等式、及びその証明</li>
+	  </ul></li>
+	  <li>正規直交基底
+	    <ul>
+	      <li>正規直交基底の定義</li>
+	      <li>正規直交基底の例: 標準基底、平面の「回転行列」、平面ベクトルの基底から正規直交基底を作る方法</li>
+	    </ul>
+	  </li>
+      </ul></li>
+      <li>確認問題4および略解 (自習課題: 5/11の講義時に任意提出)</li>
+    </ul>
+  </dd>
+
+  <dt>2015年4月20日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ベクトルの線形独立性と数ベクトル空間の基底 (続)
+	<ul>
+	  <li>線形変換の行列表示と基底の取り替え (続)
+	    <ul>
+	      <li>基底に関する線形変換の行列表示 (または表現行列) の定義 (復習)</li>
+	      <li>線形変換の行列表示の例: 標準基底の場合</li>
+	      <li>線形変換の行列表示とベクトルの成分表示の関係</li>
+	      <li>基底の取り替えと線形変換の行列表示</li>
+	      <li>「行列の標準形の理論」=「基底を巧く取り替えて線形変換の行列表示をなるべく単純にすることを目指す理論」</li>
+	  </ul></li>
+      </ul></li>
+      <li>確認問題3および略解 </li>
+    </ul>
+  </dd>
+
+<dt>2015年4月13日 (月)</dt>
+<dd>
+  <ul>
+    <li>ベクトルの線形独立性と数ベクトル空間の基底 (続)
+      <ul>
+	<li>基底の変換行列
+	  <ul>
+	    <li>基底の変換行列の定義</li>
+	    <li>基底の変換行列の計算方法と例</li>
+	    <li>異なる基底に関するベクトルの成分表示の間の関係</li>
+	</ul></li>
+	<li>線形変換の行列表示と基底の取り替え
+	  <ul>
+	    <li><span style="font-weight:bold">R</span><sup>n</sup> の線形変換の定義</li>
+	    <li>基底に関する線形変換の行列表示 (または表現行列) の定義</li>
+	</ul></li>
+    </ul></li>
+    <li>確認問題2および略解</li>
+  </ul>
+</dd>
+
+<dt>2015年4月6日 (月)</dt>
+<dd>
+  <ul>
+    <li>講義についてのガイダンス <a href="https://drive.google.com/file/d/1G5fTI21Hvydg9ifrSHZto03PSiMKNH2C/view?usp=sharing">配布資料</a></li>
+    <li>ベクトルの線形独立性と数ベクトル空間の基底
+      <ul>
+	<li>ベクトルの線形独立性の定義 </li>
+	<li><span style="font-weight:bold">R</span><sup>2</sup> の場合の線形独立性・線形従属性 &nbsp; &mdash; 「《番地割り》の存在と一意性」の観点から</li>
+	<li>ベクトルの線形独立性と行列の階数の関係 (復習)</li>
+	<li>数ベクトル空間の基底の定義</li>
+	<li>基底の例: 標準基底</li>
+	<li>ベクトルが基底の線形結合として一意的に表されること</li>
+    </ul></li>
+    <li>確認問題1および略解</li>
+  </ul>
+</dd>
+</dl>
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+<p style="padding-left:15px;">
+<span class="month">2年全学科</span> &nbsp; (UNIPA も参照のこと) </p>
+<p style="padding-left:25px;">
+4月 &nbsp; 6日, 13日, 20日, 27日 <br />
+5月 &nbsp; <span style="color:gray;"><strike>4日</strike></span> (みどりの日), 11日, 18日, 25日 <br />
+6月 &nbsp; 1日, 8日, 15日, 22日, 29日<br />
+7月 &nbsp; 6日, 13日, <span style="color:red;">20日</span> (海の日/授業実施日), (27日)</p>
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: 2015年8月24日
+</div>
+
+</body>
+
+</html>
+
+
