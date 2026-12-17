@@ -1,0 +1,18 @@
+@charset "iso-8859-1";
+
+/* fonts */
+@font-face{font-family:'Gabrielle'; src:url('../font/Gabrielle.eot')}
+@font-face{font-family:'Gabrielle'; src:url('../font/Gabrielle.ttf') format("truetype");}
+@font-face{font-family:'Kouzan'; src:url('../font/KouzanMouhituFonteot.eot');}
+@font-face{font-family:'Kouzan'; src:url('../font/KouzanMouhituFontOTF.otf') format('opentype'); src:url('../font/KouzanMouhituFontTTF.ttf') format('truetype');}
+.brushja{font-family:'Kouzan','魚石行書','祥南行書体',cursive;}
+.brusheng{font-family:'Gabrielle',cursive;}
+
+/* background */
+body{background: url(homological_algebra.jpeg) repeat-y 10px 0px; 
+margin: 15px 50px 15px 165px;}
+hr{width:90%; margin-left:0px;}
+
+/* footer */
+#footer{margin:0; padding:0; font-size: 80%;}
+
