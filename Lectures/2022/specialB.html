@@ -1,0 +1,545 @@
+<!DOCUTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Language" content="ja">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" href="../specialB.css" type="text/css">
+<link rel="stylesheet" href="../../css/decoration_lectures.css" type="text/css">
+<script type="text/javascript" src="../../js/copyright.js" charset="utf-8"></script>
+<title>
+2022年度 数学特別講義B (原)
+</title>
+</head>
+<body>
+
+<a href="../../index.html"> トップページ </a> > <a href="../../lectures.html">講義</a> > 2022年度 > 数学特別講義B
+
+<hr>
+
+
+<h2>
+<span class="brushja">数学特別講義B</span> &nbsp; <span class="brusheng">Special Lecture on Mathematics B</span>
+</h2>
+
+<img src="../Ariki.jpeg" style="padding:0px 30px; height:300px; float:right;" alt="Ariki.jpeg" />
+
+<p>津田塾大学学芸学部 数学科 3年 (月曜1限)</p>
+
+<p>
+担当: 原 隆 
+</p>
+
+<p>
+  場所: 南校舎 S109教室
+</p>
+
+<p>
+  講義内容: <br />
+  『線形代数学&#8544;, &#8545; (演習付)』の続論としてジョルダン標準形の理論について解説した後、加群の理論の基礎的な内容 (特に単因子論) について講義する。凡その予定は以下の通り:
+  <ul style="list-style-type:none;">
+    <li>第1ターム: ジョルダン標準形 (広義固有空間分解を用いた幾何的方法)</li>
+    <li>第3ターム: 加群の定義と基礎的な性質、単因子論</li>
+    <li>第4ターム: 単因子論の応用 (有限生成アーベル群の構造定理, ジョルダン標準形再訪)</li>
+</ul>
+</p>
+
+<p>
+  教科書: 特定のテキストは指定しない。参考資料のプリントを配布する予定。<br />
+  参考書: 有木進著『加群からはじめる代数学入門 &mdash;線形代数学から抽象代数学へ』日本評論社 (第3ターム以降)  <br />
+  なお、『線形代数学&#8544;, &#8545; (演習付)』のテキスト (三宅敏恒『線形代数学&mdash;初歩からジョルダン標準形へ』培風館; 第1ターム) および『代数入門』『代数学』のテキスト (松坂和夫『代数系入門』岩波書店; 第3ターム以降) でも本講義の内容は扱われているので、必要に応じて参照のこと。 
+</p>
+
+<p style="margin-top:2em; text-indent:1em;">
+このページには主に講義のメモ (個人的な備忘録に近いです) 及び配布物等を掲載してゆく予定です。
+</p>
+
+<!-- <h4><span>授業アンケート実施結果</span></h4>
+<ul style="list-style-type:none;">
+  <li style="margin: 0.3em 0em;"><span style="color:teal;">第1ターム</span> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1bdCcVwC3yW9oOT2ms7qtPiwEqcIlGw3H/view?usp=sharing">授業アンケート集計結果</a> &nbsp; <a href="https://drive.google.com/file/d/12I6xwrp9eFv0InypzX6f5jwaiW0xC-KS/view?usp=sharing">学期末レポート講評等</a></li>
+    <li style="margin: 0.3em 0em;"><span style="color:teal;">第3ターム</span> &nbsp; &nbsp; <a href="https://drive.google.com/file/d/1Hee8G1ix-amm59iTU4llYcQ00--3ZEin/view?usp=sharing">授業アンケート集計結果</a> <a href="https://drive.google.com/file/d/18Y_jPygBvIIBQgfC_3K58gmzLI80aiG-/view?usp=sharing">学期末レポート講評等</a></li>
+</ul>-->
+
+
+<h4><span>お知らせ / 更新履歴</span></h4>
+
+<!--<div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:50px; padding:10px 5px 10px 20px; border-color:red; border-radius:10px; width:300px; box-shadow:5px 5px 5px #AAA;"><span style="color:green; text-decoration:underline;">2016年11月30日 (月)</span> は <span style="color:red;">休講</span> です</div>-->
+
+<ul style="list-style-type:none;">
+  <!--  <div style="border-style: solid; border-width:2px; margin-top:30px; margin-bottom:10px; padding:10px 5px 10px 20px; border-color:green; border-radius:10px; width:850px; box-shadow:5px 5px 5px #AAA;">期末試験は <span style="color:green;">2017年1月16日 (月)</span> (新年最初の講義時) 実施予定です。詳細は 12月5日配布の資料を参照のこと。</div>
+
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">7月4日</span>
+        &nbsp; 6月29日の講義内容を更新しました。第1タームの講義はこれですべて終了です。レポート頑張って<em>!!</em></li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月24日</span>
+        &nbsp; 6月22日の講義内容を更新しました。第1ターム学期末レポート・成績評価についての告知をしました (講義内容の一番上)。参考資料8を公開しました (予習用)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月18日</span>
+        &nbsp; 6月15日の講義内容を更新しました。参考資料7を公開しました (予習用; 解答はしばしお待ちください)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月12日</span>
+        &nbsp; 6月8日の講義内容を更新しました。参考資料6を公開しました (予習用; 解答はしばしお待ちください)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月1日</span>
+        &nbsp; 6月1日の講義内容を更新しました。参考資料5を公開しました (予習用)。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月25日</span>
+        &nbsp; 5月25日の講義内容を更新しました。参考資料4を公開しました (予習用)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月20日</span>
+        &nbsp; 参考資料3を公開しました (予習用)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月14日</span>
+        &nbsp; 6月14日の講義内容を更新しました。第1タームの講義はこれで終了です。学期末レポート頑張ってください<em>!!</em></li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月7日</span>
+      &nbsp; 6月7日の講義内容を更新しました。</li>-->
+          <li style="margin: 0.3em 0em;"><span style="color:limegreen;">12月26日</span> &nbsp; 第4タームの講義の参考資料をアップロードしました。遅くなってすみません。解答は順次アップロードします．</li>
+            <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月18日</span>
+      &nbsp; 10月17日の講義内容を更新しました。来週 (10月24日) は <span style="color:red;">休校日</span> ですのでご注意ください<em>!!</em></li>
+        <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月10日</span>
+      &nbsp; 10月10日の講義内容を更新しました。</li>
+        <li style="margin: 0.3em 0em;"><span style="color:limegreen;">10月3日</span>
+      &nbsp; 10月3日の講義内容を更新しました。</li>
+        <li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月26日</span>
+      &nbsp; 9月26日の講義内容を更新しました。</li>
+        <li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月19日</span>
+      &nbsp; 9月19日の講義内容を更新しました。</li>
+        <li style="margin: 0.3em 0em;"><span style="color:limegreen;">9月5日</span>
+      &nbsp; 9月5日の講義内容を更新しました。なお、9月12日 (月) は <span style="color:red;">休講</span> です。</li>
+      <li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月29日</span> &nbsp; 第3タームの講義の参考資料をアップロードしました。なお、第3タームの初回の講義は <span style="color:teal;">9月5日 (月)</span> の予定です。
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">8月17日</span>
+        &nbsp; 第1ターム学期末考査の採点講評および授業アンケートへのコメントを公開しました (第1ターム最終更新です)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月20日</span>
+        &nbsp; 第1ターム学期末考査の問題・略解を公開しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">6月6日</span>
+        &nbsp; 6月6日の講義内容を更新しました (電車遅延で開始が遅れてしまいすみません m(_ _)m)。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月30日</span>
+        &nbsp; 5月30日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月23日</span>
+        &nbsp; 5月23日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月16日</span>
+        &nbsp; 5月16日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月9日</span>
+        &nbsp; 5月9日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">5月2日</span>
+        &nbsp; 5月2日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月25日</span>
+        &nbsp; 4月25日の講義内容を更新しました。</li>
+    <li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月18日</span>
+      &nbsp; 4月18日の講義内容を更新しました。</li>
+  <li style="margin: 0.3em 0em;"><span style="color:limegreen;">4月11日</span> &nbsp; 第1タームの講義の参考資料をアップロードしました。</li>
+    <li>初回の講義は <span style="color:teal;">4月18日 (月)</span> の予定です。
+</ul>
+
+
+<h4><span>参考資料一覧</span></h4>
+<ul style="margin-left:1em;">
+    <li><a
+            href="https://drive.google.com/file/d/16PfLF157S1lCkJJvLPAE4WveH4sgt 7H1/view?usp=sharing">
+        ガイダンス資料</a> &nbsp;
+      (<span style="color:red;">予め読んでおくこと<em>!!</em></span>&thinsp;)</li></ul>
+
+<p><span class="month">第4ターム</span></p>
+
+<ol style="margin-left:2em;">
+    <li><a href="https://drive.google.com/file/d/1nVXvDZIdWI-gV58ER0EqyPq534wP-QTR/view?usp=share_link">参考資料1</a> <a href="">演習問題解答</a> (単項イデアル整域上の有限生成加群の構造定理) </li>
+    <li><a href="https://drive.google.com/file/d/1HsKZqJO-SGwrSU7mpqXX0NWK2AXr45Jr/view?usp=share_link">参考資料2</a> <a href="">演習問題解答</a> (単項イデアル整域上の有限生成加群の構造定理の証明)</li>
+    <li><a href="https://drive.google.com/file/d/1OL2RtEkRc3WAR3mi0crFqvl9j_ifQw3d/view?usp=share_link">参考資料3</a> <a href="">演習問題解答</a> (正方行列のフロベニウス標準形)</li>
+    <li><a href="https://drive.google.com/file/d/15vd2c0grix5JgYhZu8G8AD-0xiSuJRci/view?usp=share_link">参考資料4</a> <a href="">演習問題解答</a> (単因子論とジョルダン標準形)</li>
+</ol>
+
+<p><span class="month">第3ターム</span></p>
+
+<ol style="margin-left:2em;">
+    <li><a href="https://drive.google.com/file/d/1Da3iaKF51mXy6sz9ohfO7y3POKu4qocO/view?usp=sharing">参考資料1</a> <a href="https://drive.google.com/file/d/1qn0np9IcI7EC-POJrMUzMadxbFWcMrcX/view?usp=sharing">演習問題解答</a> (ユークリッド整域とその性質，一般化ユークリッドの互除法) </li>
+    <li><a href="https://drive.google.com/file/d/1qVl9tu5E6ioUrkfqU-oiNQe81UMpj5hL/view?usp=sharing">参考資料2</a> <a href="https://drive.google.com/file/d/1yWDUKt9QUxExrZ3UwUo6XuthV58yozwt/view?usp=sharing">演習問題解答</a> (環のイデアルと剰余環，中国式剰余定理)</li>
+    <li><a href="https://drive.google.com/file/d/1N_1TpWJFV3nOinp1beATAvvLgRKShuu2/view?usp=sharing">参考資料3</a> <a href="https://drive.google.com/file/d/1uGbVE2HPgug1EtjbpfDlgsmeE4gVsIvt/view?usp=sharing">演習問題解答</a> (環上の加群と準同型写像，準同型定理)</li>
+    <li><a href="https://drive.google.com/file/d/17OzbDSUN9fAX1C1Ni73YFqAFTw4vXNUz/view?usp=sharing">参考資料4</a> <a href="https://drive.google.com/file/d/1WfPyDQAs4hhmqkHI4BlFNPHnZymNjiJI/view?usp=sharing">演習問題解答</a> (単因子論の基本定理，整数係数行列のスミス標準形)</li>
+    <li><a href="https://drive.google.com/file/d/15Xy-AFPiNg6O7RRdyKrDQB6siPs_ac3I/view?usp=sharing">参考資料5</a> <a href="https://drive.google.com/file/d/1hOryBUolKrm670-nilhyuQd_HmuTKSxy/view?usp=sharing">演習問題解答</a> (多項式係数行列のスミス標準形)</li>
+    <li><a href="https://drive.google.com/file/d/1jDMPaaCKex_y5VLP-Hm-MyqGxEF9WSFw/view?usp=sharing">参考資料6</a> <a href="https://drive.google.com/file/d/1JHgsISrD7T6NsVbEzQU4WnLUKaDxfii9/view?usp=sharing">演習問題解答</a> (基本行列と基本変形，自由加群の間の準同型写像の核・余核)</li>
+    <li><a href="https://drive.google.com/file/d/1BGHlZskpp7OUHAXaIQferrIgB00_mpuQ/view?usp=sharing">参考資料7</a> <a href="https://drive.google.com/file/d/1vLgE2U7WBkfmfafQSRQcLtDGgdNe1Udz/view?usp=sharing">演習問題解答</a> (行列式因子と単因子)</li>
+    <li><a href="https://drive.google.com/file/d/1wxK9-rWbyR-0mM7_ZdwXf01btEflcge7/view?usp=sharing">参考資料8</a>  (単因子論の基本定理の証明: 係数環がユークリッド整域の場合)  &nbsp; <span style="color:red;">試験範囲外</span></li>
+      <li><a href="https://drive.google.com/file/d/17_Z0REZdhzVqKit5EmF0tBCCVaBgSfvO/view?usp=sharing">参考資料8<sup>+</sup></a>  (単因子論の基本定理の証明: 係数環が一般の単項イデアル整域の場合) &nbsp; <span style="color:red;">試験範囲外</span></li>
+</ol>
+
+<p><span class="month">第1ターム</span></p>
+
+<ol style="margin-left:2em;">
+    <li><a href="https://drive.google.com/file/d/12vhAxasvXI01gQsfSakOZKwANqEr5bps/view?usp=sharing">参考資料1</a> <a href="https://drive.google.com/file/d/1U8DuNXV5wR-nB_E3qRoEvJ1vbi2EA40j/view?usp=sharing">演習問題解答</a> (正方行列の対角化可能性&#8544;) </li>
+    <li><a href="https://drive.google.com/file/d/18qV-o0e8qM6V3uGUQz5fOJEzhusyH9gl/view?usp=sharing">参考資料2</a> <a href="https://drive.google.com/file/d/1HJETOmpelXfKTkW_j1rZs-1Lvezoy4z5/view?usp=sharing">演習問題解答</a> (正方行列の対角化可能性&#8545;)</li>
+    <li><a href="https://drive.google.com/file/d/1qotRyq-HiqWFdhsZWVsfGKYNjd4p3OXQ/view?usp=sharing">参考資料3</a> <a href="https://drive.google.com/file/d/1Pir75M8THvYN0pTqAgLo-kcvM66ty5R4/view?usp=sharing">演習問題解答</a> (ケーリー&ndash;ハミルトンの定理と最小多項式)</li>
+    <li><a href="https://drive.google.com/file/d/1GRsrib5nlZ_3qpOaXq_dDYprC___btOe/view?usp=sharing">参考資料4</a> <a href="https://drive.google.com/file/d/1BXHSc2skAw-NL4EtrwzER3Ya19jJjfKf/view?usp=sharing">演習問題解答</a> (ベクトル空間の直和と広義固有空間分解&#8544;)</li>
+    <li><a href="https://drive.google.com/file/d/1d5EuPv9xWJIwYhMDluZpZVANoP9sVO0f/view?usp=sharing">参考資料5</a> <a href="https://drive.google.com/file/d/1Bp2mzs-d1IhmZetjpeym9DBfawQ4kOuU/view?usp=sharing">演習問題解答</a> (広義固有空間分解&#8545;)</li>
+    <li><a href="https://drive.google.com/file/d/1aF4dfoVXHkWOyjiW9H9nl_lDUhk-ncNI/view?usp=sharing">参考資料6</a> <a href="https://drive.google.com/file/d/1QmiqiM9eSVGv1APtgtkAphUKJtnCwNf4/view?usp=sharing">演習問題解答</a> (羃零行列の標準形)</li>
+    <li><a href="https://drive.google.com/file/d/1Qg4wM2R5w1-6CzQr3JOgdcEPu1TCOQUK/view?usp=sharing">参考資料7</a> <a href="https://drive.google.com/file/d/1guiRQZR_F832Jv5zpSMRDRcnk49OssF7/view?usp=sharing">演習問題解答</a> (正方行列の加法的ジョルダン分解)</li>
+    <li><a href="https://drive.google.com/file/d/1NJlTfshxoIC0eptEr762_Y2PzDPronS3/view?usp=sharing">参考資料8</a> <a href="https://drive.google.com/file/d/1DXzPGzmFpgURfYlcW0nA-R93e8FEu7O3/view?usp=sharing">演習問題解答</a> (正方行列のジョルダン標準形)</li>
+</ol>
+
+
+
+<h4><span>講義内容</span></h4>
+
+<dl class="diary" style="clear:both;">
+
+  <!--<ul><li><a href="https://drive.google.com/file/d/1D0yDzJkWu3gd5oovY0OjBKVz0vKxIMlw/view?usp=sharing">第1ターム学期末レポート・成績評価について</a> &nbsp; レポートは Google Classroom で提出してください。 <br />
+    <span style="color:red;">解答期間: 6/21 (月) &mdash; 6/23 (水), &nbsp; 提出締切: 6/23 (水) 23:59 JST (22:59 CST) </span> &nbsp; &nbsp;  <span style="padding: 5pt; color:red;font-weight: bolder; border: solid 3px red; ">締切厳守<em>!!</em></span></li>
+  <li>2020年度数学特別講義B(1) 学期末レポート <a href="https://drive.google.com/file/d/1VFDYzba7q2zX7h7l1nEV0SodMXMDF3--/view?usp=sharing">問題</a> <a href="https://drive.google.com/file/d/1n-TFSWngkq4yL0eDJ5qskdaF8W9xLXMr/view?usp=sharing">略解</a></li>
+  </ul>-->
+
+ <dt>2023年1月30日 (月)</dt>
+  <dd>
+    <ul>
+      <li>第4ターム学期末考査 &nbsp; <a href="https://drive.google.com/file/d/1k7SLEqtUS284Wr66JcuwUBnE65Y4Q0K8/view?usp=share_link">問題</a> &thinsp; <a href="https://drive.google.com/file/d/1Z3G4H7yb3dzSiUQePTbnAR0Fl37j2bkl/view?usp=share_link">略解</a></li>
+<!--      <li><a href="https://drive.google.com/file/d/1vbta77V6wEmUODY9dMX3tWrMP2T6sqU2/view?usp=sharing">採点講評</a></li> <br />
+      採点講評および，授業アンケート集計結果，自由回答欄のコメントへのフィードバックを載せています．-->
+    </ul>
+  </dd>
+  
+ <dt>2022年11月7日 (月)</dt>
+  <dd>
+    <ul>
+      <li>第3ターム学期末考査 &nbsp; <a href="https://drive.google.com/file/d/1hOjjtwoGSoLLnhwqN7FWa1zhfMhQjzPk/view?usp=share_link">問題</a> &thinsp; <a href="https://drive.google.com/file/d/1LwHvXMKxyuK-oP-TUVahQzvynYw-sYJ8/view?usp=share_link">略解</a></li>
+  <!--    <li><a href="https://drive.google.com/file/d/1vbta77V6wEmUODY9dMX3tWrMP2T6sqU2/view?usp=sharing">採点講評</a></li> <br />
+      採点講評および，授業アンケート集計結果，自由回答欄のコメントへのフィードバックを載せています．-->
+    </ul>
+  </dd>
+  
+      <dt>2022年10月24日 (月)</dt>
+  <dd>
+    <span style="color:red;">休校日</span> (津田塾祭後始末)
+  </dd>
+
+  
+     <dt>2022年10月17日 (月)</dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論 (続)
+	  <ul>
+	    <li>自由加群間の準同型写像の核と余核
+	      <ul>
+		<li>対角行列が定める準同型写像の核と余核</li>
+		<li>行列のスミス標準形と準同型写像の核・余核</li>
+		<li>練習問題: 行列のスミス標準形と準同型写像の核・余核</li>
+		<li>基本変形と基本行列の対応</li>
+		<li>証明の方針: 基本変形に対応するユニモジュラー行列が核・余核の間の同型を誘導する</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1CReYizrnT52n6WyOlefDuPiPHZi78OtR/view?usp=sharing">小レポート6</a> (スミス標準形と準同型写像の核・余核) <br />
+	  提出締切: <span style="color:magenta;">10月20日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+
+  <dt>2022年10月10日 (<span style="color:red;">月</span>) &nbsp; <span style="color:red;">スポーツの日</span></dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論 (続)
+	  <ul>
+	    <li>スミス標準形と単因子 (続)
+	      <ul>
+		<li>多項式係数行列のスミス標準形の求め方: 基本変形で &ldquo;次数を下げて&rdquo; 掃き出し</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1xhshD5XRPz8Ad28elHwdGlbV3s0Q34ho/view?usp=sharing">小レポート5</a> (多項式係数行列のスミス標準形と単因子) <br />
+	  提出締切: <span style="color:magenta;">10月13日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+  
+   <dt>2022年10月3日 (月)</dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論 (続)
+	  <ul>
+	    <li>環上の加群と準同型 (続)
+	      <ul>
+		<li>ユニモジュラー行列と同型写像についての補足</li>
+	    </ul></li>
+	    <li>スミス標準形と単因子
+	      <ul>
+		<li>6つの基本変形とその可逆性 <br />
+		  ※ 行 / 列のスカラー倍の際には単数倍しか許されない<em>!!</em></li>
+		<li>単因子論の基本定理: スミス標準形の存在と単因子</li>
+		<li>整数係数行列のスミス標準形の求め方: &ldquo;行列に対するユークリッドの互除法&rdquo;</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1LeKWVTT819bLa2HzyovpBi3BbYRtPXuj/view?usp=sharing">小レポート4</a> (整数係数行列のスミス標準形と単因子) <br />
+	  提出締切: <span style="color:magenta;">10月6日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+  
+   <dt>2022年9月26日 (月)</dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論 (続)
+	  <ul>
+	    <li>環上の加群と準同型
+	      <ul>
+		<li>環上の加群の (粗い) 定義，ベクトル空間との違い  (係数環が体か否か)</li>
+		<li>加群の例: 自由加群，捩れ加群，およびその混交型</li>
+		<li>加群の準同型写像の定義</li>
+		<li>準同型の核，像，余核の定義</li>
+		<li>自由加群の間の準同型写像が行列を用いて表されること (詳細は『線形代数学&#8545; (演習付)』とまったく同様)</li>
+		<li>ユニモジュラー行列と同型写像</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1In5gpLYdril1MSVwXorAqDx_2VH4VgxL/view?usp=sharing">小レポート3</a> (加群と準同型写像) <br />
+	  提出締切: <span style="color:magenta;">9月29日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+    
+
+ <dt>2022年9月19日 (<span style="color:red;">月</span>) &nbsp; <span  style="color:red;">敬老の日</span></dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論 (続)
+	  <ul>
+	    <li>イデアルと剰余環
+	      <ul>
+		<li>イデアルの定義と例，ユークリッド整域は単項イデアル整域であること</li>
+		<li>剰余環の定義，環準同型定理</li>
+		<li>中国式剰余定理とその例</li>
+		<li>多項式環を単項イデアルで割った剰余環の計算</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1C6oMmJu9qYRPIsIXCK-rrIOwsH5a4gDj/view?usp=sharing">小レポート2</a> (多項式環の剰余環の計算) <br />
+	  提出締切: <span style="color:magenta;">9月22日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+
+    <dt>2022年9月12日 (月)</dt>
+  <dd>
+    出張のため <span style="color:red;">休講</span>
+  </dd>
+
+   <dt>2022年9月5日 (月)</dt>
+  <dd>
+      <ul>
+	<li>環上の加群と単因子論
+	  <ul>
+	    <li>ベクトル空間 (線形代数) と加群 (代数学) の違い……係数が体か環か</li>
+	    <li>環… 乗法に関する単逆元の存在が保障されていない<em>!!</em></li>
+	    <li>ユークリッド整域と (一般化) ユークリッドの互除法
+	      <ul>
+		<li>ユークリッド整域の定義 &nbsp; &ldquo;余りのある割り算&rdquo; が定義された環</li>
+		<li>ユークリッド整域の例: 有理整数環 <b>Z</b>, 体上の多項式環 K[x]</li>
+		<li>有限体上の多項式の割り算 (筆算) の練習</li>
+		<li>定理: ユークリッド整域では，ユークリッドの互除法により最大公約元が求められる</li>
+	    </ul></li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1LmA7WSLDfiR10ofi2WAgJX98g2Rl1LZH/view?usp=sharing">小レポート1</a> (ユークリッド整域と一般化ユークリッドの互除法) <br />
+	  提出締切: <span style="color:magenta;">9月8日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+  </dd>
+
+  <div style="padding: 15px 0px; text-align:center;">&#134; &nbsp; &nbsp; &nbsp; &#134; &nbsp; &nbsp; &nbsp; &#134;</div>
+
+
+  <dt>2022年6月20日 (月)</dt>
+  <dd>
+    <ul>
+      <li>第1ターム学期末考査 &nbsp; <a href="https://drive.google.com/file/d/1MLkZGbEcbJKwNDnCW-WeOTQZMrtJ69OU/view?usp=sharing">問題</a> &thinsp; <a href="https://drive.google.com/file/d/1PZUQdYT9LQnx2SmXiXfZxocBj_FmMCM-/view?usp=sharing">略解</a></li>
+      <li><a href="https://drive.google.com/file/d/1vbta77V6wEmUODY9dMX3tWrMP2T6sqU2/view?usp=sharing">採点講評</a></li> <br />
+      採点講評および，授業アンケート集計結果，自由回答欄のコメントへのフィードバックを載せています．
+    </ul>
+  </dd>
+
+  
+  <dt>2022年6月13日 (月)</dt>
+  <dd>
+    (補講日につき授業なし)
+  </dd>
+
+  
+  <dt>2022年6月6日 (月)</dt>
+  <dd>
+      <ul>
+	<li>正方行列のジョルダン標準形 (続)
+	  <ul>
+	    <li>ジョルダン鎖とジョルダン細胞の関係について (補足)</li>
+	    <li>例題: 3次正方行列のジョルダン標準形</li>
+	</ul></li>
+	<li><a href="https://drive.google.com/file/d/1L5De2ZaF9cELzqYg7reMg4s8Oy5JJwrl/view?usp=sharing">小レポート8</a> (4次正方行列のジョルダン標準形2) <br />
+	  提出締切: <span style="color:magenta;">6月9日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+      それでは学期末考査頑張ってください<em>!!</em>
+    </dd>
+
+    
+  <dt>2022年5月30日 (月)</dt>
+    <dd>
+      <ul>
+	<li>第1タームの学期末考査・成績評価について &nbsp; <a href="https://drive.google.com/file/d/1VCwtaKs6TzjleJQjyozaxRpKTLvGHOjH/view?usp=sharing">資料</a></li>
+	<li>正方行列のジョルダン標準形
+	  <ul>
+	    <li>ジョルダン細胞およびジョルダン標準形の定義</li>
+	    <li>ジョルダン標準形を求めるための方針: 広義固有空間毎にジョルダン基底を構成する</li>
+	    <li>例題: 正方行列のジョルダン標準形</li>
+	  </ul>
+	</li>
+	<li><a href="https://drive.google.com/file/d/1LqsjwxugmRNZdnkKwwXCDvwrvBU68Pwe/view?usp=sharing">小レポート7</a> (4次正方行列のジョルダン標準形1) <br />
+	  提出締切: <span style="color:magenta;">6月2日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+    </dd>
+
+    <dt>2022年5月23日 (月)</dt>
+    <dd>
+      <ul>
+	<li>羃零行列の標準形 (続)
+	  <ul>
+	    <li>ジョルダン鎖の定義と基本性質</li>
+	    <li>例題: 羃零行列の標準形 <br />
+	      特に、ジョルダン基底が複数のジョルダン鎖からなる場合について</li>
+	  </ul>
+	</li>
+	<li><a href="https://drive.google.com/file/d/18QGRwWC3LxRqSLewjgm3WDiC9bFuO-Ll/view?usp=sharing">小レポート6</a> (5次羃零行列の標準形) <br />
+	提出締切: <span style="color:magenta;">5月26日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+    </dd>
+
+    
+    <dt>2022年5月16日 (月)</dt>
+    <dd>
+      <ul>
+	<li>広義固有空間分解定理の証明 (続)
+	  <ul>
+	    <li>最小多項式から構成した行列 P<sub>j</sub> が射影子となることの証明</li>
+	    <li>P<sub>j</sub> の像が固有値 λ<sub>j</sub> に関する広義固有空間と一致することの証明</li>
+	</ul></li>
+	<li>羃零行列の標準形
+	  <ul>
+	    <li>羃零行列の定義と特徴付け; 固有値が0のみである行列</li>
+	    <li>羃零行列に関するジョルダン鎖、ジョルダン基底の定義</li>
+	    <li>例題: 羃零行列の標準形 [最小多項式の次数=羃零行列の次数の場合]<br />
+	      特にジョルダン鎖、ジョルダン基底の構成の仕方に焦点を当てて <!--<br />
+		※ 例題の解説動画を Google Classroom にアップロードしてありますので、参考にしてください。--></li>
+	  </ul>
+	</li>
+		<li><a href="https://drive.google.com/file/d/1CuFfCS5QjX8JjI0Q3IEm1Vv44bJ0ZyU1/view?usp=sharing">小レポート5</a> (3次羃零行列の標準形) <br />
+	提出締切: <span style="color:magenta;">5月19日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+    </dd>
+
+ <dt>2022年5月9日 (月)</dt>
+    <dd>
+      <ul>
+	<li>射影子とベクトル空間の直和分解
+	  <ul>
+	    <li>ベクトルの直和分解に関する射影子の定義</li>
+	    <li>射影子の基本性質</li>
+	    <li>射影子を用いたベクトル空間の直和分解</li>
+	</ul></li>
+	<li>広義固有空間分解定理の証明
+	  <ul>
+	    <li>方針: 最小多項式から射影子を構成する方法</li>
+	    <li>広義固有空間への射影子の計算例</li>
+	  </ul>
+	</li>
+	<li><a href="https://drive.google.com/file/d/1tCRVbC6mut5tL9EWwZMrZsqc4rPCLpxy/view?usp=sharing">小レポート4</a> (4次正方行列に関する広義固有空間分解と射影子) <br />
+	提出締切: <span style="color:magenta;">5月12日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      </ul>
+    </dd>
+      
+  <dt>2022年5月2日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ベクトル空間の直和 (分解)
+	<ul>
+	  <li>ベクトル空間の直和 (分解) の定義</li>
+	  <li>直和分解の例，直和分解でないものの例</li>
+	  <li>直和の基本性質: 各直和因子の基底を集めると，全体空間の基底をなす</li>
+	</ul>
+      </li>
+      <li>広義固有空間分解
+	<ul>
+	  <li>広義固有空間の定義</li>
+	  <li>広義固有空間分解定理の主張 
+	    <ol>
+	      <li>数ベクトル空間は、(実固有値を持つ) 正方行列の広義固有空間の直和に分解される</li>
+	      <li>広義固有空間の次元=固有値の重複度，広義固有空間の次数=最小多項式の (T-固有値) の指数</li></ol></li>
+	  <li>例: 4次正方行列に対する広義固有空間</li>
+      </ul></li>
+      <li><a href="https://drive.google.com/file/d/1FLGA2SpBsLfuqD-fWi5qS1liTmJex84F/view">小レポート3</a> (4次正方行列の広義固有空間) <br />
+	提出締切: <span style="color:magenta;">5月5日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+    </ul>
+  </dd>
+  
+  <dt>2022年4月25日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ケーリー&ndash;ハミルトンの定理と最小多項式
+	<ul>
+	  <li>行列の多項式への代入: 定数項に単位行列をつける</li>
+	  <li>ケーリー&ndash;ハミルトンの定理の主張</li>
+	  <li>2次 / 3次正方行列の場合のケーリー&ndash;ハミルトンの定理</li>
+	  <li>ケーリー&ndash;ハミルトンの定理の証明 (スケッチ)</li>
+	  <li>最小多項式の定義と基本性質
+	    <ol>
+	      <li>最小多項式は特性多項式を割り切る</li>
+	      <li>最小多項式は (T-固有値) の形の1次式の相異なる固有値に関する積で割り切れる</li>
+	  </ol></li>		
+	  <li>例題: 最小多項式の求め方</li>
+	  <li>対角化可能性と最小多項式</li>
+	  <li>最小多項式の基本性質の証明 (スケッチ)</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1HXG4q11YlljEe3SnX_ZOuhned7CX1Puq/view?usp=sharing">小レポート2</a> (4次正方行列の最小多項式と対角化可能性) <br />
+	提出締切: <span style="color:magenta;">4月28日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+      ※ 次週 (5月2日) は <span style="color:magenta;">通常授業日</span> なので要注意<em>!!</em>
+    </ul>
+  </dd>
+  
+  <dt>2022年4月18日 (月)</dt>
+  <dd>
+    <ul>
+      <li>ガイダンス (講義の成績の付け方、Google Classroom の使い方など) <br />
+	<a href="https://drive.google.com/file/d/16PfLF157S1lCkJJvLPAE4WveH4sgt7H1/view?usp=sharing">
+          ガイダンス資料</a> &nbsp; ※ Google Classroom のクラスコードが分からない方は個別にご連絡ください。</li>
+      <li>行列の対角化可能性
+	<ul>
+	  <li>例題: 対角化可能な行列と対角化不可能な行列</li>
+	  <li>行列の対角化可能性の同値条件</li>
+	</ul>
+      </li>
+      <li><a href="https://drive.google.com/file/d/1u6Tc7imjWLU9cJWE9I3Ul7_SMcwFYyM8/view?usp=sharing">小レポート1</a> (3次正方行列の対角化可能性) <br />
+	提出締切: <span style="color:magenta;">4月21日 (木) 23:59</span> &nbsp; Google Classroom に提出してください。</li>
+    </ul>
+  </dd>
+</dl>
+
+
+<hr style="margin:auto; width:70%;">
+
+<h4><span>講義日程</span></h4>
+
+
+<p style="padding-left:15px;">
+<span class="month">第1ターム</span></p>
+<p style="padding-left:25px;">
+4月 &nbsp; <strike>4日</strike> (春季休校期間),  <strike>11日</strike> (オリエンテーション期間), 18日, 25日<br />
+5月 &nbsp; 2日, 9日, 16日, 23日, 30日<br />
+6月 &nbsp; 6日, <strike>13日</strike> (補講日), 20日 (第1ターム授業最終週)
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第3ターム</span></p>
+<p style="padding-left:25px;">
+9月 &nbsp; 5日, 12日, <span style="color:magenta;">19日</span> (<span style="color:red;">敬老の日</span> / <span style="color:magenta;">授業実施日</span>), 26日<br />
+10月 &nbsp; 3日, <span style="color:magenta;">10日</span> (<span style="color:red;">スポーツの日</span> / <span style="color:magenta;">授業実施日</span>), 17日, <span style="color:gray;"><strike>24日</strike></span> (津田塾祭 / <span style="color:red;">休校日</span>), 31日<br />
+11月 &nbsp; 7日 (第3ターム授業最終週)
+</p>
+
+<p style="padding-left:15px;">
+<span class="month">第4ターム</span></p>
+<p style="padding-left:25px;">
+11月 &nbsp; 14日, 21日, 28日<br />
+12月 &nbsp; 5日, 12日, 19日, 26日 <br />
+1月 &nbsp; <span style="color:gray;"><strike>2日</strike></span> (<span style="color:red;">元日振替休日</span> / 休校日), <span style="color:gray;"><strike>9日</strike></span>  (<span style="color:red;">成人の日</span>/ 休校日), 16日,  <strike>23日</strike> (補講日), 30日 (第4ターム授業最終週)
+</p>
+
+
+<hr>
+
+<div id="footer">
+<span style="float:right;">
+Copyright &copy; 2010 &ndash; <script type="text/javascript">ShowNowYear();</script> Takashi <span style="display:inline; font-variant: small-caps;">Hara</span>
+</span>
+
+最終更新日: <script type="text/javascript">ShowModified();</script>
+</div>
+
+</body>
+
+</html>
+
+
